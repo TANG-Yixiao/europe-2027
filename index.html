@@ -272,6 +272,8 @@ img{display:block;width:100%;height:100%;object-fit:cover}
 /* ---------- spots: tilted cover-flow ---------- */
 /* side padding lets the first and last cities pull inward instead of sitting flush */
 .citybar{display:flex;gap:8px;overflow-x:auto;padding:0 var(--pad) 20px;scrollbar-width:none}
+/* the flights page lost its status bar, so the name chips take over its 12px gap */
+#fl-who{padding-top:12px}
 .citybar::-webkit-scrollbar{display:none}
 .chip{
   flex:none;padding:8px 15px;border-radius:999px;font-size:calc(13*var(--u));white-space:nowrap;color:var(--sub);
@@ -474,7 +476,6 @@ body.onspots{padding-bottom:0}
 
 <section class="page" id="p-flights">
   <div class="phead"><div class="ptitle"><svg class="logo logo-d" viewBox="0 0 32 32" role="img" aria-label="2027年2月欧洲家庭聚会"><g fill="currentColor"><path transform="translate(16,4.6)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(25.87,10.3)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(25.87,21.7)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(16,27.4)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(6.13,21.7)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(6.13,10.3)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/></g></svg><h1>机票</h1></div><p id="fl-count"></p></div>
-  <div class="segbar" id="fl-stat"></div>
   <div class="citybar" id="fl-who"></div>
   <div class="flights" id="flights"></div>
 </section>
@@ -753,16 +754,12 @@ const FL = [
 ];
 const WHO = ["全部","骁","艳","煊","齐","雪","瞩"];
 const LOGO = {"法航":`${BRAND}air-france.png`,"国航":`${BRAND}air-china.svg`};
-let flWho = "全部", flStat = "all";
+let flWho = "全部";
 function renderFlights(){
   document.getElementById("fl-who").innerHTML = WHO.map(w=>
     `<button class="chip rip${w===flWho?" on":""}" data-w="${w}">${w}</button>`).join("");
-  document.getElementById("fl-stat").innerHTML = [["all","全部"],["ok","已出票"],["todo","未订"]].map(([k,n])=>
-    `<button class="segb rip${k===flStat?" on":""}" data-s="${k}">${n}</button>`).join("");
   const list = FL.filter(f=>{
     if(flWho!=="全部" && !f.who.includes(flWho)) return false;
-    if(flStat==="ok" && !f.ok) return false;
-    if(flStat==="todo" && f.ok) return false;
     return true;
   });
   const booked = list.filter(f=>f.ok).length;
@@ -1138,10 +1135,6 @@ document.getElementById("nav").addEventListener("click",e=>{
 document.getElementById("fl-who").addEventListener("click",e=>{
   const b = e.target.closest(".chip"); if(!b) return;
   flWho = b.dataset.w; renderFlights();
-});
-document.getElementById("fl-stat").addEventListener("click",e=>{
-  const b = e.target.closest(".segb"); if(!b) return;
-  flStat = b.dataset.s; renderFlights();
 });
 document.getElementById("citybar").addEventListener("click",e=>{
   const b = e.target.closest(".chip"); if(!b) return;
