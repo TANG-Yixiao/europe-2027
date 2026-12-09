@@ -363,7 +363,10 @@ body.onspots{padding-bottom:0}
 .dtitle{position:absolute;left:var(--pad);right:var(--pad);bottom:22px;z-index:2;color:#fff}
 .dtitle h2{margin:0;font-size:calc(25*var(--u));font-weight:600;letter-spacing:-.025em;line-height:1.2}
 /* the local-language + English line sits above the area, smaller than both */
-.dtitle p#dsub{margin:5px 0 0;font-size:calc(11.5*var(--u));line-height:1.45;letter-spacing:.02em;opacity:.78}
+.dtitle p#dsub{margin:5px 0 0;font-size:calc(11.5*var(--u));line-height:1.45;letter-spacing:.02em;opacity:1}
+/* the local-language name carries the weight; the English is a footnote to it */
+.dtitle p#dsub b{font-weight:600}
+.dtitle p#dsub span{opacity:.72}
 .dtitle p{margin:6px 0 0;font-size:calc(13*var(--u));opacity:.86}
 .dbody{padding:24px var(--pad) calc(env(safe-area-inset-bottom) + 40px)}
 .dbody p{font-size:calc(15*var(--u));line-height:1.8;margin:0 0 15px}
@@ -537,9 +540,9 @@ body.onspots{padding-bottom:0}
 <nav class="nav" id="nav">
   <i class="nav-ind" aria-hidden="true"></i>
   <button class="nb on rip" data-p="overview"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg><span>总览</span></button>
+  <button class="nb rip" data-p="spots"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.4"/></svg><span>景点</span></button>
   <button class="nb rip" data-p="flights"><svg viewBox="0 0 24 24"><g transform="rotate(90 12 12)"><path d="M12 2.9c.85 0 1.45.62 1.45 1.45v5.15l6.3 3.75v2.05l-6.3-2.02v4.35l2.05 1.55v1.35L12 21.6l-3.5.88v-1.35l2.05-1.55v-4.35l-6.3 2.02v-2.05l6.3-3.75V4.35c0-.83.6-1.45 1.45-1.45z"/></g></svg><span>机票</span></button>
   <button class="nb rip" data-p="hotels"><svg viewBox="0 0 24 24"><path d="M2 19v-7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7"/><path d="M4 10V6.5A1.5 1.5 0 0 1 5.5 5h13A1.5 1.5 0 0 1 20 6.5V10"/><path d="M12 5v5"/><path d="M2 17h20"/></svg><span>酒店</span></button>
-  <button class="nb rip" data-p="spots"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.4"/></svg><span>景点</span></button>
   <button class="nb rip" data-p="todo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 8v4.5M12 15.8h.01"/></svg><span>待定</span></button>
 </nav>
 <script>
@@ -1115,7 +1118,17 @@ function openDetail(i){
   document.getElementById("dname").textContent = s.name;
   const nm = I18N[s.name], sub = document.getElementById("dsub");
   if(nm){
-    sub.textContent = nm[0] === nm[1] ? nm[0] : `${nm[0]} / ${nm[1]}`;
+    // built as nodes rather than innerHTML: names carry "&" (Montmartre & Sacré-Cœur)
+    sub.textContent = "";
+    const b = document.createElement("b");
+    b.textContent = nm[0];
+    sub.appendChild(b);
+    if(nm[0] !== nm[1]){
+      sub.appendChild(document.createTextNode(" / "));
+      const en = document.createElement("span");
+      en.textContent = nm[1];
+      sub.appendChild(en);
+    }
     sub.style.display = "";
   } else {
     sub.textContent = "";
