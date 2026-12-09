@@ -902,6 +902,10 @@ function layoutDeck(){
   root.style.setProperty("--img-h", "120px");
   const other = cards.length ? (cards[0].offsetHeight - 120) : 120;
   const intro = document.getElementById("sintro");
+  // the block is pinned to the tallest copy in this city, so every card in the deck
+  // ends on the same line and the dots never move while swiping
+  const introMax = maxIntroH();
+  if(intro && introMax) intro.style.height = introMax + "px";
   const introH = intro ? intro.offsetHeight : 200;
   const avail = parseFloat(document.getElementById("p-spots")?.style.getPropertyValue("--avail")) || 600;
   // budget: card photo + card text + dots block + intro block + two small gaps
@@ -933,14 +937,14 @@ function layoutDeck(){
     // every card gets a fully specified transform on every pass; leaving a stale
     // one behind lets hidden cards pile up outside the stage
     el.style.zIndex = String(10 - ad);
-    el.style.pointerEvents = ad > 2 ? "none" : "auto";
-    if(ad > 2){
+    el.style.pointerEvents = ad > 1 ? "none" : "auto";
+    if(ad > 1){
       el.style.opacity = "0";
       el.style.transform = `translateX(${d*134}px) scale(.76)`;
       el.style.filter = "none";
       return;
     }
-    el.style.opacity = ad===0 ? "1" : (ad===1 ? ".66" : ".34");
+    el.style.opacity = ad===0 ? "1" : ".66";
     // side cards tuck behind the centre card and rotate away so it occludes them;
     // no translateZ, so every card keeps the same top edge
     // rotateZ first (in the card's own plane) then rotateY: the side cards lean like
@@ -952,18 +956,49 @@ function layoutDeck(){
   });
   document.querySelectorAll("#dots i").forEach((el,i)=>el.classList.toggle("on", i===curIdx));
 }
-function renderIntro(){
-  const s = (DATA.spots[curCity]||[])[curIdx];
-  const box = document.getElementById("sintro");
-  if(!s || !box) return;
-  box.dataset.i = String(curIdx);
-  box.innerHTML = `
+function introHTML(s){
+  return `
     <div class="sintro-top"><p class="sintro-name">简介</p><span class="sintro-area">${s.area}</span></div>
     <p class="sintro-text">${s.intro}</p>
     <div class="sintro-foot">
       <div class="sintro-tags">${s.tags.map(t=>`<span>${t}</span>`).join("")}</div>
       <span class="sintro-more">详细 ›</span>
     </div>`;
+}
+/* A four-line intro used to leave the photo taller than a five-line one, so the
+   card and the dots jumped on every swipe. Pin the intro block to the tallest copy
+   of the current city and let the short ones keep the slack at the bottom. The
+   cache is keyed by width because the copy re-wraps when the viewport changes. */
+const INTRO_MAX = {};
+let INTRO_MAX_W = 0;
+function maxIntroH(){
+  const box = document.getElementById("sintro");
+  if(!box || !box.offsetWidth) return 0;          // page still hidden, no width to test at
+  const w = Math.round(box.getBoundingClientRect().width);
+  if(w !== INTRO_MAX_W){
+    INTRO_MAX_W = w;
+    for(const k in INTRO_MAX) delete INTRO_MAX[k];
+  }
+  if(INTRO_MAX[curCity]) return INTRO_MAX[curCity];
+  const probe = document.createElement("div");
+  probe.className = "sintro";
+  probe.style.cssText = "position:absolute;left:-9999px;top:0;height:auto;visibility:hidden;pointer-events:none;width:" + w + "px";
+  document.body.appendChild(probe);
+  let mx = 0;
+  for(const s of DATA.spots[curCity] || []){
+    probe.innerHTML = introHTML(s);
+    mx = Math.max(mx, probe.offsetHeight);
+  }
+  probe.remove();
+  INTRO_MAX[curCity] = mx;
+  return mx;
+}
+function renderIntro(){
+  const s = (DATA.spots[curCity]||[])[curIdx];
+  const box = document.getElementById("sintro");
+  if(!s || !box) return;
+  box.dataset.i = String(curIdx);
+  box.innerHTML = introHTML(s);
 }
 function step(n){
   const len = (DATA.spots[curCity]||[]).length;
