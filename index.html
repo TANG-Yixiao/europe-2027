@@ -1040,6 +1040,64 @@ function step(n){
   curIdx = ((curIdx + n) % len + len) % len;
   layoutDeck();
 }
+/* TripAdvisor attraction pages, read out of each city's server-rendered list.
+   Only the top 30 per city are rendered there, so the rest fall back to the city
+   page: search URLs arrive with an empty query on m.tripadvisor.cn, which is what
+   phones get after the redirect. */
+const TA = {
+  "卢浮宫": "https://www.tripadvisor.cn/Attraction_Review-g187147-d188757-Reviews-Louvre_Museum-Paris_Ile_de_France.html",
+  "埃菲尔铁塔": "https://www.tripadvisor.cn/Attraction_Review-g187147-d188151-Reviews-Eiffel_Tower-Paris_Ile_de_France.html",
+  "奥赛博物馆": "https://www.tripadvisor.cn/Attraction_Review-g187147-d188150-Reviews-Musee_d_Orsay-Paris_Ile_de_France.html",
+  "蒙马特高地与圣心堂": "https://www.tripadvisor.cn/Attraction_Review-g187147-d189284-Reviews-Montmartre-Paris_Ile_de_France.html",
+  "圣礼拜堂": "https://www.tripadvisor.cn/Attraction_Review-g187147-d190202-Reviews-Sainte_Chapelle-Paris_Ile_de_France.html",
+  "凯旋门": "https://www.tripadvisor.cn/Attraction_Review-g187147-d188709-Reviews-Arc_de_Triomphe-Paris_Ile_de_France.html",
+  "巴黎圣母院": "https://www.tripadvisor.cn/Attraction_Review-g187147-d188679-Reviews-Cathedrale_Notre_Dame_de_Paris-Paris_Ile_de_France.html",
+  "橘园美术馆": "https://www.tripadvisor.cn/Attraction_Review-g187147-d265635-Reviews-Musee_de_l_Orangerie-Paris_Ile_de_France.html",
+  "加尼叶歌剧院": "https://www.tripadvisor.cn/Attraction_Review-g187147-d190204-Reviews-Palais_Garnier-Paris_Ile_de_France.html",
+  "香榭丽舍大街": "https://www.tripadvisor.cn/Attraction_Review-g187147-d209760-Reviews-Champs_Elysees-Paris_Ile_de_France.html",
+  "卢森堡公园": "https://www.tripadvisor.cn/Attraction_Review-g187147-d189687-Reviews-Luxembourg_Gardens-Paris_Ile_de_France.html",
+  "玛黑区与孚日广场": "https://www.tripadvisor.cn/Attraction_Review-g187147-d292257-Reviews-Le_Marais-Paris_Ile_de_France.html",
+  "斗兽场": "https://www.tripadvisor.cn/Attraction_Review-g187791-d192285-Reviews-Colosseum-Rome_Lazio.html",
+  "万神殿": "https://www.tripadvisor.cn/Attraction_Review-g187791-d197714-Reviews-Pantheon-Rome_Lazio.html",
+  "特雷维喷泉": "https://www.tripadvisor.cn/Attraction_Review-g187791-d190131-Reviews-Trevi_Fountain-Rome_Lazio.html",
+  "古罗马广场": "https://www.tripadvisor.cn/Attraction_Review-g187791-d2154770-Reviews-Roman_Forum-Rome_Lazio.html",
+  "西班牙台阶": "https://www.tripadvisor.cn/Attraction_Review-g187791-d197717-Reviews-Spanish_Steps-Rome_Lazio.html",
+  "纳沃纳广场": "https://www.tripadvisor.cn/Attraction_Review-g187791-d190121-Reviews-Piazza_Navona-Rome_Lazio.html",
+  "圣天使堡": "https://www.tripadvisor.cn/Attraction_Review-g187791-d191105-Reviews-Castel_Sant_Angelo-Rome_Lazio.html",
+  "博尔盖塞美术馆": "https://www.tripadvisor.cn/Attraction_Review-g187791-d522812-Reviews-Galleria_Borghese-Rome_Lazio.html",
+  "特拉斯提弗列": "https://www.tripadvisor.cn/Attraction_Review-g187791-d190123-Reviews-Trastevere-Rome_Lazio.html",
+  "圣马可广场": "https://www.tripadvisor.cn/Attraction_Review-g187870-d191175-Reviews-Piazza_San_Marco-Venice_Veneto.html",
+  "总督宫": "https://www.tripadvisor.cn/Attraction_Review-g187870-d194251-Reviews-Palazzo_Ducale-Venice_Veneto.html",
+  "大运河与里亚托桥": "https://www.tripadvisor.cn/Attraction_Review-g187870-d191172-Reviews-Canal_Grande-Venice_Veneto.html",
+  "里亚托桥": "https://www.tripadvisor.cn/Attraction_Review-g187870-d194252-Reviews-Ponte_di_Rialto-Venice_Veneto.html",
+  "圣乔治马焦雷教堂": "https://www.tripadvisor.cn/Attraction_Review-g187870-d243055-Reviews-Abbazia_di_San_Giorgio_Maggiore-Venice_Veneto.html",
+  "阿尔法玛老城": "https://www.tripadvisor.cn/Attraction_Review-g189158-d195649-Reviews-Alfama-Lisbon_Lisbon_District_Central_Portugal.html",
+  "贝伦塔": "https://www.tripadvisor.cn/Attraction_Review-g189158-d524074-Reviews-Torre_de_Belem-Lisbon_Lisbon_District_Central_Portugal.html",
+  "28路电车": "https://www.tripadvisor.cn/Attraction_Review-g189158-d262792-Reviews-Tram_28-Lisbon_Lisbon_District_Central_Portugal.html",
+  "山间观景台": "https://www.tripadvisor.cn/Attraction_Review-g189158-d1992589-Reviews-Miradouro_Da_Senhora_Do_Monte-Lisbon_Lisbon_District_Central_Portugal.html",
+  "圣乔治城堡": "https://www.tripadvisor.cn/Attraction_Review-g189158-d195107-Reviews-Castelo_De_Sao_Jorge-Lisbon_Lisbon_District_Central_Portugal.html",
+  "商业广场": "https://www.tripadvisor.cn/Attraction_Review-g189158-d199878-Reviews-Praca_do_Comercio-Lisbon_Lisbon_District_Central_Portugal.html",
+  "希亚多与上城": "https://www.tripadvisor.cn/Attraction_Review-g189158-d195105-Reviews-Bairro_Alto-Lisbon_Lisbon_District_Central_Portugal.html",
+  "圣家堂": "https://www.tripadvisor.cn/Attraction_Review-g187497-d190166-Reviews-Basilica_de_la_Sagrada_Familia-Barcelona_Catalonia.html",
+  "米拉之家": "https://www.tripadvisor.cn/Attraction_Review-g187497-d190629-Reviews-La_Pedrera_Casa_Mila-Barcelona_Catalonia.html",
+  "巴特罗之家": "https://www.tripadvisor.cn/Attraction_Review-g187497-d191052-Reviews-Casa_Batllo-Barcelona_Catalonia.html",
+  "桂尔公园": "https://www.tripadvisor.cn/Attraction_Review-g187497-d190624-Reviews-Park_Guell-Barcelona_Catalonia.html",
+  "哥特区": "https://www.tripadvisor.cn/Attraction_Review-g187497-d190162-Reviews-Gothic_Quarter-Barcelona_Catalonia.html",
+  "波盖利亚市场": "https://www.tripadvisor.cn/Attraction_Review-g187497-d190164-Reviews-Mercat_de_la_Boqueria-Barcelona_Catalonia.html",
+  "鹦鹉公园": "https://www.tripadvisor.cn/Attraction_Review-g187481-d190893-Reviews-Loro_Parque-Puerto_de_la_Cruz_Tenerife_Canary_Islands.html",
+  "蒂曼法亚国家公园": "https://www.tripadvisor.cn/Attraction_Review-g187477-d190889-Reviews-Timanfaya_National_Park-Lanzarote_Canary_Islands.html",
+  "仙人掌花园": "https://www.tripadvisor.cn/Attraction_Review-g3166324-d190888-Reviews-Jardin_de_Cactus-Guatiza_Lanzarote_Canary_Islands.html",
+  "曼里克基金会": "https://www.tripadvisor.cn/Attraction_Review-g1190066-d649184-Reviews-Fundacion_Cesar_Manrique-Tahiche_Lanzarote_Canary_Islands.html"
+};
+const TA_CITY = {
+  paris:"https://www.tripadvisor.cn/Attractions-g187147-Activities-Paris.html",
+  rome:"https://www.tripadvisor.cn/Attractions-g187791-Activities-Rome.html",
+  venice:"https://www.tripadvisor.cn/Attractions-g187870-Activities-Venice.html",
+  lisbon:"https://www.tripadvisor.cn/Attractions-g189158-Activities-Lisbon.html",
+  barcelona:"https://www.tripadvisor.cn/Attractions-g187497-Activities-Barcelona.html",
+  tenerife:"https://www.tripadvisor.cn/Attractions-g187479-Activities-Tenerife.html",
+  lanzarote:"https://www.tripadvisor.cn/Attractions-g187477-Activities-Lanzarote.html"
+};
 /* Local language and English for every spot, shown as one line under the Chinese
    title. Where English uses the local name verbatim the line prints it once. */
 const I18N = {
@@ -1146,11 +1204,7 @@ function openDetail(i){
     sub.style.display = "none";
   }
   document.getElementById("darea").textContent = s.area;
-  // TripAdvisor has no stable public URL by attraction id from here, so the button
-  // goes through its own search using the local-language name — the attraction is
-  // the first hit for every name in the list (checked against 卢浮宫).
-  document.getElementById("dtrip").href =
-    "https://www.tripadvisor.cn/Search?q=" + encodeURIComponent((I18N[s.name] || [s.name])[0]);
+  document.getElementById("dtrip").href = TA[s.name] || TA_CITY[curCity] || "https://www.tripadvisor.cn/";
   document.getElementById("dparas").innerHTML = s.paras.map(p=>`<p>${p}</p>`).join("");
   document.getElementById("drows").innerHTML = s.info.map(r=>
     `<div class="drow"><span>${r.k}</span><b>${r.v}</b></div>`).join("");
