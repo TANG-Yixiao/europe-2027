@@ -230,6 +230,8 @@ img{display:block;width:100%;height:100%;object-fit:cover}
 .fl-route em{font-style:normal;font-weight:400;font-size:calc(11*var(--u));color:var(--sub)}
 .fl-times{display:flex;align-items:center;gap:10px;font-variant-numeric:tabular-nums}
 .fl-times b{font-size:calc(16*var(--u));font-weight:600;letter-spacing:-.01em}
+/* an arrival that crosses midnight reads as a small +1 instead of a whole date */
+.fl-times sup{font-size:calc(9.5*var(--u));font-weight:600;opacity:.55;margin-left:2px;vertical-align:top;line-height:1.1}
 .fl-dur{flex:1;font-size:calc(11*var(--u));color:var(--faint);text-align:center;position:relative}
 .fl-dur::before,.fl-dur::after{content:"";position:absolute;top:50%;width:calc(50% - 26px);height:.5px;background:var(--edge)}
 .fl-dur::before{left:0}.fl-dur::after{right:0}
@@ -760,13 +762,13 @@ const FL = [
   {d:"2/9",wd:"二",from:"威尼斯",to:"里斯本",who:["骁","艳"]},
   {d:"2/9",wd:"二",from:"威尼斯",to:"巴塞罗那",who:["煊","齐","雪","瞩"]},
   {d:"2/11",wd:"四",from:"里斯本",to:"巴塞罗那",who:["骁","艳"]},
-  {d:"2/13",wd:"六",t:"11:30",brand:"国航",code:"",from:"巴塞罗那",ft:"T1",to:"成都双流",tt:"T2",arr:"2/14 11:25",dur:"16小时55分",note:"中转北京 · 行李直达",who:["瞩"],ok:1},
+  {d:"2/13",wd:"六",t:"11:30",brand:"国航",code:"",from:"巴塞罗那",ft:"T1",to:"成都双流",tt:"T2",arr:"11:25",arrN:1,dur:"16小时55分",note:"中转北京 · 行李直达",who:["瞩"],ok:1},
   {d:"2/13",wd:"六",from:"巴塞罗那",to:"特内里费",who:["艳","齐","煊","雪"]},
   {d:"2/14",wd:"日",t:"06:00",brand:"法航",code:"AF1449",from:"巴塞罗那",ft:"T1",to:"巴黎戴高乐",tt:"T2F",arr:"08:00",dur:"2小时",who:["骁"],ok:1},
-  {d:"2/14",wd:"日",t:"22:40",brand:"法航",code:"AF382",from:"巴黎戴高乐",ft:"T2E",to:"北京首都",tt:"T2",arr:"2/15 16:55",dur:"11小时15分",who:["骁"],ok:1},
+  {d:"2/14",wd:"日",t:"22:40",brand:"法航",code:"AF382",from:"巴黎戴高乐",ft:"T2E",to:"北京首都",tt:"T2",arr:"16:55",arrN:1,dur:"11小时15分",who:["骁"],ok:1},
   {d:"2/17",wd:"三",from:"特内里费",to:"兰萨罗特",who:["艳","齐","煊","雪"]},
   {d:"2/19",wd:"五",from:"兰萨罗特",to:"米兰",who:["艳","齐","煊","雪"]},
-  {d:"2/20",wd:"六",t:"12:00",brand:"国航",code:"CA446",from:"米兰马尔彭萨",ft:"T1",to:"成都天府",tt:"T1",arr:"2/21 05:40",dur:"10小时40分",who:["艳","齐","煊","雪"],ok:1}
+  {d:"2/20",wd:"六",t:"12:00",brand:"国航",code:"CA446",from:"米兰马尔彭萨",ft:"T1",to:"成都天府",tt:"T1",arr:"05:40",arrN:1,dur:"10小时40分",who:["艳","齐","煊","雪"],ok:1}
 ];
 const WHO = ["全部","骁","艳","煊","齐","雪","瞩"];
 const LOGO = {"法航":`${BRAND}air-france.png`,"国航":`${BRAND}air-china.svg`};
@@ -790,7 +792,7 @@ function renderFlights(){
           <span class="pill ok">已出票</span>
         </div>
         <p class="fl-route">${f.from} <em>${f.ft}</em> → ${f.to} <em>${f.tt}</em></p>
-        <div class="fl-times"><b>${f.t}</b><span class="fl-dur">${f.dur}</span><b>${f.arr}</b></div>
+        <div class="fl-times"><b>${f.t}</b><span class="fl-dur">${f.dur}</span><b>${f.arr}${f.arrN?"<sup>+"+f.arrN+"</sup>":""}</b></div>
         ${f.note?`<div class="fl-note">${f.note}</div>`:""}
         <div class="fl-who">${f.who.map(w=>`<span>${w}</span>`).join("")}</div>
       </div>
@@ -812,7 +814,7 @@ const HOTELS = [
   ["hotel-rome","罗马","Rome","Hilton Rome Eur La Lama","罗马 EUR 区拉玛希尔顿酒店","希尔顿","2/3–2/6","3晚",
    {"地址":"Viale Europa 287, 00144 Roma, Italy","电话":"+39 06 452409","确认号":"3129678231","预订号":"1128152674699222",
     "入住":"2/3 15:00 后","退房":"2/6 12:00 前","房型":"无障碍双床房（2 单人床）","取消":"2/2 23:59 前免费"},
-   "示意","在 EUR 新区，进城坐地铁 B 线约 25 分钟"],
+   "酒店外观","在 EUR 新区，进城坐地铁 B 线约 25 分钟"],
   ["hotel-venice","威尼斯","Venice","Hilton Molino Stucky Venice","威尼斯莫利诺斯塔基希尔顿酒店","希尔顿","2/6–2/9","3晚",
    {"地址":"Giudecca 810, 30133 Venezia, Italy","电话":"+39 041 2723311","确认号":"3132524176","预订号":"1128152674712022",
     "入住":"2/6 15:00 后","退房":"2/9 11:00 前","房型":"双床高级房（Twin Molino）","取消":"2/1 23:59 前免费"},
