@@ -381,10 +381,13 @@ body.onspots{padding-bottom:0}
 .dbook-u{font-size:calc(11.5*var(--u));opacity:.7;text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .dbook[href=""] .dbook-u,.dbook:not([href]) .dbook-u{opacity:1}
 /* TripAdvisor rides beside the booking bar, brand green, same height */
-.dact{display:flex;gap:10px;align-items:stretch;margin-top:12px}
-.dact .dbook{margin-top:0;flex:1;min-width:0}
+.dact{display:flex;gap:10px;align-items:center;margin-top:12px;--act-h:calc(30px + 24*var(--u))}
+.dact .dbook{margin-top:0;flex:1;min-width:0;height:var(--act-h);padding:0 18px}
+/* a circle, not a pill: the size comes from the bar height, not from the icon box.
+   aspect-ratio inside a stretched flex row resolved to an ellipse, so both axes are
+   pinned to the same variable. */
 .dtrip{
-  flex:none;aspect-ratio:1;display:grid;place-items:center;padding:0;
+  flex:none;width:var(--act-h);height:var(--act-h);display:grid;place-items:center;
   border-radius:50%;background:#34e0a1;color:#0b0b0c;text-decoration:none;
   box-shadow:0 10px 26px -12px rgba(22,22,30,.35);transition:transform .2s;
 }
