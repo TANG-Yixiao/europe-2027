@@ -706,6 +706,15 @@ function easeScroll(to, ms, left){
 function snapTo(i){
   const lt = laneTop();
   if(lt === null) return;
+  // Day 1's snap position is the very top of the document — that is what the top
+  // spacer is built to produce. Deriving it from geometry instead read whatever the
+  // spacer happened to be at that instant: iOS expands its toolbar as you reach the
+  // top, innerHeight changes, the spacer is re-measured, and the stale target landed
+  // 30-50px down — far enough to collapse the title right after it had opened.
+  if(i === 0){
+    if(window.scrollY > 0) easeScroll(0, 200);
+    return;
+  }
   const F = window.innerHeight * FOCUS_RATIO;
   const want = lt + (i + 0.5) * DAY_H - F;
   // row 1's centre can sit above the document top, and the last row below the
@@ -1378,6 +1387,16 @@ window.addEventListener("touchstart",()=>{ touchActive = true; },{passive:true})
 window.addEventListener("touchend",()=>{ touchActive = false; },{passive:true});
 window.addEventListener("touchcancel",()=>{ touchActive = false; },{passive:true});
 window.addEventListener("resize",()=>{ measureNav(); measureNavLabels(); measureHead(); sizeSpacers(); syncFocus(); syncHead(); layoutDeck(); });
+/* iOS resizes its own toolbar without always firing window.resize, and both the top
+   spacer and the focus line are derived from the viewport height. Recompute on the
+   visual viewport too, and keep the page pinned to the top when that is where it was. */
+if(window.visualViewport){
+  window.visualViewport.addEventListener("resize",()=>{
+    const atTop = window.scrollY < 40;
+    measureHead(); sizeSpacers(); syncFocus(); syncHead();
+    if(atTop) window.scrollTo(0,0);
+  });
+}
 
 /* tapping a city stay jumps to that city's attractions */
 document.getElementById("lanes").addEventListener("click",e=>{
