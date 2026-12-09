@@ -631,7 +631,7 @@ function revealSegs(){
 
 /* the focus band, the lens zoom and the pinned date readout all follow the scroll position */
 const FOCUS_RATIO = 0.50;
-let focusIdx = 0, snapTimer = null, snapping = false;
+let focusIdx = 0, snapping = false, settleRAF = 0, lastMoveT = 0, touchActive = false;
 const CITY_KEY = {paris:1,rome:1,venice:1,lisbon:1,barcelona:1,tenerife:1,lanzarote:1};
 
 function overviewActive(){
@@ -683,15 +683,23 @@ function syncFocus(){
 }
 /* settle on a whole day only when the focus line is already close to one;
    a long throw would feel like the page jumping on its own */
-function easeScroll(to, ms){
+function easeScroll(to, ms, left){
   const from = window.scrollY, t0 = performance.now();
+  ms = ms || 260;
+  left = left == null ? 1 : left;
   snapping = true;
   const tick = now => {
     const k = Math.min(1, (now - t0) / ms);
     const e = 1 - Math.pow(1 - k, 3);
     window.scrollTo(0, from + (to - from) * e);
-    if(k < 1) requestAnimationFrame(tick);
-    else setTimeout(()=>{ snapping = false; }, 60);
+    if(k < 1){ requestAnimationFrame(tick); return; }
+    setTimeout(()=>{
+      // iOS throws away programmatic scrolls while the scroll view is still
+      // decelerating, so an eased run can end exactly where it started. Check the
+      // landing spot and go again before releasing the snap lock.
+      if(Math.abs(window.scrollY - to) > 2 && left > 0){ easeScroll(to, 150, left - 1); return; }
+      snapping = false;
+    }, 90);
   };
   requestAnimationFrame(tick);
 }
@@ -699,11 +707,15 @@ function snapTo(i){
   const lt = laneTop();
   if(lt === null) return;
   const F = window.innerHeight * FOCUS_RATIO;
-  const top = Math.max(0, lt + (i + 0.5) * DAY_H - F);
+  const want = lt + (i + 0.5) * DAY_H - F;
+  // row 1's centre can sit above the document top, and the last row below the
+  // maximum scroll; both targets get clamped, and a clamped jump larger than half a
+  // row means the user parked deliberately, so leave it
+  const maxY = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+  const top = Math.min(maxY, Math.max(0, want));
+  if(Math.abs(top - want) > DAY_H * 0.5) return;
   const d = top - window.scrollY;
   if(Math.abs(d) < 6) return;
-  // beyond half a row the user is deliberately browsing, so leave it alone
-  if(Math.abs(d) > DAY_H * 0.5) return;
   easeScroll(top, 260);
 }
 function onScrollEnd(){
@@ -1341,11 +1353,30 @@ function syncHead(){
 }
 
 document.getElementById("dback").addEventListener("click",closeDetail);
-window.addEventListener("scroll",()=>{
-  syncFocus(); syncHead();
-  clearTimeout(snapTimer);
-  snapTimer = setTimeout(onScrollEnd, 170);
-},{passive:true});
+/* Waiting 170ms after the last scroll event is not enough: iOS keeps decelerating
+   after its events stop, so the snap fired mid-glide, got swallowed, and never came
+   back. Watch the position frame by frame and snap only when it has truly stopped. */
+function watchSettle(){
+  if(settleRAF) return;
+  let prev = window.scrollY;
+  lastMoveT = performance.now();
+  const tick = ()=>{
+    const y = window.scrollY, now = performance.now();
+    if(Math.abs(y - prev) > .5){ prev = y; lastMoveT = now; }
+    if(snapping){ settleRAF = 0; return; }
+    if(!touchActive && now - lastMoveT > 130){
+      settleRAF = 0;
+      onScrollEnd();
+      return;
+    }
+    settleRAF = requestAnimationFrame(tick);
+  };
+  settleRAF = requestAnimationFrame(tick);
+}
+window.addEventListener("scroll",()=>{ syncFocus(); syncHead(); watchSettle(); },{passive:true});
+window.addEventListener("touchstart",()=>{ touchActive = true; },{passive:true});
+window.addEventListener("touchend",()=>{ touchActive = false; },{passive:true});
+window.addEventListener("touchcancel",()=>{ touchActive = false; },{passive:true});
 window.addEventListener("resize",()=>{ measureNav(); measureNavLabels(); measureHead(); sizeSpacers(); syncFocus(); syncHead(); layoutDeck(); });
 
 /* tapping a city stay jumps to that city's attractions */
