@@ -1032,7 +1032,7 @@ const I18N = {
 "卢浮宫":["Musée du Louvre","Louvre Museum"],
 "埃菲尔铁塔":["Tour Eiffel","Eiffel Tower"],
 "奥赛博物馆":["Musée d'Orsay","Orsay Museum"],
-"蒙马特高地与圣心堂":["Montmartre · Basilique du Sacré-Cœur","Montmartre & Sacré-Cœur"],
+"蒙马特高地与圣心堂":["Montmartre et le Sacré-Cœur","Montmartre & Sacré-Cœur"],
 "圣礼拜堂":["Sainte-Chapelle","Holy Chapel"],
 "凯旋门":["Arc de Triomphe","Triumphal Arch"],
 "巴黎圣母院":["Cathédrale Notre-Dame de Paris","Notre-Dame Cathedral"],
@@ -1044,7 +1044,7 @@ const I18N = {
 "香榭丽舍大街":["Avenue des Champs-Élysées","Champs-Élysées Avenue"],
 "杜乐丽花园":["Jardin des Tuileries","Tuileries Garden"],
 "卢森堡公园":["Jardin du Luxembourg","Luxembourg Gardens"],
-"玛黑区与孚日广场":["Le Marais · Place des Vosges","Marais & Place des Vosges"],
+"玛黑区与孚日广场":["Le Marais et la place des Vosges","Marais & Place des Vosges"],
 "蒙帕纳斯大厦":["Tour Montparnasse","Montparnasse Tower"],
 "圣日耳曼德佩":["Saint-Germain-des-Prés","Saint-Germain-des-Prés"],
 "斗兽场":["Colosseo","Colosseum"],
@@ -1061,7 +1061,7 @@ const I18N = {
 "鲜花广场":["Campo de' Fiori","Field of Flowers Square"],
 "圣马可广场":["Piazza San Marco","St. Mark's Square"],
 "总督宫":["Palazzo Ducale","Doge's Palace"],
-"大运河与里亚托桥":["Canal Grande · Ponte di Rialto","Grand Canal & Rialto Bridge"],
+"大运河与里亚托桥":["Canal Grande e Ponte di Rialto","Grand Canal & Rialto Bridge"],
 "里亚托桥":["Ponte di Rialto","Rialto Bridge"],
 "布拉诺岛":["Burano","Burano"],
 "狂欢节面具":["Maschere di Carnevale","Carnival Masks"],
@@ -1078,7 +1078,7 @@ const I18N = {
 "商业广场":["Praça do Comércio","Commerce Square"],
 "罗卡角":["Cabo da Roca","Cape Roca"],
 "贝伦蛋挞店":["Pastéis de Belém","Belém Pastry Shop"],
-"希亚多与上城":["Chiado · Bairro Alto","Chiado & Bairro Alto"],
+"希亚多与上城":["Chiado e Bairro Alto","Chiado & Bairro Alto"],
 "圣家堂":["Basílica de la Sagrada Família","Sagrada Família Basilica"],
 "米拉之家":["Casa Milà","La Pedrera"],
 "巴特罗之家":["Casa Batlló","Batlló House"],
@@ -1089,7 +1089,7 @@ const I18N = {
 "蒙特惠奇山":["Montjuïc","Montjuïc Hill"],
 "毕加索博物馆":["Museu Picasso","Picasso Museum"],
 "波盖利亚市场":["Mercat de la Boqueria","Boqueria Market"],
-"巴塞罗那海滩与奥林匹克港":["Platja de la Barceloneta · Port Olímpic","Barceloneta Beach & Olympic Port"],
+"巴塞罗那海滩与奥林匹克港":["Platja de la Barceloneta i Port Olímpic","Barceloneta Beach & Olympic Port"],
 "泰德火山":["Teide","Mount Teide"],
 "泰德缆车":["Teleférico del Teide","Teide Cable Car"],
 "马斯卡峡谷":["Barranco de Masca","Masca Gorge"],
@@ -1100,7 +1100,7 @@ const I18N = {
 "加拉奇科":["Garachico","Garachico"],
 "蒂曼法亚国家公园":["Parque Nacional de Timanfaya","Timanfaya National Park"],
 "哈迈奥斯水上洞":["Jameos del Agua","Jameos del Agua"],
-"绿湖":["Lago Verde · El Golfo","Green Lake"],
+"绿湖":["Lago Verde (El Golfo)","Green Lake"],
 "仙人掌花园":["Jardín de Cactus","Cactus Garden"],
 "白沙滩":["Playa Blanca","White Beach"],
 "拉赫里亚葡萄园":["La Geria","La Geria Vineyards"],
@@ -1115,7 +1115,7 @@ function openDetail(i){
   document.getElementById("dname").textContent = s.name;
   const nm = I18N[s.name], sub = document.getElementById("dsub");
   if(nm){
-    sub.textContent = nm[0] === nm[1] ? nm[0] : `${nm[0]} · ${nm[1]}`;
+    sub.textContent = nm[0] === nm[1] ? nm[0] : `${nm[0]} / ${nm[1]}`;
     sub.style.display = "";
   } else {
     sub.textContent = "";
