@@ -1,0 +1,1352 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f5f2">
+<title>欧洲春节行</title>
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="欧洲春节行">
+<meta property="og:title" content="欧洲春节行">
+<meta property="og:description" content="2027年2月 · 6人 · 23天 · 巴黎 罗马 威尼斯 里斯本 巴塞罗那 加纳利群岛 米兰">
+<meta property="og:image" content="https://tang-yixiao.github.io/europe-2027/icon/share-cover.png">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="800">
+<meta property="og:url" content="https://tang-yixiao.github.io/europe-2027/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://tang-yixiao.github.io/europe-2027/icon/share-cover.png">
+<style>#wxthumb{position:absolute;left:-9999px;top:0;width:300px;height:300px;opacity:0;pointer-events:none}</style>
+
+<link rel="icon" href="./icon/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="./icon/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="./icon/icon-180.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<style>
+:root{
+  --bg:#f6f5f2; --fg:#17171a; --sub:#8b8b93; --faint:#b4b4bb;
+  --glass:rgba(255,255,255,.72); --glass-line:rgba(255,255,255,.85);
+  --edge:rgba(22,22,30,.06); --shadow:0 1px 1px rgba(22,22,30,.03),0 12px 32px -16px rgba(22,22,30,.2);
+  --muted:rgba(22,22,30,.045);
+  --paris:#4a76c9; --paris-ink:#2b4f97; --paris-bg:rgba(74,118,201,.15);
+  --rome:#2f948a; --rome-ink:#1a6b63; --rome-bg:rgba(47,148,138,.15);
+  --venice:#d9695a; --venice-ink:#ad3f2c; --venice-bg:rgba(217,105,90,.16);
+  --barcelona:#7b62bd; --barcelona-ink:#553e93; --barcelona-bg:rgba(123,98,189,.15);
+  --lisbon:#c2872e; --lisbon-ink:#8e5f12; --lisbon-bg:rgba(194,135,46,.17);
+  --tenerife:#3a9460; --tenerife-ink:#1f6b3f; --tenerife-bg:rgba(58,148,96,.15);
+  --lanzarote:#c9534b; --lanzarote-ink:#a33229; --lanzarote-bg:rgba(201,83,75,.16);
+  --milan:#bd5a94; --milan-ink:#96356c; --milan-bg:rgba(189,90,148,.15);
+  --home:#a09b93; --home-ink:#6f6a62; --home-bg:rgba(160,155,147,.18);
+  /* fluid type: scales with the viewport so the page reads the same on a 360
+     phone and a 430 phone; --pad stays a fixed gutter on both sides */
+  --u:clamp(1px,0.27vw,1.18px);
+  --fs-2xs:calc(10.5*var(--u)); --fs-xs:calc(10.5*var(--u)); --fs-s:calc(11.5*var(--u));
+  --fs-b:calc(13.5*var(--u)); --fs-m:calc(13.5*var(--u)); --fs-l:calc(15*var(--u));
+  --fs-xl:calc(17*var(--u)); --fs-2xl:calc(20*var(--u)); --fs-title:calc(32*var(--u));
+  --pad:20px; --nav-h:64px; --r:20px;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0e0e10; --fg:#f2f1ee; --sub:#8e8e96; --faint:#5e5e66;
+    --glass:rgba(30,30,33,.62); --glass-line:rgba(255,255,255,.08);
+    --edge:rgba(255,255,255,.07); --shadow:0 1px 1px rgba(0,0,0,.3),0 14px 34px -16px rgba(0,0,0,.7);
+    --muted:rgba(255,255,255,.06);
+    --paris:#6b93de; --paris-ink:#a9c2f2; --paris-bg:rgba(107,147,222,.20);
+    --rome:#45ada3; --rome-ink:#8fd6cf; --rome-bg:rgba(69,173,163,.20);
+    --venice:#e88173; --venice-ink:#f4b3a8; --venice-bg:rgba(232,129,115,.20);
+    --barcelona:#9a83d2; --barcelona-ink:#c6b6ee; --barcelona-bg:rgba(154,131,210,.20);
+    --lisbon:#dba24a; --lisbon-ink:#eecb95; --lisbon-bg:rgba(219,162,74,.20);
+    --tenerife:#55b27b; --tenerife-ink:#9fdab7; --tenerife-bg:rgba(85,178,123,.20);
+    --lanzarote:#de6c64; --lanzarote-ink:#f1aaa3; --lanzarote-bg:rgba(222,108,100,.20);
+    --milan:#d178ac; --milan-ink:#e9b3d2; --milan-bg:rgba(209,120,172,.20);
+    --home:#8e8a83; --home-ink:#b9b5ae; --home-bg:rgba(142,138,131,.20);
+  }
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg);color:var(--fg);
+  font:400 15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  padding-bottom:calc(var(--nav-h) + env(safe-area-inset-bottom) + 34px);
+  -webkit-font-smoothing:antialiased;
+}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
+img{display:block;width:100%;height:100%;object-fit:cover}
+
+.aurora{position:fixed;inset:0 0 auto 0;height:360px;overflow:hidden;pointer-events:none;z-index:0}
+.aurora i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.4}
+.aurora i:nth-child(1){width:300px;height:300px;left:-70px;top:-120px;background:var(--paris)}
+.aurora i:nth-child(2){width:260px;height:260px;right:-50px;top:-100px;background:var(--venice);opacity:.28}
+.aurora i:nth-child(3){width:280px;height:280px;left:32%;top:-170px;background:var(--barcelona);opacity:.24}
+
+.page{display:none;position:relative;z-index:1;min-height:100vh}
+.page.on{display:block}
+/* ---------- pinned, shrinking page title ---------- */
+/* The header is fixed, i.e. out of the document flow, so shrinking it reclaims
+   real space without moving any content. That also removes the feedback loop
+   that made the title flicker when it was sticky and its height changed. */
+.phead{
+  position:fixed;top:0;left:0;right:0;z-index:20;
+  padding:calc(env(safe-area-inset-top) + 26px) var(--pad) 16px;
+  transition:padding .34s cubic-bezier(.22,.8,.28,1);
+}
+.phead::before{
+  content:"";position:absolute;inset:0;z-index:-1;opacity:0;
+  background:color-mix(in srgb,var(--bg) 82%,transparent);
+  backdrop-filter:saturate(1.6) blur(20px);-webkit-backdrop-filter:saturate(1.6) blur(20px);
+  border-bottom:.5px solid var(--edge);
+  transition:opacity .34s;
+}
+.ptitle{display:flex;align-items:center;gap:calc(11*var(--u))}
+.logo{flex:none;color:var(--fg);transition:width .34s cubic-bezier(.22,.8,.28,1),height .34s cubic-bezier(.22,.8,.28,1)}
+.logo-d{width:calc(32*var(--u));height:calc(32*var(--u))}
+.phead.shrunk .logo-d{width:21px;height:21px}
+.phead h1{
+  margin:0;font-size:var(--fs-title);font-weight:600;letter-spacing:-.025em;line-height:1.15;
+  transition:font-size .34s cubic-bezier(.22,.8,.28,1);
+}
+.phead p{
+  margin:6px 0 0;font-size:var(--fs-m);color:var(--sub);font-variant-numeric:tabular-nums;
+  max-height:20px;overflow:hidden;transition:max-height .3s,opacity .25s,margin .3s;
+}
+.phead.shrunk{padding-top:calc(env(safe-area-inset-top) + 12px);padding-bottom:11px}
+.phead.shrunk::before{opacity:1}
+.phead.shrunk h1{font-size:calc(19*var(--u))}
+.phead.shrunk p{max-height:0;opacity:0;margin-top:0}
+/* the page starts below the full-size header; the names row sticks under the shrunk one */
+.page{padding-top:var(--head-full,110px)}
+.sec{padding:22px var(--pad) 10px;font-size:calc(12*var(--u));font-weight:500;color:var(--sub);letter-spacing:.04em}
+
+/* ---------- overview: rounded stays + scroll focus ---------- */
+.lanes{padding:0 var(--pad);position:relative}
+/* the names row lives inside the fixed title bar, so it needs no backdrop of its own
+   and never floats over the dates */
+.lane-head{
+  display:grid;grid-template-columns:calc(40*var(--u)) 1fr;
+  padding:10px 0 8px;
+}
+.lane-names{display:grid;grid-template-columns:repeat(6,1fr);gap:calc(13*var(--u));text-align:center;font-size:var(--fs-b);font-weight:500;color:var(--sub)}
+.lane-wrap{display:grid;grid-template-columns:calc(40*var(--u)) 1fr;position:relative}
+.lane-body{
+  position:relative;display:grid;grid-template-columns:repeat(6,1fr);gap:calc(13*var(--u));
+  --fy:260px;
+}
+.lane-col{position:relative}
+.date{
+  position:absolute;left:0;right:0;display:flex;align-items:center;justify-content:flex-end;padding-right:10px;
+  font-size:var(--fs-b);color:var(--faint);font-variant-numeric:tabular-nums;
+  transition:color .3s,transform .3s;
+}
+.date.cur{color:var(--fg);font-weight:600}
+.seg{position:absolute;left:0;right:0;display:flex;align-items:center;justify-content:center;
+  font-size:var(--fs-2xs);font-weight:600;line-height:1;overflow:hidden;white-space:nowrap;
+  letter-spacing:.1em;font-variant-numeric:tabular-nums;
+  border-radius:10px;cursor:pointer;
+  opacity:0;transform:translateY(16px) scale(.96);
+  transition:opacity .6s cubic-bezier(.2,.7,.3,1),transform .6s cubic-bezier(.2,.7,.3,1),box-shadow .4s;
+}
+.seg.in{opacity:1;transform:none}
+/* emphasis stays inside the lane: no scaling and no outer shadow, so nothing bleeds into neighbours */
+.seg.in.hot{filter:saturate(1.18)}
+.seg.tbd{cursor:default;letter-spacing:.02em;font-size:calc(9*var(--u))}
+.seg.tiny{font-size:calc(8.5*var(--u));letter-spacing:.04em}
+/* the focus band reaches past the date column on the left and the last stay on the
+   right, so the row reads as one unit; it sits behind the stays (z-index 0) */
+.focus{
+  position:absolute;top:var(--fy);height:44px;margin-top:-22px;pointer-events:none;z-index:3;
+  left:calc(-36 * var(--u));right:-7px;
+  border-radius:12px;background:color-mix(in srgb,var(--fg) 5.5%,transparent);
+}
+.spacer{flex:none}
+.dates{position:relative}
+.date{
+  position:absolute;left:0;right:0;display:flex;align-items:center;justify-content:flex-end;padding-right:10px;
+  font-size:calc(12*var(--u));color:var(--faint);font-variant-numeric:tabular-nums;
+  transition:color .3s,transform .3s,font-weight .3s;
+}
+.date.cur{color:var(--fg);font-weight:600;transform:scale(1.28)}
+/* sits in the empty cell left of the names, directly above the date column */
+.nowdate{
+  display:flex;align-items:center;justify-content:flex-end;padding-right:9px;
+  font-size:var(--fs-m);font-weight:600;color:var(--fg);font-variant-numeric:tabular-nums;
+  white-space:nowrap;
+}
+/* pinned to the bottom of the viewport while the stays scroll underneath */
+.legend{
+  position:sticky;bottom:var(--nav-clear,104px);z-index:6;
+  display:flex;flex-wrap:wrap;justify-content:center;gap:8px 14px;margin-top:20px;
+  padding:11px 14px;border-radius:16px;
+  background:color-mix(in srgb,var(--bg) 78%,transparent);
+  border:.5px solid var(--edge);
+  backdrop-filter:saturate(1.6) blur(20px);-webkit-backdrop-filter:saturate(1.6) blur(20px);
+  font-size:var(--fs-s);color:var(--sub);
+}
+.legend span{display:flex;align-items:center;gap:6px}
+.legend b{width:9px;height:9px;border-radius:50%;display:block}
+.legend b.tbd{background:transparent;border:1px dashed var(--faint)}
+
+/* ---------- cards ---------- */
+.cards{padding:0 var(--pad) 24px;display:flex;flex-direction:column;gap:12px}
+.card{
+  background:var(--glass);border:.5px solid var(--glass-line);border-radius:var(--r);
+  box-shadow:var(--shadow);padding:16px;
+  backdrop-filter:blur(22px) saturate(1.6);-webkit-backdrop-filter:blur(22px) saturate(1.6);
+}
+.card.tbd{background:transparent;border:.5px dashed var(--faint);box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+.card-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.brand{font-size:calc(12*var(--u));color:var(--sub)}
+.pill{font-size:calc(10.5*var(--u));padding:3px 9px;border-radius:999px;background:var(--muted);color:var(--sub);white-space:nowrap}
+.pill.ok{background:color-mix(in srgb,var(--tenerife) 13%,transparent);color:var(--tenerife)}
+.route{font-size:calc(18*var(--u));font-weight:600;letter-spacing:-.02em;margin:0 0 8px;line-height:1.35}
+.times{display:flex;align-items:baseline;gap:9px;font-size:calc(15*var(--u));font-variant-numeric:tabular-nums}
+.times span{color:var(--faint);font-size:calc(12*var(--u))}
+.meta{margin-top:10px;font-size:calc(12.5*var(--u));color:var(--sub)}
+.hotel-name{font-size:calc(17*var(--u));font-weight:600;letter-spacing:-.015em;margin:0 0 5px;line-height:1.35}
+.hotel-dates{font-size:calc(13*var(--u));color:var(--sub);font-variant-numeric:tabular-nums}
+
+/* ---------- flights ---------- */
+.segbar{display:flex;gap:2px;margin:0 var(--pad) 12px;padding:3px;border-radius:999px;background:var(--muted);width:fit-content}
+.segb{padding:7px 15px;border-radius:999px;font-size:calc(12.5*var(--u));color:var(--sub);transition:background .25s,color .25s}
+.segb.on{background:var(--fg);color:var(--bg)}
+.flights{padding:0 var(--pad) 24px;display:flex;flex-direction:column;gap:10px}
+.fl{
+  display:grid;grid-template-columns:58px 1fr;
+  background:var(--glass);border:.5px solid var(--glass-line);border-radius:var(--r);box-shadow:var(--shadow);
+  backdrop-filter:blur(22px) saturate(1.6);-webkit-backdrop-filter:blur(22px) saturate(1.6);
+  overflow:hidden;
+}
+.fl-date{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+  border-right:.5px solid var(--edge);background:var(--muted);
+}
+.fl-date b{font-size:calc(14*var(--u));font-weight:600;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.fl-date i{font-style:normal;font-size:calc(11*var(--u));color:var(--faint)}
+.fl-main{padding:13px 14px 13px}
+.fl-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.fl-brand{display:flex;align-items:center;gap:8px;min-width:0}
+.fl-brand img{height:15px;width:auto;max-width:76px;object-fit:contain;flex:none}
+.fl-brand em{font-style:normal;font-size:calc(11.5*var(--u));color:var(--sub);font-variant-numeric:tabular-nums;white-space:nowrap}
+.fl-route{font-size:calc(15*var(--u));font-weight:600;letter-spacing:-.015em;margin:0 0 7px;line-height:1.4}
+.fl-route em{font-style:normal;font-weight:400;font-size:calc(11*var(--u));color:var(--sub)}
+.fl-times{display:flex;align-items:center;gap:10px;font-variant-numeric:tabular-nums}
+.fl-times b{font-size:calc(16*var(--u));font-weight:600;letter-spacing:-.01em}
+.fl-dur{flex:1;font-size:calc(11*var(--u));color:var(--faint);text-align:center;position:relative}
+.fl-dur::before,.fl-dur::after{content:"";position:absolute;top:50%;width:calc(50% - 26px);height:.5px;background:var(--edge)}
+.fl-dur::before{left:0}.fl-dur::after{right:0}
+.fl-note{font-size:calc(11.5*var(--u));color:var(--sub);margin-top:6px}
+.fl-who{display:flex;flex-wrap:wrap;gap:4px;margin-top:9px}
+.fl-who span{font-size:calc(11*var(--u));padding:2px 8px;border-radius:7px;background:var(--muted);color:var(--sub)}
+.fl-todo{background:transparent;border:.5px dashed var(--faint);box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+.fl-todo .fl-date{background:transparent}
+.fl-todo .fl-route{color:var(--sub);font-weight:500}
+.empty{padding:40px 0;text-align:center;font-size:calc(13*var(--u));color:var(--faint)}
+
+/* ---------- hotels: two-up vertical cards ---------- */
+.hgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:0 var(--pad) 24px}
+.hcard{
+  background:var(--glass);border:.5px solid var(--glass-line);border-radius:18px;box-shadow:var(--shadow);
+  backdrop-filter:blur(22px) saturate(1.6);-webkit-backdrop-filter:blur(22px) saturate(1.6);
+  overflow:hidden;display:flex;flex-direction:column;
+}
+.hcard-img{height:112px;background:var(--muted);position:relative}
+.hcard-b{padding:11px 12px 13px;flex:1}
+.hcard-city{font-size:calc(11*var(--u));color:var(--sub)}
+.hcard-name{font-size:calc(14*var(--u));font-weight:600;letter-spacing:-.015em;line-height:1.35;margin:3px 0 6px}
+.hcard-dates{font-size:calc(12*var(--u));color:var(--sub);font-variant-numeric:tabular-nums}
+.hcard-note{font-size:calc(11*var(--u));color:var(--faint);margin-top:4px;line-height:1.5}
+.stay{
+  display:flex;align-items:center;gap:13px;padding:13px 15px;border-radius:15px;
+  border:.5px dashed var(--faint);background:transparent;
+}
+.stay-i{
+  flex:none;width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-size:calc(11*var(--u));color:var(--sub);background:var(--muted);
+}
+.stay-main{flex:1;min-width:0}
+.stay-city{font-size:calc(14.5*var(--u));font-weight:600;letter-spacing:-.015em;line-height:1.3}
+.stay-meta{font-size:calc(11.5*var(--u));color:var(--sub);margin-top:2px;font-variant-numeric:tabular-nums}
+.stay-who{flex:none;font-size:calc(11*var(--u));color:var(--faint);text-align:right;max-width:34%}
+.hcard-todo{background:transparent;border:.5px dashed var(--faint);box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+.hcard-todo .hcard-b{padding:14px 12px}
+
+/* ---------- spots: tilted cover-flow ---------- */
+/* side padding lets the first and last cities pull inward instead of sitting flush */
+.citybar{display:flex;gap:8px;overflow-x:auto;padding:0 var(--pad) 20px;scrollbar-width:none}
+.citybar::-webkit-scrollbar{display:none}
+.chip{
+  flex:none;padding:8px 15px;border-radius:999px;font-size:calc(13*var(--u));white-space:nowrap;color:var(--sub);
+  background:var(--glass);border:.5px solid var(--glass-line);box-shadow:var(--shadow);
+  backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);transition:background .25s,color .25s;
+}
+.chip.on{background:var(--fg);color:var(--bg);border-color:transparent;box-shadow:0 8px 20px -10px rgba(22,22,30,.6)}
+/* overflow:hidden on the perspective parent would flatten a preserve-3d child and
+   scatter the cards, so the deck stays a plain layer and depth comes from rotateY alone */
+/* the spots page is a viewport-height shell: the dots sit on the viewport's
+   vertical centre, the deck centres between them and the city pills, and the
+   intro block centres between them and the nav. Heights come from --deck-h /
+   --intr-h, set in JS from live measurements. */
+/* overflow-x must be pinned: the fanned side cards stick out past the screen edge, and
+   a vertical-scroll container otherwise offers them as a horizontal pan too */
+#p-spots.on{display:flex;flex-direction:column;min-height:100dvh;overflow-y:auto;overflow-x:hidden;padding-bottom:var(--nav-gap,84px)}
+body.onspots{padding-bottom:0}
+.zone{flex:none;display:flex;align-items:center;justify-content:center;min-height:0}
+.zone.top{flex:none;padding:12px 0 0}
+.zone.bot{flex:1 1 auto;align-items:center;min-height:0}
+.stage{position:relative;perspective:900px;overflow:visible;touch-action:pan-y;width:100%}
+.deck{position:absolute;inset:0;transition:transform .3s cubic-bezier(.22,.8,.28,1)}
+.scard{
+  position:absolute;left:50%;top:0;width:292px;margin-left:-146px;overflow:hidden;
+  background:var(--glass);border:.5px solid var(--glass-line);border-radius:28px;
+  box-shadow:0 2px 4px rgba(22,22,30,.04),0 24px 50px -24px rgba(22,22,30,.45);
+  backdrop-filter:blur(22px) saturate(1.6);-webkit-backdrop-filter:blur(22px) saturate(1.6);
+  transition:transform .5s cubic-bezier(.22,.8,.28,1),opacity .5s,filter .5s;
+}
+.scard-img{height:var(--img-h,214px);background:var(--muted)}
+.scard-body{padding:16px 20px 20px}
+.scard-name{font-size:calc(20*var(--u));font-weight:600;letter-spacing:-.02em;margin:0}
+.scard-tag{font-size:calc(13.5*var(--u));color:var(--sub);margin:6px 0 0;line-height:1.55;min-height:40px}
+.scard-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:12px}
+/* on very short screens the tagline cannot fit inside the deck band; it is
+   already repeated in the intro block, so drop it and give the photo the room */
+@media (max-height: 720px){
+  .scard-tag{display:none}
+  .scard-body{padding:13px 18px 15px}
+  .scard-name{font-size:calc(17*var(--u))}
+  .sintro{padding:15px 17px}
+  .sintro-text{line-height:1.62}
+  .sintro-foot{padding-top:12px}
+}
+.scard-tags span{font-size:calc(10.5*var(--u));padding:3px 9px;border-radius:8px;background:var(--muted);color:var(--sub)}
+.dots{flex:none;display:flex;justify-content:center;gap:7px;padding:0;height:18px;align-items:center;margin:11px 0}
+.dots i{width:6px;height:6px;border-radius:3px;background:var(--faint);opacity:.5;transition:width .3s,opacity .3s,background .3s}
+.dots i.on{width:20px;opacity:1;background:var(--fg)}
+
+/* the focused spot's intro, one block that swaps as the deck turns */
+.sintro{
+  margin:0 var(--pad);padding:18px 20px 18px;border-radius:22px;text-align:left;
+  display:flex;flex-direction:column;
+  background:var(--glass);border:.5px solid var(--glass-line);box-shadow:var(--shadow);
+  backdrop-filter:blur(22px) saturate(1.6);-webkit-backdrop-filter:blur(22px) saturate(1.6);
+}
+.sintro-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:9px}
+.sintro-name{font-size:calc(12*var(--u));font-weight:500;letter-spacing:.06em;color:var(--sub);margin:0;line-height:1.4}
+.sintro-area{font-size:calc(11.5*var(--u));color:var(--faint);flex:none}
+.sintro-text{font-size:calc(14*var(--u));line-height:1.72;color:var(--fg);margin:0}
+.sintro-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:16px}
+.sintro-tags{display:flex;flex-wrap:wrap;gap:5px}
+.sintro-tags span{font-size:calc(10.5*var(--u));padding:3px 9px;border-radius:8px;background:var(--muted);color:var(--sub)}
+.sintro-more{
+  font-size:calc(12.5*var(--u));color:var(--sub);flex:none;
+  display:flex;align-items:center;gap:4px;padding:7px 12px;border-radius:999px;background:var(--muted);
+}
+
+/* ---------- detail ---------- */
+.detail{position:fixed;inset:0;z-index:60;background:var(--bg);display:none;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.detail.on{display:block}
+.dhero{height:330px;background:var(--muted);position:relative}
+.dhero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.36) 0,rgba(0,0,0,0) 30%,rgba(0,0,0,0) 46%,rgba(0,0,0,.66) 100%)}
+.dback{
+  position:absolute;left:14px;top:calc(env(safe-area-inset-top) + 14px);z-index:2;
+  width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:rgba(255,255,255,.24);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border:.5px solid rgba(255,255,255,.4);color:#fff;font-size:calc(19*var(--u));line-height:1;
+}
+.dback.rip{position:absolute}
+.dcount{
+  position:absolute;right:14px;top:calc(env(safe-area-inset-top) + 14px);z-index:2;
+  padding:6px 11px;border-radius:999px;font-size:calc(11*var(--u));color:#fff;
+  background:rgba(0,0,0,.3);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  font-variant-numeric:tabular-nums;
+}
+.dtitle{position:absolute;left:var(--pad);right:var(--pad);bottom:22px;z-index:2;color:#fff}
+.dtitle h2{margin:0;font-size:calc(25*var(--u));font-weight:600;letter-spacing:-.025em;line-height:1.2}
+.dtitle p{margin:6px 0 0;font-size:calc(13*var(--u));opacity:.86}
+.dbody{padding:24px var(--pad) calc(env(safe-area-inset-bottom) + 40px)}
+.dbody p{font-size:calc(15*var(--u));line-height:1.8;margin:0 0 15px}
+.dinfo{margin-top:6px;background:var(--glass);border:.5px solid var(--glass-line);border-radius:var(--r);box-shadow:var(--shadow);padding:4px 16px;backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px)}
+.drow{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:.5px solid var(--edge);font-size:calc(14*var(--u))}
+.drow:last-child{border-bottom:0}
+.drow span{color:var(--sub);flex:none}
+.drow b{font-weight:500;text-align:right}
+.dbook{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;
+  padding:15px 18px;border-radius:var(--r);background:var(--fg);color:var(--bg);
+  text-decoration:none;box-shadow:0 10px 26px -12px rgba(22,22,30,.55);
+  transition:transform .2s;
+}
+.dbook:active{transform:scale(.985)}
+.dbook[href=""],.dbook:not([href]){background:var(--muted);color:var(--sub);box-shadow:none}
+.dbook-t{font-size:calc(15*var(--u));font-weight:600;letter-spacing:-.01em;flex:none}
+.dbook-u{font-size:calc(11.5*var(--u));opacity:.7;text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dbook[href=""] .dbook-u,.dbook:not([href]) .dbook-u{opacity:1}
+.hname-zh{font-size:calc(15*var(--u));color:var(--sub);margin:0 0 18px;line-height:1.5}
+.hnote{font-size:calc(12*var(--u));color:var(--faint);margin:14px 0 0;line-height:1.6}
+.drow-stack{flex-direction:column;align-items:stretch;gap:7px}
+.drow-stack>span{flex:none}
+.copyable{display:flex;align-items:flex-start;gap:12px;width:100%}
+.copyable .cv{flex:1;text-align:left;font-weight:400;line-height:1.5}
+.copy-btn{flex:none;font-size:calc(11*var(--u));padding:4px 10px;border-radius:8px;background:var(--muted);color:var(--sub);white-space:nowrap}
+.copy-btn.done{background:color-mix(in srgb,var(--tenerife) 16%,transparent);color:var(--tenerife)}
+.hcard-zh{font-size:calc(11*var(--u));color:var(--sub);line-height:1.4;margin:2px 0 6px}
+.dgal{margin:26px calc(var(--pad) * -1) 0;display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--pad) 4px;scrollbar-width:none}
+.dgal::-webkit-scrollbar{display:none}
+.dgal figure{flex:none;width:296px;margin:0;scroll-snap-align:center;border-radius:20px;overflow:hidden;background:var(--muted)}
+.dgal img{height:210px}
+.dgal figcaption{padding:9px 14px 12px;font-size:calc(11*var(--u));color:var(--sub);line-height:1.6;background:var(--glass)}
+.dgal figcaption a{color:inherit}
+
+/* ---------- floating nav ---------- */
+.nav{
+  position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 12px);z-index:40;
+  transform:translateX(-50%);display:flex;gap:2px;padding:6px;
+  background:var(--glass);border:.5px solid var(--glass-line);border-radius:999px;
+  box-shadow:0 2px 6px rgba(22,22,30,.06),0 18px 40px -14px rgba(22,22,30,.35);
+  backdrop-filter:saturate(1.8) blur(26px);-webkit-backdrop-filter:saturate(1.8) blur(26px);
+}
+/* the moving pill lives behind the tabs; JS drives it from the active tab's own
+   rect, so it stays glued to the tab while the labels re-flow around it */
+.nav-ind{
+  position:absolute;top:6px;bottom:6px;left:0;width:44px;border-radius:999px;
+  background:var(--fg);pointer-events:none;will-change:transform,width;
+}
+.nb{
+  position:relative;z-index:1;display:flex;align-items:center;gap:6px;padding:9px 13px;border-radius:999px;
+  color:var(--sub);font-size:calc(12*var(--u));font-weight:500;white-space:nowrap;
+  transition:color .3s;
+}
+.nb svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none;transform-origin:50% 50%}
+.nb.on svg{animation:nbpop .46s cubic-bezier(.3,.9,.35,1.25)}
+@keyframes nbpop{0%{transform:scale(.8)}58%{transform:scale(1.1)}100%{transform:scale(1)}}
+/* the outgoing label clears out immediately, the incoming one waits for the pill to
+   land: if both ran together the half-drawn old label sat outside the black pill and
+   the bar looked like it was being torn sideways */
+.nb span{
+  max-width:0;overflow:hidden;opacity:0;transform:translateX(-5px);
+  transition:max-width .2s cubic-bezier(.4,0,.6,1),opacity .13s,transform .2s;
+}
+.nb.on{color:var(--bg)}
+.nb.on span{
+  max-width:var(--lw,40px);opacity:1;transform:translateX(0);
+  transition:max-width .24s cubic-bezier(.22,.8,.28,1) .16s,opacity .16s .18s,
+    transform .26s cubic-bezier(.22,.8,.28,1) .16s;
+}
+
+@media (prefers-reduced-motion:reduce){
+  .nb.on svg{animation:none}
+  .nb span{transition:none}
+}
+
+/* keep this scoped to the element being measured: putting it on <html> freezes the
+   whole document for a frame and kills the tab pill's transition on every switch */
+.noanim,.noanim *{transition:none !important;animation:none !important}
+.rip{position:relative;overflow:hidden}
+/* .rip sits at the end of the sheet, so it would reset the positioning of any
+   absolutely placed element that carries it. Re-assert those here. */
+.scard.rip,.dback.rip{position:absolute}
+.ripple{position:absolute;border-radius:50%;background:currentColor;opacity:.16;transform:scale(0);animation:rip .6s cubic-bezier(.2,.7,.3,1);pointer-events:none}
+@keyframes rip{to{transform:scale(1);opacity:0}}
+
+/* scroll reveal for every list page */
+.rv{opacity:0;transform:translateY(22px) scale(.985);transition:opacity .65s cubic-bezier(.2,.7,.3,1),transform .65s cubic-bezier(.2,.7,.3,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .ripple{display:none}.seg,.rv{opacity:1;transform:none;transition:none}
+  .scard,.nb,.nb span,.date,.phead,.phead h1,.phead p,.phead::before{transition:none}
+}
+</style>
+</head>
+<body>
+<img id="wxthumb" src="./icon/share-cover.png" width="300" height="300" alt="">
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<section class="page on" id="p-overview">
+  <div class="phead">
+    <div class="ptitle"><svg class="logo logo-d" viewBox="0 0 32 32" role="img" aria-label="2027年2月欧洲家庭聚会"><g fill="currentColor"><path transform="translate(16,4.6)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(25.87,10.3)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(25.87,21.7)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(16,27.4)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(6.13,21.7)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(6.13,10.3)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/></g></svg><h1>总览</h1></div><p>6人 · 23天</p>
+    <div class="lane-head"><div class="nowdate" id="nowdate"></div><div class="lane-names" id="names"></div></div>
+  </div>
+  <div class="spacer" id="sp-top"></div>
+  <div class="lanes">
+    <div class="lane-wrap"><div class="dates" id="dates"></div><div class="lane-body" id="lanes"></div></div>
+    <div class="legend" id="legend"></div>
+  </div>
+  <div class="spacer" id="sp-bot"></div>
+</section>
+
+<section class="page" id="p-flights">
+  <div class="phead"><div class="ptitle"><svg class="logo logo-d" viewBox="0 0 32 32" role="img" aria-label="2027年2月欧洲家庭聚会"><g fill="currentColor"><path transform="translate(16,4.6)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(25.87,10.3)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(25.87,21.7)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(16,27.4)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(6.13,21.7)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(6.13,10.3)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/></g></svg><h1>机票</h1></div><p id="fl-count"></p></div>
+  <div class="segbar" id="fl-stat"></div>
+  <div class="citybar" id="fl-who"></div>
+  <div class="flights" id="flights"></div>
+</section>
+
+<section class="page" id="p-hotels">
+  <div class="phead"><div class="ptitle"><svg class="logo logo-d" viewBox="0 0 32 32" role="img" aria-label="2027年2月欧洲家庭聚会"><g fill="currentColor"><path transform="translate(16,4.6)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(25.87,10.3)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(25.87,21.7)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(16,27.4)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(6.13,21.7)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(6.13,10.3)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/></g></svg><h1>酒店</h1></div><p>以下为签证预定酒店，非实际入住</p></div>
+  <div class="sec">签证用预定单 · 6 份</div>
+  <div class="hgrid" id="hotels"></div>
+  <div class="sec">实际住宿 · 全部待订</div>
+  <div class="cards" id="hotels-stay"></div>
+</section>
+
+<section class="page" id="p-spots">
+  <div class="phead"><div class="ptitle"><svg class="logo logo-d" viewBox="0 0 32 32" role="img" aria-label="2027年2月欧洲家庭聚会"><g fill="currentColor"><path transform="translate(16,4.6)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(25.87,10.3)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(25.87,21.7)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(16,27.4)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(6.13,21.7)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(6.13,10.3)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/></g></svg><h1>景点</h1></div><p id="spotcount"></p></div>
+  <div class="citybar" id="citybar"></div>
+  <div class="zone top"><div class="stage" id="stage"><div class="deck" id="deck"></div></div></div>
+  <div class="dots" id="dots"></div>
+  <div class="zone bot"><button class="sintro rip" id="sintro"></button></div>
+</section>
+
+<section class="page" id="p-todo">
+  <div class="phead"><div class="ptitle"><svg class="logo logo-d" viewBox="0 0 32 32" role="img" aria-label="2027年2月欧洲家庭聚会"><g fill="currentColor"><path transform="translate(16,4.6)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(25.87,10.3)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(25.87,21.7)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(16,27.4)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(6.13,21.7)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/><path transform="translate(6.13,10.3)" d="M0,-3.8 L1.1,-1.1 L3.8,0 L1.1,1.1 L0,3.8 L-1.1,1.1 L-3.8,0 L-1.1,-1.1 Z"/></g></svg><h1>待定</h1></div></div>
+  <div class="cards" id="todo" style="padding-top:6px"></div>
+</section>
+
+<div class="detail" id="detail">
+  <div class="dhero">
+    <img id="dimg" alt="">
+    <button class="dback rip" id="dback" aria-label="返回"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <span class="dcount" id="dcount"></span>
+    <div class="dtitle"><h2 id="dname"></h2><p id="darea"></p></div>
+  </div>
+  <div class="dbody">
+    <div id="dparas"></div>
+    <div class="dinfo" id="drows"></div>
+    <a class="dbook rip" id="dbook-a" target="_blank" rel="noopener">
+      <span class="dbook-t" id="dbook-t"></span>
+      <span class="dbook-u" id="dbook-u"></span>
+    </a>
+    <div class="dgal" id="dgal"></div>
+  </div>
+</div>
+
+<div class="detail" id="hdetail">
+  <div class="dhero">
+    <img id="himg" alt="">
+    <button class="dback rip" id="hback" aria-label="返回"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div class="dtitle"><h2 id="hcity"></h2><p id="hnights"></p></div>
+  </div>
+  <div class="dbody">
+    <p class="hname-zh" id="hname-zh"></p>
+    <div class="dinfo" id="hrows"></div>
+    <p class="hnote" id="hnote"></p>
+  </div>
+</div>
+
+<nav class="nav" id="nav">
+  <i class="nav-ind" aria-hidden="true"></i>
+  <button class="nb on rip" data-p="overview"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg><span>总览</span></button>
+  <button class="nb rip" data-p="flights"><svg viewBox="0 0 24 24"><g transform="rotate(90 12 12)"><path d="M12 2.9c.85 0 1.45.62 1.45 1.45v5.15l6.3 3.75v2.05l-6.3-2.02v4.35l2.05 1.55v1.35L12 21.6l-3.5.88v-1.35l2.05-1.55v-4.35l-6.3 2.02v-2.05l6.3-3.75V4.35c0-.83.6-1.45 1.45-1.45z"/></g></svg><span>机票</span></button>
+  <button class="nb rip" data-p="hotels"><svg viewBox="0 0 24 24"><path d="M2 19v-7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7"/><path d="M4 10V6.5A1.5 1.5 0 0 1 5.5 5h13A1.5 1.5 0 0 1 20 6.5V10"/><path d="M12 5v5"/><path d="M2 17h20"/></svg><span>酒店</span></button>
+  <button class="nb rip" data-p="spots"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.4"/></svg><span>景点</span></button>
+  <button class="nb rip" data-p="todo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 8v4.5M12 15.8h.01"/></svg><span>待定</span></button>
+</nav>
+<script>
+const DATA = {"cities": [{"key": "paris", "name": "巴黎"}, {"key": "rome", "name": "罗马"}, {"key": "venice", "name": "威尼斯"}, {"key": "lisbon", "name": "里斯本"}, {"key": "barcelona", "name": "巴塞罗那"}, {"key": "tenerife", "name": "特内里费"}, {"key": "lanzarote", "name": "兰萨罗特"}], "spots": {"paris": [{"img": "paris-1", "name": "卢浮宫", "tagline": "镇馆三宝在此，《蒙娜丽莎》真迹", "tags": ["需预约", "步行多"], "area": "1区", "paras": ["它最初不是博物馆。1190年腓力二世为防御塞纳河右岸修了一座城堡，后来历代国王不断扩建，成了法国王宫。1682年路易十四把宫廷迁往凡尔赛，卢浮宫一度冷清；真正让它变成今天的样子，是1793年大革命——王室收藏被收归国有并向公众开放，“人民的博物馆”由此诞生。", "它的分量在于跨度。古埃及、古希腊罗马、两河文明、伊斯兰艺术、欧洲绘画与雕塑，几乎每个文明的代表作都能在这里找到。达·芬奇的《蒙娜丽莎》、米洛的《断臂维纳斯》、萨莫色雷斯的《胜利女神》被称为镇馆三宝，三件都在德农馆，同一层能走完。", "想看懂它，别贪多。金字塔下的拿破仑厅是入口，从里沃利街的地下入口进，排队通常比地面金字塔口短一半，还有电梯直达各层，对膝盖友好。馆内指示清楚，先定两三个馆区，比满馆乱转收获大得多。出口是单向的，出去就不能再进。"], "info": [{"k": "门票", "v": "€32 · 非欧洲经济区游客"}, {"k": "建议时长", "v": "3小时"}, {"k": "步行强度", "v": "高"}, {"k": "预约", "v": "官网提前订时段"}], "book": "https://ticket.louvre.fr", "intro": "从12世纪的城堡变成法国王宫，再到1793年大革命中向公众开放，它是世界上参观人数最多的博物馆。藏品从两河流域的汉谟拉比法典一直铺到19世纪的印象派，走完一圈等于横跨六千年。"}, {"img": "paris-2", "name": "埃菲尔铁塔", "tagline": "巴黎地标，整点闪灯5分钟", "tags": ["需预约", "有电梯"], "area": "7区", "paras": ["它诞生时并不受欢迎。1889年巴黎办世博会，工程师古斯塔夫·埃菲尔的公司在两年多里用一万八千块铁件把它拼起来，高约300米，是当时世界最高建筑。包括莫泊桑在内的三百多位文人艺术家联名反对，说它是一根“荒谬的铁烟囱”。它原计划20年后拆除，转折点是塔顶被用作无线电发射天线——军事价值救了它。", "它的美感来自结构本身。整座塔是镂空的铁架，风能从中间穿过去，所以越高越轻；四根塔腿按力学曲线张开，视觉上稳而不笨。塔身有三层观景台，二层是看塞纳河和战神广场最合适的高度，顶层则能望到几十公里外。", "傍晚到夜里最值。日落后每逢整点，塔身会闪灯五分钟，两万个灯泡同时爆闪；从对岸的夏约宫平台（Trocadéro）看过去视野最完整，也是拍全景的经典机位。想省钱可以走楼梯到二层，但上顶层只能坐电梯。"], "info": [{"k": "门票", "v": "€24.10 · 二层电梯"}, {"k": "建议时长", "v": "2小时"}, {"k": "步行强度", "v": "低"}, {"k": "预约", "v": "官网提前订时段"}], "book": "https://ticket.toureiffel.paris", "intro": "1889年世博会的临时建筑，原定20年后拆除，因为塔顶装了无线电天线才留下来。当年巴黎的文化界曾联名抗议它“破坏城市天际线”，如今它成了这座城市最没有争议的符号。"}, {"img": "paris-3", "name": "奥赛博物馆", "tagline": "印象派殿堂，莫奈与梵高", "tags": ["需预约", "步行多"], "area": "7区", "paras": ["一栋差点被拆掉的火车站。1900年为世博会修建的奥赛车站，站台长、层高足，正好适合挂大画。到了20世纪中叶，它的站台长度不够新式列车，功能衰退，1970年代一度面临拆除。经过长期争取，1986年它以博物馆的身份重新开放，保留了大钟、拱顶和原来的站台纵深。", "它填上了卢浮宫和新艺术之间的空白。卢浮宫止于19世纪中叶，蓬皮杜从20世纪起步，中间的印象派正好落在奥赛手里。莫奈的《睡莲》系列、雷诺阿的《煎饼磨坊的舞会》、德加的芭蕾舞者、梵高的《自画像》和《罗纳河上的星夜》，都在这栋楼里。", "五层的印象派长廊是全场精华，沿着塞纳河一侧铺开。走到尽头别急着下楼——巨大钟表盘后面开了观景窗，从表盘内部往外看蒙马特和塞纳河，是全馆最特别的一个视角。整体人流量比卢浮宫小，两三个小时能看得比较从容。"], "info": [{"k": "门票", "v": "€16 · 官网预约"}, {"k": "建议时长", "v": "2小时"}, {"k": "步行强度", "v": "中"}, {"k": "预约", "v": "官网提前订时段"}], "book": "https://billetterie.musee-orsay.fr", "intro": "前身是1900年巴黎世博会建成的火车站，1986年改造成博物馆。它的收藏专攻1848到1914年这六十多年——正好是印象派和后印象派最活跃的年代，莫奈、雷诺阿、德加、梵高的代表作都在这儿。"}, {"img": "paris-4", "name": "蒙马特高地与圣心堂", "tagline": "俯瞰全巴黎的白色教堂", "tags": ["免费", "有台阶"], "area": "18区", "paras": ["它的白是有意为之。外墙用的是一种遇水会渗出方解石的石灰岩，下雨等于自动清洗，所以一百多年过去仍然发白。选址在蒙马特山顶，是1870年普法战争后法国人“赎罪”与重建信心的象征，全国募捐建成。罗马拜占庭风格的多个白色圆顶，在巴黎的灰色屋顶里非常突出。", "山下的街区比教堂更值得逛。19世纪末的蒙马特还没并入巴黎市区，酒税低、房租便宜，画家们聚集在这里。毕加索的洗衣船、梵高住过的公寓、雷诺阿画《煎饼磨坊的舞会》的那家露天舞厅，都在步行范围内。小丘广场上至今坐着一排给人画像的画师。", "教堂本身免费进，登圆顶要另外买票，而且只能现场排队、没有网络票，楼梯窄且陡，但顶上能看到巴黎全景。不进圆顶也值得走教堂前的台阶——那里是俯看巴黎屋顶最好的免费机位之一。台阶多，穿好走的鞋。"], "info": [{"k": "门票", "v": "免费"}, {"k": "建议时长", "v": "2小时"}, {"k": "步行强度", "v": "中"}, {"k": "预约", "v": "无需预约"}], "book": "", "intro": "圣心堂1875年动工、1914年完工，用的是白色石灰岩，雨水一冲反而更白。它脚下的蒙马特在19世纪末是穷画家聚集的贫民区，毕加索、梵高、雷诺阿都住过，波希米亚式的艺术传统从那时延续至今。"}, {"img": "paris-5", "name": "圣礼拜堂", "tagline": "十五世纪彩色玻璃，整面墙都是", "tags": ["需预约", "小而精"], "area": "1区", "paras": ["它是为一件圣物造的“玻璃盒子”。路易九世花重金买下据信是基督受难时戴的荆棘冠，为了存放它，在两年多里建起这座礼拜堂。设计的核心不是墙，是光——工匠把石柱做到极细，把墙面几乎全部换成彩色玻璃，让整间屋子只剩梁柱的骨架和一片发亮的颜色。", "玻璃本身就是一部图说圣经。上层15扇高窗从《创世纪》一路讲到《启示录》，一千多个场景排成序列，中世纪不识字的信徒可以按窗读故事。西端的大玫瑰窗讲《启示录》的异象。这种把结构承重减到极限、把面积让给玻璃的做法，是哥特建筑追求“向上、向光”的极致表现。", "光线的时段很关键。下午西晒时彩窗最通透，颜色最饱和；上午偏暗。它位于西岱岛的司法宫院内，要先过法院安检，队伍常在院子里绕一圈，提前订时段能省不少时间。和旁边的巴黎古监狱有联票，两处加起来刚好半天。"], "info": [{"k": "门票", "v": "€13 · 官网预约"}, {"k": "建议时长", "v": "1小时"}, {"k": "步行强度", "v": "低"}, {"k": "预约", "v": "官网提前订时段"}], "book": "https://tickets.monuments-nationaux.fr", "intro": "路易九世在1240年代为存放基督荆棘冠而建，是辐射式哥特建筑的巅峰。上层礼拜堂四面几乎全是彩绘玻璃，15扇15米高的窗子讲完1113个圣经场景，走进去像被光包住。"}, {"img": "paris-6", "name": "凯旋门", "tagline": "登顶看十二道大道放射", "tags": ["需预约", "有电梯"], "area": "8区", "paras": ["它不只是门，是城市轴线的原点。1806年拿破仑下令建，工程拖到他下台之后，1836年才完成。建筑师把凯旋门放在星形广场的正中，十二条大道以它为圆心散开——“星形广场”这个名字就是这么来的，戴高乐广场是它后来的名字。站在门顶往下看，巴黎的城市结构一目了然。", "雕刻上的分量在于情绪。四组浮雕分别讲1792年义勇军出征、1810年胜利、1815年抵抗、1814年和平。《马赛曲》那组最震撼：自由女神在上方振臂高呼，下方志愿军战士怒吼着向前，是把“群众”作为主角来刻的，在当时的纪念性雕塑里很少见。", "登顶的部分要留时间。284级台阶绕螺旋上行，没有电梯（有预约式电梯但班次少），顶上平台能看到十二条大道的放射线，是理解巴黎格局最好的位置。门下的无名烈士墓每晚18:30有重燃火焰的仪式，虽然简短，但每天都有人来。想拍外观，别站在门正下方，退到香榭丽舍中段或对面人行道，才收得进整座门。"], "info": [{"k": "门票", "v": "€16"}, {"k": "建议时长", "v": "1.5小时"}, {"k": "步行强度", "v": "中"}, {"k": "预约", "v": "官网提前订时段"}], "book": "https://tickets.monuments-nationaux.fr", "intro": "1806年拿破仑为纪念奥斯特里茨战役下令修建，1836年完工。高约50米，十二条大道从它脚下放射出去，构成了今天巴黎西部城区的骨架。四组巨型浮雕里，《马赛曲》是最著名的一组。"}, {"img": "paris-7", "name": "巴黎圣母院", "tagline": "雨果笔下那座教堂，2024 年底重新开放", "tags": ["免费", "需排队"], "area": "4区 · 西岱岛", "intro": "1163年动工、1345年建成，是哥特式建筑的教科书。2019年大火烧毁屋顶和尖塔，全世界捐资重建，2024年12月重新开放。现在能看到清洗后发白的石墙，和原来完全不同的明亮内景。", "paras": ["它是哥特式建筑第一次把所有要素用齐的作品。飞扶壁把屋顶的推力引到外部，墙面才能做得又高又薄；西立面双塔、玫瑰窗、国王廊的布局，后来被无数教堂模仿。中殿的束柱向上收拢，视线被引向高处，这是哥特建筑想制造的效果。", "2019年4月的大火烧掉了木屋架（被称为“森林”）和93米高的尖塔，主体石构幸存。重建用了五年多，重做屋架用了上千棵百年橡木，尖塔按原样复原。重新开放后石墙经过清洗，颜色比过去白得多，内部也重新布光——很多人说和记忆里的昏暗不一样了。", "免费进，但必须提前在官网或 App 上预约时段，现场排队会很久。登塔（387级螺旋楼梯）另收费、单独预约。它就在西岱岛中心，和圣礼拜堂步行五分钟，可以连着安排。广场上有零公里标志，是法国公路的起点。"], "info": [{"k": "门票", "v": "免费 · 需预约时段"}, {"k": "建议时长", "v": "1 小时"}, {"k": "步行强度", "v": "中"}, {"k": "预约", "v": "官网订入场时段"}], "book": "https://www.notredamedeparis.fr"}, {"img": "paris-8", "name": "橘园美术馆", "tagline": "莫奈《睡莲》的环形展厅", "tags": ["需预约", "人少"], "area": "1区 · 杜乐丽花园", "intro": "杜乐丽花园西角的小美术馆，只有两层，却藏着莫奈晚年最重要的作品：八幅巨幅《睡莲》装在两间椭圆形展厅里，按他的构想环绕四壁。规模比卢浮宫小得多，但看完的人往往记得更久。", "paras": ["那两间展厅是莫奈自己设计的。晚年在吉维尼的花园里，他画了上百幅睡莲，最后选出八幅捐给法国，条件是要建专门的展室，让画作环绕观众、自然光从上方照进来。1914年动工，莫奈去世后才完成。房间是椭圆形的，站在中央会发现自己被水面包围。", "除了睡莲，地下一层有很扎实的印象派与后印象派收藏：雷诺阿、塞尚、毕沙罗、西斯莱，还有几幅毕加索。因为紧邻卢浮宫和奥赛，游客大多不进来，实际是巴黎最从容的一间美术馆。", "从杜乐丽花园穿过就能到，和卢浮宫、奥赛在同一条轴线上，适合安排在两个大馆之间作为喘口气的一站。门票约12.5欧，建议提前订时段，但通常不紧张。周一闭馆。展厅内不能带大包。"], "info": [{"k": "门票", "v": "€12.5"}, {"k": "建议时长", "v": "1.5 小时"}, {"k": "步行强度", "v": "低"}, {"k": "预约", "v": "官网订时段"}], "book": "https://billetterie.musee-orangerie.fr"}, {"img": "paris-9", "name": "先贤祠", "tagline": "伏尔泰、卢梭、居里夫妇长眠于此", "tags": ["需预约", "台阶多"], "area": "5区 · 拉丁区", "intro": "1758年动工的先贤祠，本是路易十五还愿建的教堂，大革命后改成安葬“国家伟人”的场所。地下墓室里葬着伏尔泰、卢梭、雨果、左拉、居里夫妇。中殿悬着一座傅科摆，1851年就在这里公开演示了地球自转。", "paras": ["它的建筑史本身就是一场反复。原设计是教堂，大革命期间改成世俗纪念堂，此后近两百年里随着政权更替在“教堂”和“先贤祠”之间来回改了几次，直到1885年雨果国葬后才固定下来。正面山花上刻着“祖国感谢伟人”。", "地下墓室比中殿更值得留时间。伏尔泰和卢梭的棺椁隔着一道墙相对而放，是后人刻意安排的对照；雨果、大仲马、左拉同处一室；居里夫妇的墓在1995年迁入，她是第一位因自身成就入葬的女性。墓室阴冷，建议带件外套。", "中殿的傅科摆是理解这座建筑“世俗化”的最好注脚：一个证明地球自转的科学实验，被放在原本的神圣空间正中央。登顶可以看拉丁区全景和埃菲尔铁塔，但台阶窄且多。门票约13欧，欧洲经济区青年与儿童免费。"], "info": [{"k": "门票", "v": "€13"}, {"k": "建议时长", "v": "1.5 小时"}, {"k": "步行强度", "v": "高"}, {"k": "预约", "v": "官网订时段"}], "book": "https://www.paris-pantheon.fr"}, {"img": "paris-10", "name": "荣军院", "tagline": "拿破仑的棺椁，金色穹顶", "tags": ["需预约", "步行中"], "area": "7区", "intro": "路易十四为伤残老兵建的疗养院，1670年代成片建起，如今是军事博物馆。金顶教堂下面是拿破仑的红色石棺，周围环绕着他的兄弟与元帅。从亚历山大三世桥或战神广场望过去，那个镀金穹顶是巴黎西边最醒目的地标。", "paras": ["它最初是社会福利设施。路易十四时代，伤残士兵流落街头是严重问题，于是建了这座能容纳数千人的疗养院，同时兼具兵营和医院的职能。金顶教堂（Dôme）由于阿尔设计，穹顶用了十万多片金箔，是巴黎最显眼的巴洛克建筑之一。", "拿破仑的墓在穹顶正下方。1840年他的遗体从圣赫勒拿岛运回，放在一个下沉的圆形墓穴里，红色石棺（实际上是六层棺椁）躺在中央，参观者围栏俯视。设计刻意让人必须低头看他——一种既尊崇又压制的姿态。", "军事博物馆的收藏跨度很大，从盔甲到二战，内容非常密，两三个小时也只能看完一部分。如果对军事史没兴趣，只买金顶教堂的票就够。它离埃菲尔铁塔和罗丹美术馆都很近，可以串成一线。"], "info": [{"k": "门票", "v": "€16 · 含军事博物馆"}, {"k": "建议时长", "v": "2 小时"}, {"k": "步行强度", "v": "中"}, {"k": "预约", "v": "官网订时段"}], "book": "https://www.musee-armee.fr"}, {"img": "paris-11", "name": "加尼叶歌剧院", "tagline": "《歌剧魅影》的舞台，金碧辉煌", "tags": ["需预约", "台阶多"], "area": "9区", "intro": "1875年启用的歌剧院，得名于建筑师加尼叶。《歌剧魅影》里那座地下湖和坠落的吊灯，原型就在这里。大理石楼梯、大休息厅的镜面与石膏装饰，极尽第二帝国时期的炫耀；参观票比看演出便宜太多。", "paras": ["它是为“看人”而设计的。第二帝国时期，歌剧院的观众厅不只看戏，更是社交场，所以门厅、楼梯、休息厅做得比观众厅本身更宏大。大楼梯用多种颜色的大理石拼成，两侧是铜制的灯柱；休息厅的镜子和镀金装饰几乎不留空白。", "《歌剧魅影》的灵感直接来自这里：1861年施工时确实发现过地下水位问题，需要抽水；1896年一场演出中，观众厅的吊灯配重坠落，造成伤亡。勒鲁把这两件事写进了小说。天花板上是夏加尔1964年画的当代作品，和周围的金色装饰反差很大。", "参观票约15欧，可以自由走进观众厅和休息厅，也可以参加导览进入后台与地下水池。它是自由参观，路线不长，一小时左右。晚上有演出时参观会提前关闭，去之前查一下当天时间。门口的地铁站（Opéra）出口就在台阶前。"], "info": [{"k": "门票", "v": "€15"}, {"k": "建议时长", "v": "1 小时"}, {"k": "步行强度", "v": "中"}, {"k": "预约", "v": "官网订时段"}], "book": "https://www.operadeparis.fr"}, {"img": "paris-12", "name": "塞纳河游船", "tagline": "一小时看完两岸的主要建筑", "tags": ["需预约", "坐船"], "area": "塞纳河", "intro": "从埃菲尔铁塔脚下或阿尔玛桥上船，约一小时往返，把圣母院、卢浮宫、奥赛、荣军院的立面依次看过去。对不方便长时间走路的同行者，这是最省力的一次全景。", "paras": ["它的价值在于“换个高度看”。巴黎的建筑都是沿河展开的，从水面往上看，能看到石墙的基座、桥拱的构造和临河的窗户，这些在地面完全看不到。塞纳河两岸从卢浮宫到埃菲尔铁塔的一段是联合国教科文组织的世界遗产。", "航线大致是西起自由女神像（巴黎的这一尊）、东到圣路易岛，穿过三十多座桥，其中最华丽的是亚历山大三世桥，桥头有镀金雕像。船上通常有中英解说，也有开放式顶层甲板，拍照更方便。", "公司很多，Bateaux Parisiens（埃菲尔塔脚下）、Bateaux Mouches（阿尔玛桥）都是老牌，约15–18欧、一小时；也有含晚餐的夜航，价格高很多。二月风大，顶层甲板很冷，建议坐舱内靠窗；日落后两岸亮灯，是另一个样子。"], "info": [{"k": "门票", "v": "€15–18"}, {"k": "建议时长", "v": "1 小时"}, {"k": "步行强度", "v": "低"}, {"k": "预约", "v": "可现场购票"}], "book": "https://www.bateauxparisiens.com"}, {"img": "paris-13", "name": "香榭丽舍大街", "tagline": "从凯旋门一路走到协和广场", "tags": ["免费", "步行多"], "area": "8区", "intro": "从凯旋门到协和广场约1.9公里，巴黎最著名的一条街。上半段是奢侈品店与影院，下半段变成梧桐树和花园——走完这一条，等于把巴黎从商业到古典看了一遍。", "paras": ["它的名字来自希腊神话的“极乐世界”。十七世纪这里还是一片沼泽和菜地，路易十四的园林设计师勒诺特把这条轴线延长，种上行道树，才有了“街”的雏形。十九世纪奥斯曼改造巴黎时，它被定为城市主轴的一段，宽度加到70米，两侧种四排梧桐。", "上下两段气质完全不同。凯旋门到乔治五世大道是商业段，旗舰店、影院、咖啡馆密集，人最多；再往东到协和广场变成花园段，有剧院、喷泉、栗树和花市，两侧是 Grand Palais 和 Petit Palais 的玻璃穹顶。走的时候注意脚下——这一段是巴黎少数几条宽到能同时容纳车流和人流的街道。", "它也是巴黎仪式的舞台。每年7月14日国庆阅兵从这里开始，环法自行车赛的终点在这条街上，跨年夜人群聚在凯旋门一侧。对游客来说最实用的是：从凯旋门到协和广场全程平缓好走，两侧有长椅和树荫，适合体力有限的人分段走。坐地铁到 Charles de Gaulle–Étoile 从凯旋门起步，比反方向省力（一路是缓下坡）。"], "info": [{"k": "门票", "v": "免费"}, {"k": "建议时长", "v": "1.5 小时"}, {"k": "步行强度", "v": "高 · 全程平缓"}, {"k": "预约", "v": "无需预约"}], "book": ""}, {"img": "paris-14", "name": "杜乐丽花园", "tagline": "卢浮宫旁的皇家花园，直通协和广场", "tags": ["免费", "椅子可坐"], "area": "1区 · 卢浮宫与协和广场之间", "intro": "从卢浮宫往西一直通到协和广场的大花园，原是王宫花园，1664年由勒诺特按法式规则重新设计。中央水池、修剪成几何形状的树篱、两侧的碎石路，是“法式园林”的样板。这里随处可以搬椅子坐下，是巴黎最舒服的歇脚处。", "paras": ["它是法式园林的示范作。勒诺特后来设计了凡尔赛花园，杜乐丽是他更早的作品：一条中轴线、对称的水池、被修剪成锥形和方形的树篱，视线被强制拉向远处的协和广场方尖碑。这种“把自然整理成几何”的思路，影响了整个欧洲的宫廷园林。", "它曾是王宫的一部分。杜乐丽宫建在花园西端，1789年法国大革命时路易十六一家被从凡尔赛押回这里软禁；1871年巴黎公社期间宫殿被焚毁，只剩花园。所以今天看到的是完整的花园、消失的宫殿——卢浮宫那一侧的两座小楼是仅存的部分。", "实用性很高。花园里的绿色铁椅可以自由搬动，随处可坐；有沙地、水池、小木马和两个小美术馆（橘园和网球场美术馆）在两端。从卢浮宫金字塔出来穿过花园走到协和广场约20分钟，全程平路、树荫多，是串联卢浮宫、橘园、协和广场的最自然路线。"], "info": [{"k": "门票", "v": "免费"}, {"k": "建议时长", "v": "1 小时"}, {"k": "步行强度", "v": "低 · 全平路"}, {"k": "预约", "v": "无需预约"}], "book": ""}, {"img": "paris-15", "name": "卢森堡公园", "tagline": "巴黎人自己最喜欢的公园", "tags": ["免费", "椅子可坐"], "area": "6区 · 拉丁区", "intro": "参议院所在宫殿前的花园，面积25公顷。中央水池边孩子们放小帆船，四周是栗树林、网球场和成排的绿椅子。它不像旅游景点，更像巴黎人的客厅——天气好时全城的人都往这儿来。", "paras": ["它由玛丽·德·美第奇在1612年兴建，她思念故乡佛罗伦萨的皮蒂宫，于是按那座宫殿的样子造了卢森堡宫，花园则保留了意式的喷泉与假山。法式园林的规整和英式园林的自由在这里混着，到十九世纪又加进了大片的草地与树丛。", "花园的日常比建筑更有意思。中央水池边可以租小木船给小孩推着跑；西侧有小朋友的秋千和木偶戏；南侧的果园里种着上百个品种的苹果和梨；东北角是巴黎最老的旋转木马之一。天气好时，绿色的铁椅子会被搬到水池边晒太阳，这是巴黎人自己的用法。", "它在拉丁区的中心，从先贤祠步行十分钟，从圣日耳曼德佩也十分钟。全天开放、免费，早上人少、傍晚学生多。周边是书店和小咖啡馆，逛完可以去圣日耳曼大道坐一坐。公园里有免费饮用水和公厕，长椅多，适合把节奏放慢的一个下午。"], "info": [{"k": "门票", "v": "免费"}, {"k": "建议时长", "v": "1.5 小时"}, {"k": "步行强度", "v": "低 · 全平路"}, {"k": "预约", "v": "无需预约"}], "book": ""}, {"img": "paris-16", "name": "玛黑区与孚日广场", "tagline": "老贵族宅邸、窄巷与独立小店", "tags": ["免费", "步行多"], "area": "3区、4区", "intro": "巴黎保存最完整的老街区之一，十七世纪的贵族宅邸和犹太社区、二手店、烘焙店混在同一条巷子里。中心的孚日广场是巴黎最老的规划广场，四周一圈红砖与石砌的连拱房子，草坪上可以坐。", "paras": ["它曾经是贵族区，后来成了手工业区。十七世纪这里建起一批hôtel particulier（私人宅邸），孚日广场1605年建成时叫“皇家广场”，是巴黎第一个按统一立面规划的广场。大革命后贵族离开，作坊和犹太移民搬进来，街区气质彻底转变，反而因此躲过了十九世纪的大拆大建。", "现在的玛黑区有三层叠在一起。雨果故居就在孚日广场东南角，免费、可以看他的卧室和写作间；蔷薇街（Rue des Rosiers）是犹太社区的核心，有中东甜点和鹰嘴豆泥店；北侧偏设计、南侧偏古董与二手服饰，周末开门的店最多。", "它适合不设目的地地走。巷子窄、石板路不平，穿好走的鞋；周日大部分商店营业，是巴黎少数周日不冷清的区域。孚日广场的草坪可以坐，两侧的连拱廊下有画廊和咖啡馆。从地铁 Saint-Paul 站出来就是街区中心，走到毕加索博物馆约十分钟。"], "info": [{"k": "门票", "v": "免费"}, {"k": "建议时长", "v": "2 小时"}, {"k": "步行强度", "v": "高 · 石板路"}, {"k": "预约", "v": "无需预约"}], "book": ""}, {"img": "paris-17", "name": "蒙帕纳斯大厦", "tagline": "坐电梯 38 秒到 210 米，全城唯一的室内观景台", "tags": ["需预约", "有电梯"], "area": "15区", "intro": "巴黎市中心唯一的高层建筑，1973年建成时争议极大，完工两年后就被立法禁止再建同类高楼。56层和59层的观景台能看到埃菲尔铁塔、荣军院金顶和整条塞纳河——而且是室内、有暖气、有座位，对不方便爬楼的人最友好。", "paras": ["它是“被讨厌的高楼”。1960年代巴黎想在市中心建现代商务区，蒙帕纳斯大厦210米、59层，建成后引发强烈反对，认为它破坏了巴黎的天际线。1975年巴黎通过法律，市中心新建建筑限高31米——这栋楼成了唯一的例外，也因此成了一个时代的标本。", "观景台的价值在于位置。它位于塞纳河左岸的正中，56层是室内观景厅，四面玻璃、有暖气与座位；59层是露天平台，风大但视野更开阔。从这里看埃菲尔铁塔是斜侧的完整轮廓（塔上反而看不到塔），天气好时能望到30公里外。", "最适合体力有限的人。坐电梯38秒直达，不用爬一级台阶，室内观景台有座椅和咖啡厅，可以坐着看。门票约20欧，官网预约比现场便宜，日落前一小时上去能同时看到白天和夜景。风大的日子露天层会关闭，室内层不受影响。"], "info": [{"k": "门票", "v": "€20"}, {"k": "建议时长", "v": "1 小时"}, {"k": "步行强度", "v": "低 · 全程电梯"}, {"k": "预约", "v": "官网订时段"}], "book": "https://www.tourmontparnasse56.com"}, {"img": "paris-18", "name": "圣日耳曼德佩", "tagline": "花神与双叟，左岸的咖啡馆文化", "tags": ["免费", "步行中"], "area": "6区", "intro": "巴黎最老的教堂所在的街区，也是战后存在主义者的据点。花神咖啡馆和双叟咖啡馆隔着街相对，萨特和波伏娃在这里写作、开会；周边是出版社、书店和巧克力店，是左岸知识分子气质的源头。", "paras": ["它的教堂是巴黎最老的之一。圣日耳曼德佩修道院始建于六世纪，现存钟楼是十一世纪的，比巴黎圣母院还早。革命时期修道院被毁，只剩教堂；教堂里彩绘柱头的罗马式回廊是巴黎少见的中世纪遗存。", "咖啡馆的名气有具体来源。二战后的1940年代，萨特、波伏娃、加缪常坐在花神咖啡馆写作和讨论，存在主义从这里传向世界；双叟咖啡馆则是超现实主义者的据点，海明威和毕加索也常来。两家至今按老样子经营，价格偏高，但坐在里面喝一杯咖啡是这条街的仪式。", "街区周边值得慢走：Bon Marché 百货是巴黎最早的现代百货公司，食品馆很值得逛；Rue de Buci 的露天市场、石板街和花店是拍照的好地方；往南走十分钟是卢森堡公园。这一带游客密度比右岸低，工作日上午最舒服。咖啡馆露台位子要等，坐里面更快。"], "info": [{"k": "门票", "v": "免费"}, {"k": "建议时长", "v": "1.5 小时"}, {"k": "步行强度", "v": "中"}, {"k": "预约", "v": "无需预约"}], "book": ""}], "rome": [{"img": "rome-1", "name": "斗兽场", "tagline": "古罗马角斗场，两千年原址", "tags": ["需预约", "步行多"], "area": "古罗马中心", "paras": ["它的名字来自旁边一尊巨大的尼禄铜像（Colossus），而不是它的体型。弗拉维王朝在尼禄金宫的人工湖上填土修建，动工到落成只用了八年。看台按社会等级分层：元老、骑士、平民、妇女、奴隶各有各的入口和区域，和今天的体育场几乎同构。", "最值得看的是地面以下。铺了沙子的竞技场地面早已不存在，露出的是地下两层迷宫般的通道和升降机位——角斗士、野兽、布景都从下面被吊上来，在观众眼前凭空出现。这套机械系统是罗马工程能力的代表作。外墙原本四层，如今残存的北侧高墙让你能看清拱券的叠法。", "它是罗马最需要预约的景点。门票含古罗马广场和帕拉蒂尼山，票上写名字，进门查证件，务必带护照。每个月的第一个周日免费，但人极多。从古罗马广场一侧的入口通常比斗兽场正门排队短。夏天中午场地没有遮阴，水要带够。"], "info": [{"k": "门票", "v": "€18 · 三处联票"}, {"k": "建议时长", "v": "2小时"}, {"k": "步行强度", "v": "高"}, {"k": "预约", "v": "官网提前订时段"}], "book": "https://ticketing.colosseo.it/en", "intro": "公元72年动工、80年落成，能容纳五万到八万人。它是罗马帝国公共娱乐和政治宣传的巅峰——免费的血腥表演在这里既是给民众的福利，也是皇帝展示权力的舞台。"}, {"img": "rome-2", "name": "万神殿", "tagline": "两千年前的穹顶，仍是最大", "tags": ["需预约", "步行少"], "area": "万神殿广场", "paras": ["它解决了建筑史上一个难题：怎样把一个大圆顶盖在方形空间上。罗马人用了一个看不见的技巧——墙体和穹顶越往上越薄、混凝土骨料越换越轻（从石灰岩换成火山渣甚至浮石），靠减重而不是加厚来维持平衡。内壁的五排凹格也不是装饰，而是进一步减轻重量、同时引导视线向上。", "那个洞不是没盖完，是故意留的。9米直径的圆孔是唯一的采光来源，光柱会随太阳在室内慢慢移动，落在墙上的凹格之间——古罗马人把这个空间当作时间来体验。下雨会有水进来，地面做了排水孔。每年五旬节，玫瑰花瓣会从圆孔倾泻而下。", "它是唯一一座两千年间持续被使用的古罗马建筑。先当神庙，后改教堂，所以躲过了大规模拆毁。拉斐尔就葬在这里。注意开放时间会被弥撒打断：周六17:00和周日上午10:30游客会暂停入场。想拍空景，早上九点刚开门最好。"], "info": [{"k": "门票", "v": "€7"}, {"k": "建议时长", "v": "1小时"}, {"k": "步行强度", "v": "低"}, {"k": "预约", "v": "官网提前订时段"}], "book": "https://www.museiitaliani.it", "intro": "公元126年前后由哈德良皇帝重建。直径43.3米的穹顶没有一根钢筋，顶上开着一个9米的圆孔，两千年来一直是现存最大的无筋混凝土穹顶，文艺复兴的布鲁内莱斯基和米开朗基罗都研究过它。"}, {"img": "rome-3", "name": "特雷维喷泉", "tagline": "罗马最华丽的巴洛克喷泉", "tags": ["免费", "人极多"], "area": "特雷维广场", "paras": ["它是一场持续两百多年的“意外”。喷泉的水源来自公元前19年修建的处女水道，这条古水道能活到今天，很大程度上是因为罗马人一直舍不得放弃它的水。18世纪教皇下令修建这座喷泉来装饰水道终点，设计者是尼古拉·萨尔维，他死后由别人续完，前后拖了三十年。", "看它要知道自己在看什么。中间的海神站在贝壳战车上，两匹马一静一动——安静的那匹代表平静的海，嘶鸣的那匹代表汹涌的海。两侧壁龛里，左侧的“丰饶”让水从罐中溢出，右侧的“健康”正在接水。整组雕塑讲的是水如何既滋养人又威胁人。", "许愿有规矩：背对喷泉，右手拿硬币越过左肩往后扔，第一枚代表重返罗马，第二枚代表找到爱情，据说第三枚代表结婚。喷泉前永远很挤，想拍空一点的照片，清晨六七点人最少。这一带小偷多，包要抱在前面。"], "info": [{"k": "门票", "v": "免费"}, {"k": "建议时长", "v": "40分钟"}, {"k": "步行强度", "v": "低"}, {"k": "预约", "v": "无需预约"}], "book": "", "intro": "1732年完工的晚期巴洛克喷泉，是罗马最大的喷泉。名字来自拉丁语“三岔路”——它正卡在三条街的交汇口。海神驾驭着两匹海马从岩石中冲出，一匹平静一匹狂躁，象征海的两种性格。"}, {"img": "rome-4", "name": "古罗马广场", "tagline": "古罗马的政治与宗教中心", "tags": ["含在联票内", "步行多"], "area": "古罗马中心", "paras": ["它原本是沼泽。排干积水后，成了罗马公共生活的核心：法律在巴西利卡里制定，宗教仪式在神庙里举行，政治演说在广场上发生。塞维鲁凯旋门、提图斯凯旋门、灶神庙、维斯塔贞女之家、元老院会址，都在很小的范围里，走几步就跨越几百年。", "它的荒废比它的辉煌更说明历史。西罗马帝国崩溃后，广场被废弃、淤积、当成采石场，中世纪的罗马人拆走柱子去盖教堂，石碑被烧成石灰。十八世纪开始系统发掘时，它已经埋在好几米深的土下。今天看到的地面，是挖出来的原高度。", "和斗兽场是一张票，但要留足时间——这片区域比斗兽场大得多，而且几乎没有遮阴。建议早上先去斗兽场、凉快时再逛广场，或者傍晚光线斜射时回来，石柱的影子很长，是全天最好看的时候。从帕拉蒂尼山俯视广场，是理解整体布局的最佳角度。"], "info": [{"k": "门票", "v": "€18 · 斗兽场联票"}, {"k": "建议时长", "v": "2小时"}, {"k": "步行强度", "v": "高"}, {"k": "预约", "v": "与斗兽场同订"}], "book": "https://ticketing.colosseo.it/en", "intro": "罗马共和国和帝国一千多年的政治、宗教与商业中心。元老院在这里开会，凯旋式从这里经过，神庙和巴西利卡挤在一条山谷里。今天看到的柱础和拱门，是它被反复拆毁又重建后剩下的骨架。"}, {"img": "rome-5", "name": "圣彼得大教堂", "tagline": "世界最小的国家里最大的教堂", "tags": ["免费", "需排队"], "area": "梵蒂冈", "paras": ["它的尺度需要参照物才能理解。地面上用黄铜标着其他大教堂的长度，你会发现它们全都能装进这座教堂里。米开朗基罗设计的穹顶、贝尼尼用了十年才完成的七层楼高青铜华盖、以及右厅里米开朗基罗24岁刻的《圣殇》，是三个不同世纪的巅峰出现在同一个空间里。", "门口的瑞士卫队不是装饰。1506年起梵蒂冈就雇佣瑞士雇佣兵担任护卫，1527年罗马之劫时，147名卫兵为掩护教皇撤退战死到只剩42人，忠诚的名声由此确立。今天他们的制服仍按16世纪样式制作，据说重达八公斤。", "教堂免费进，但要过安检，队伍通常绕广场半圈。真正需要预约的是登穹顶、地下墓穴和音频导览——这些在官方网站上订。登顶有551级台阶，其中一段在穹顶两层壳体之间、墙面是斜的，有幽闭感；也可以先坐电梯再爬剩下的部分。着装要求严格：不能露肩、不能穿短裤短裙。"], "info": [{"k": "门票", "v": "免费 · 登顶另付"}, {"k": "建议时长", "v": "2小时"}, {"k": "步行强度", "v": "中"}, {"k": "预约", "v": "教堂免预约"}], "book": "https://booking.basilicasanpietro.va", "intro": "建在据信是圣彼得墓穴的位置上，现存建筑由布拉曼特、米开朗基罗、贝尼尼等人接力设计，历时一百多年。穹顶内径41.5米，是世界最大的教堂之一。贝尼尼的青铜华盖和《圣殇》雕塑是必看的两件。"}, {"img": "rome-6", "name": "西班牙台阶", "tagline": "罗马最上镜的阶梯", "tags": ["免费", "步行少"], "area": "西班牙广场", "paras": ["它是法国人花钱修的。台阶由法国外交官出资、意大利建筑师设计，名字却叫“西班牙”，因为它连着西班牙广场——那里曾是西班牙驻梵蒂冈使馆所在地。工程拖了二十多年，解决方案是把台阶做成宽到能停留的“露天客厅”，让人可以坐下而不只是通过。", "它的名声主要来自电影。1953年《罗马假日》中，奥黛丽·赫本饰演的公主在这段台阶上吃冰淇淋，这个画面让台阶成了战后的旅游符号。但坐在台阶上吃东西后来被明令禁止——现在有警察巡逻，坐下太久或吃零食都会被劝阻甚至罚款。", "台阶上方的圣三一教堂里有一幅据传是米开朗基罗画的基督像，值得顺路看一眼。台阶正下方的破船喷泉（Fontana della Barcaccia）是贝尼尼父亲的作品，水压低，所以做成一条沉船的样式。台阶和广场全天开放，清晨人最少；正午阳光直射，没有遮阴。台阶多，慢慢走。"], "info": [{"k": "门票", "v": "免费"}, {"k": "建议时长", "v": "1小时"}, {"k": "步行强度", "v": "中"}, {"k": "预约", "v": "无需预约"}], "book": "", "intro": "1725年建成的135级台阶，连接山下的西班牙广场和山上的圣三一教堂。因为电影《罗马假日》里赫本在这里吃冰淇淋，它成了全世界游客来罗马必打卡的一处。"}, {"img": "rome-7", "name": "纳沃纳广场", "tagline": "贝尼尼的四河喷泉", "tags": ["免费", "步行中"], "area": "历史中心", "intro": "建在公元86年的图密善竞技场遗址上，广场轮廓至今保留着那座跑马场的椭圆形状。中央是贝尼尼的《四河喷泉》，四座巨人分别代表当时已知的四大河流；对面是波罗米尼设计的圣阿涅塞教堂，两位巴洛克大师的作品在一个广场上正面对峙。", "paras": ["它的形状是一段历史。广场的椭圆轮廓就是图密善竞技场的跑道边线，中世纪起被改作市场，18世纪铺装成今天的模样。走在广场上，脚下其实就是古罗马的看台位置。", "四河喷泉是巴洛克雕塑的集大成之作。四个人物代表多瑙河、尼罗河、恒河、拉普拉塔河——当时欧洲人心中的四大洲河流，配着各洲的动植物。中间立着一座埃及方尖碑。旁边的圣阿涅塞教堂由波罗米尼设计，凹进去的立面正好给喷泉当背景，两人是终身竞争对手，作品却成了广场的两半。", "广场上有咖啡座、街头艺人和圣诞市集（12月到1月初），傍晚光线最好。这一带扒手多，相机手机别随手放。它和万神殿步行五分钟，通常连着走；周边小巷里有几家做罗马碳水面（cacio e pepe）的老馆子。"], "info": [{"k": "门票", "v": "免费"}, {"k": "建议时长", "v": "40 分钟"}, {"k": "步行强度", "v": "中"}, {"k": "预约", "v": "无需预约"}], "book": ""}, {"img": "rome-8", "name": "圣天使堡", "tagline": "教皇的堡垒与密道", "tags": ["需预约", "步行中"], "area": "梵蒂冈旁 · 台伯河畔", "intro": "哈德良皇帝为自己修的陵墓，中世纪改成教皇的堡垒。一条800米的密道把它和梵蒂冈连起来，教皇遇险时从这里逃命。从城堡顶层的平台看圣彼得大教堂的穹顶，是罗马最好的角度之一。", "paras": ["它从陵墓变成堡垒。公元139年哈德良的骨灰安放在此，此后几位皇帝也葬在这里。六世纪一场瘟疫后，教皇格里高利一世看见大天使米迦勒在堡顶收剑，认为瘟疫结束，城堡由此得名。中世纪起它成了教皇的避难所，墙上加了一圈防御工事。", "那条密道确实存在。1277年修建的Passetto di Borgo，是一条架在城墙顶部的封闭通道，连接梵蒂冈和圣天使堡，1527年罗马之劫时教皇克雷芒七世就是从这里逃进城堡的。堡内现在还有当年的寝室和金库。", "顶层平台视野极好，正对圣彼得大教堂的穹顶，台伯河、五座桥和两岸的屋顶都在脚下。门票约13欧，建议预约。门口那座圣天使桥是贝尼尼和他的学生做的，桥栏上有十尊天使像，值得慢慢看。从梵蒂冈走过来约15分钟。"], "info": [{"k": "门票", "v": "€13"}, {"k": "建议时长", "v": "1.5 小时"}, {"k": "步行强度", "v": "中"}, {"k": "预约", "v": "官网订时段"}], "book": "https://castelsantangelo.cultura.gov.it"}, {"img": "rome-9", "name": "博尔盖塞美术馆", "tagline": "贝尼尼的雕塑巅峰，限流入场", "tags": ["必须预约", "人少"], "area": "博尔盖塞公园", "intro": "红衣主教博尔盖塞的私人收藏，1903年被意大利政府买下。馆不大，但密度惊人：贝尼尼的四组大理石雕塑、卡拉瓦乔的六幅画、提香和拉斐尔的作品都在里面。每两小时放一批人进去，是罗马最需要提前订的馆。", "paras": ["它证明了大理石可以像皮肤。贝尼尼的《阿波罗与达芙妮》里，少女的手指正在变成树枝、脚趾扎进土里变成树根，指尖的质感真的像在转变；《普洛塞庇娜被劫》中，冥王的手指按进少女的大腿，石头做出了肉被压陷的凹陷。这组作品就在一楼，站在前面转一圈看。", "卡拉瓦乔的几幅画在二层。《手提歌利亚头颅的大卫》里，那颗被砍下的头据说画的是卡拉瓦乔自己，当时他正因杀人被通缉。这一批画是1600年前后罗马最激进的艺术，用真实的市井人物当圣徒，光从暗处打过来。", "必须提前网上预约时段，每场限流、两小时清场，现场几乎买不到票。门票约15欧。它在博尔盖塞公园里，从西班牙广场步行约15分钟，公园本身也值得走。馆内不能带大包，有寄存。"], "info": [{"k": "门票", "v": "€15 · 限流"}, {"k": "建议时长", "v": "2 小时"}, {"k": "步行强度", "v": "中"}, {"k": "预约", "v": "必须官网预约"}], "book": "https://galleriaborghese.cultura.gov.it"}, {"img": "rome-10", "name": "特拉斯提弗列", "tagline": "罗马人自己的老街区", "tags": ["免费", "步行多"], "area": "台伯河西岸", "intro": "台伯河西岸的老街区，巷子窄、墙上有藤、晚上餐馆把桌子摆到街上。它不是规划出来的景点，是罗马人住的地方——也因此是吃晚饭最舒服的一片区域。", "paras": ["它的名字来自拉丁语“台伯河对岸”。古罗马时期这里是外来商人和移民聚居区，一直保持着杂居、市井的气质。中世纪的巷网大体没变，墙面被岁月磨得斑驳，白天安静、晚上热闹，是罗马少数夜里还像生活区的地方。", "特拉斯提弗列的圣母堂值得进去看一眼。教堂外观朴素，里面有一组十三世纪的马赛克，讲圣母加冕，是罗马最精美的中世纪镶嵌画之一。教堂前的广场傍晚常有人坐着聊天。", "吃饭是这里的主要目的。Via della Lungaretta 和周边小巷里全是小馆子，罗马四大面食（carbonara、amatriciana、cacio e pepe、gricia）都做得地道，价格比市中心低。本地人一般八九点才吃晚饭，早去反而人少。石板路不平，穿好走的鞋。"], "info": [{"k": "门票", "v": "免费"}, {"k": "建议时长", "v": "2 小时"}, {"k": "步行强度", "v": "高"}, {"k": "预约", "v": "无需预约"}], "book": ""}, {"img": "rome-11", "name": "卡比托利欧山", "tagline": "米开朗基罗设计的广场，俯瞰废墟", "tags": ["免费", "台阶多"], "area": "古罗马广场旁", "intro": "罗马七丘之一，古罗马的政治与宗教中心，朱庇特神庙就建在这里。今天山上的广场由米开朗基罗在十六世纪重新设计，三面围合、地面铺成星形图案；广场后侧可以俯看整个古罗马广场的废墟。", "paras": ["它是古罗马的“首都之丘”。朱庇特神庙是罗马最重要的神庙，凯旋式终点在这里，元老院也曾在山上开会。帝国崩溃后神庙被拆，中世纪山上建起教堂和民居，直到1536年教皇保罗三世请米开朗基罗重新规划，才有了今天看到的对称广场。", "米开朗基罗的设计是“让人从侧面看见罗马”。他把元老宫转到正对圣彼得大教堂的方向，加上两侧对称的保守宫和新宫，地面铺出放射状星纹，让一个不规则的山顶变成完整的梯形广场。广场中央的骑马像是马可·奥勒留，原件在旁边的博物馆里，外面是复制品。", "从广场右侧的小路绕到后面，能看到古罗马广场的全景——这是比在废墟里走更清楚的角度，几座凯旋门、元老院、灶神庙一次排开。山上的卡比托利欧博物馆收藏了著名的青铜母狼像。台阶多且是斜坡石板，雨天滑；从威尼斯广场走上来约十分钟。"], "info": [{"k": "门票", "v": "广场免费 · 博物馆 €15"}, {"k": "建议时长", "v": "1 小时"}, {"k": "步行强度", "v": "高 · 台阶多"}, {"k": "预约", "v": "博物馆建议预约"}], "book": "https://www.museicapitolini.org"}, {"img": "rome-12", "name": "鲜花广场", "tagline": "罗马人的菜市场，晚上变餐馆街", "tags": ["免费", "步行中"], "area": "历史中心", "intro": "白天是菜市场，番茄、朝鲜蓟、香料和橄榄油摆满广场；晚上收摊后，四周的餐馆把桌子摆到石板地上。广场中央立着哲学家布鲁诺的雕像——1600年他在这里被烧死。", "paras": ["它的市集延续了五百年。广场在古罗马时期是庞培剧场的附属空地，中世纪起成为集市，十九世纪前还是处决场所。今天的果蔬市场每天上午营业，摊主会主动让你尝番茄和奶酪，价格比超市实在，是看罗马人日常买菜的窗口。", "中央雕像讲的是另一段历史。布鲁诺因主张宇宙无限、地球不是中心，被宗教裁判所判为异端，1600年在这里被烧死。雕像1889年立起，面朝梵蒂冈方向——是十九世纪意大利统一后、世俗政权对教廷的一次表态。", "它的作息决定怎么来。上午是市场，中午摊子收起，晚上四周的餐馆和小酒馆开张，这一带是罗马夜生活的一部分但比Trastevere安静。想买菜和拍照就上午九点到；想吃晚饭选巷子里的馆子，广场边上的位置贵且多是游客价。石板路不平，穿好走的鞋。"], "info": [{"k": "门票", "v": "免费"}, {"k": "建议时长", "v": "40 分钟"}, {"k": "步行强度", "v": "中"}, {"k": "预约", "v": "无需预约"}], "book": ""}], "venice": [{"img": "venice-1", "name": "圣马可广场", "tagline": "狂欢节主场，全城最热闹的地方", "tags": ["免费", "狂欢节核心"], "area": "圣马可区", "paras": ["它的形状是被历史定下来的。广场原是圣马可大教堂前的空地，九世纪起逐步铺装、围合，两侧的旧行政官邸是共和国政府办公的地方，所以广场既是宗教中心也是政治舞台。三面围合、一面开口朝向潟湖的布局，让从海上来的人一进广场就有强烈的仪式感。", "圣马可大教堂是整片广场的重心。它最初是总督的私人礼拜堂，为安放从亚历山大港偷运回来的圣马可遗骨而建。五座穹顶、四千多平方米的金色马赛克、以及从君士坦丁堡掠夺来的四匹青铜马，都是威尼斯海上霸权的物证——它的风格不是纯拜占庭，而是把东方的素材搬回西方拼起来的产物。", "广场的日常很具体。早上店铺未开、游客未至时，石板地被潮气打湿，是拍照最好的时候；中午开始人潮汹涌。广场是威尼斯少数不靠水的高点，涨潮时会先积水，这时广场上会架起木板步道（acqua alta）。钟楼可以登顶看全城，教堂本身免费入内但不能带大包。"], "info": [{"k": "门票", "v": "广场免费"}, {"k": "建议时长", "v": "1小时"}, {"k": "步行强度", "v": "低"}, {"k": "预约", "v": "无需预约"}], "book": "", "intro": "拿破仑称它为“欧洲最美的客厅”。广场三面被旧行政官邸围合，一头是拜占庭风格、满身金色马赛克的圣马可大教堂，另一头是红砖钟楼。威尼斯共和国一千年的仪式与庆典都在这里举行。"}, {"img": "venice-2", "name": "总督宫", "tagline": "威尼斯共和国最高权力所在", "tags": ["需预约", "步行多"], "area": "圣马可区", "paras": ["它的立面是威尼斯哥特式的标志。底下两层是通透的拱廊，往上却是实墙——这种“头重脚轻”的处理在结构上很冒险，视觉上却让整栋楼像浮着。外墙的粉白菱形图案不是画上去的，是用不同颜色的石料拼贴而成。整座建筑跨越了文艺复兴前后几个世纪，不同时期的工匠都留下了痕迹。", "里面最有分量的是“世界上最大的油画”之一——《天堂》，丁托列托画在大议事厅尽头，约22米宽、9米高，画了五百多个人物。大议事厅本身能容纳两千名贵族同时开会，是当时欧洲最大的室内空间之一。还有一幅巨大的威尼斯地图，刻着共和国鼎盛时期的疆域。", "叹息桥的名字来自犯人的叹息。它连接总督宫与隔河的监狱，被判刑的人从审讯室走过这座封闭的桥进监狱，桥上只有两扇小窗，能最后看一眼潟湖与自由。过桥那一刻的情绪，成了这座桥名字的由来。门票建议提前在官网买，现场队伍很长；提前一个月以上在网上买通常有折扣。"], "info": [{"k": "门票", "v": "€35 · 广场博物馆联票"}, {"k": "建议时长", "v": "2小时"}, {"k": "步行强度", "v": "高"}, {"k": "预约", "v": "官网提前订时段"}], "book": "https://palazzoducale.visitmuve.it", "intro": "威尼斯共和国的权力中心，总督的官邸与政府机关合在一栋楼里。哥特式的立面用粉白菱形图案铺满，底下两层是敞开的拱廊。它旁边的叹息桥连着监狱，犯人在押送途中会从桥上望最后一眼威尼斯。"}, {"img": "venice-3", "name": "大运河与里亚托桥", "tagline": "水城的中轴线，船上视角最好", "tags": ["免费", "坐船看"], "area": "里亚托区", "paras": ["它不是风景，是城市的交通主干道。威尼斯建在潟湖的淤泥上，没有空间修马路，所有的货运与人流都靠这条水道。两岸的建筑因此把正门朝向水面——那些看起来像宫殿入口的台阶，其实是各家的大门口。贡多拉从前是家家户户的代步工具，现在只剩旅游用途。", "坐1号线比坐贡多拉更值得。水上巴士沿大运河逐站停靠，票价按时间计（75分钟约9.5欧，24小时25欧），从罗马广场坐到圣马可一路能看到最密的宫殿群。贡多拉一艘80欧起、约30分钟，走的是小水道，看的是窄巷与老墙，两种体验不冲突但预算差很多。", "几个值得留意的点：里亚托桥前的转弯处是运河最热闹的一段；黄金宫（Ca' d'Oro）的立面被认为是全城最精致的哥特式外墙；学院桥是拍运河全景的经典机位。黄昏时水面反光最强，两岸的墙会变成暖色。涨潮时低处的人行道会被淹，穿防水的鞋。"], "info": [{"k": "门票", "v": "桥免费 · 船票另计"}, {"k": "建议时长", "v": "1.5小时"}, {"k": "步行强度", "v": "低"}, {"k": "预约", "v": "无需预约"}], "book": "https://actv.avmspa.it", "intro": "贯穿威尼斯全城的S形水道，长约3.8公里，把城市分成两半。两岸是十三世纪到十八世纪的宫殿与仓库，水上巴士1号线沿着它走完全程，是最便宜也最好看的一次“观光航线”。"}, {"img": "venice-4", "name": "里亚托桥", "tagline": "白色石桥，运河两岸连成一线", "tags": ["免费", "步行少"], "area": "里亚托区", "paras": ["它是一次工程冒险。1588年设计竞标时，米开朗基罗等人都提过方案，最终采用的是一座单拱石桥——跨度约28米，当时被认为不可能用石头实现。设计师安东尼奥·达蓬特赌上了自己的声誉，桥在1591年建成，至今没有塌。传说他晚年因为这座桥受到质疑而离开威尼斯。", "桥的名字来自“Rivoaltus”，指运河这一带的高岸。中世纪这里是威尼斯的金融与商业中心，银行家、货币兑换商集中在桥边，莎士比亚的《威尼斯商人》写的正是这一带。桥的两个坡面上各有一排店铺，从珠宝到纪念品，是延续了几百年的商业传统。", "桥面正中是拍大运河的最佳位置，但全天都挤满人，想拍空镜得赶早。两侧的台阶可以坐下来歇脚，水面上的贡多拉与巴士往返不断。从桥上看过去，运河的S形弯道在这里拐得最明显，两边的宫殿一层层退远，是理解威尼斯城市尺度最好的角度。"], "info": [{"k": "门票", "v": "免费"}, {"k": "建议时长", "v": "40分钟"}, {"k": "步行强度", "v": "低"}, {"k": "预约", "v": "无需预约"}], "book": "", "intro": "大运河上最老的一座桥，现在的石桥建于1591年。此前这里是一座会开合的木桥，因为太多次坍塌，共和国最终决定用石头重建。桥上一个拱廊里排满店铺，两侧是看大运河最好的免费视角。"}, {"img": "venice-5", "name": "布拉诺岛", "tagline": "彩色房子小岛，拍照圣地", "tags": ["需坐船", "步行少"], "area": "外岛", "paras": ["颜色不是随便刷的。岛上的房子是一排排紧凑的渔民住宅，每家刷一种颜色，据说早期是为了让打鱼归来的家人在雾中认出自家门；也有说法认为不同颜色对应不同的家族。今天刷墙仍需向政府申请，颜色要在批准的范围里选，所以整条街的色彩既丰富又不刺眼。", "蕾丝是这座岛的另一个身份。十六世纪起，布拉诺的女性以极细的针绣蕾丝闻名欧洲，最盛时岛上几乎家家有人做。蕾丝博物馆里能看到一片巴掌大的作品要用几个月。随着机器织造兴起，手工蕾丝近乎失传，岛上剩下的作坊多面向旅游，真正的手工品价格很高。", "去布拉诺要坐12号线，从新码头（Fondamente Nove）出发约40分钟，途经以玻璃闻名的穆拉诺岛，很多人会两岛连着走。水边那排彩色房子集中在一条主街上，一小时能走完。岛上餐馆比威尼斯主岛便宜，海鲜和当地人吃的墨鱼面值得试。下午光线斜射时彩墙最饱和。"], "info": [{"k": "门票", "v": "岛免费 · 船票另计"}, {"k": "建议时长", "v": "4小时含船程"}, {"k": "步行强度", "v": "低"}, {"k": "预约", "v": "无需预约"}], "book": "https://actv.avmspa.it", "intro": "威尼斯潟湖里的小岛，以五颜六色的房子和手工蕾丝闻名。渔民用不同的颜色刷自家外墙，据说是为了方便在雾里认出自己家，也让这个岛成了潟湖里最上镜的地方。"}, {"img": "venice-6", "name": "狂欢节面具", "tagline": "满街盛装与面具，租一套穿也行", "tags": ["狂欢节限定", "可租用"], "area": "全城", "paras": ["面具不只是装扮，是曾经的政治工具。威尼斯共和国时期，市民在特定季节可以戴面具出门，身份被遮蔽后，贵族与平民之间能短暂地平等交往，赌场和剧院也因此繁荣。共和国在1797年覆灭后这项传统中断了近两百年，1979年才由一批艺术家重新发起，逐渐变成今天的规模。", "狂欢节的核心在圣马可广场。白天有面向公众的化妆者聚集，穿十八世纪礼服、戴全脸面具的人在广场上缓慢走动，供人拍照；傍晚有水上巡游；最后几天（2月6日至9日）是高潮，忏悔星期二（2月9日）以烟花和“天使飞行”收尾。大部分街头活动免费，只有正式的晚宴秀和舞会需要买票。", "你们2月6日到2月9日在威尼斯，正好是最后一波。要看盛装人群，早上去圣马可广场；想拍干净的照片，往广场周边的巷子里走，人不那么挤。二月威尼斯湿冷，常下雨，穿防水鞋、带伞；广场涨潮时会架木板步道。人多的地方看好随身物品。"], "info": [{"k": "门票", "v": "街头免费 · 租装另计"}, {"k": "建议时长", "v": "随逛"}, {"k": "步行强度", "v": "中"}, {"k": "预约", "v": "租装建议提前订"}], "book": "https://carnevale.venezia.it", "intro": "2027年的威尼斯狂欢节从1月23日持续到2月9日，你们正好赶上最后四天。它源于十一世纪贵族与平民在封城前共同狂欢的传统，十八世纪达到顶峰，如今以圣马可广场的面具人与十八世纪服饰为标志。"}, {"img": "venice-7", "name": "穆拉诺岛", "tagline": "威尼斯玻璃的发源地", "tags": ["免费上岛", "坐船"], "area": "潟湖 · 玻璃岛", "intro": "威尼斯北侧的岛，1291年起所有玻璃作坊被迁到这里——因为玻璃窑的火会烧掉木结构的威尼斯。七百年过去，岛上的作坊仍在吹制玻璃，沿街的橱窗里能看到从几欧到几万的物件。", "paras": ["把作坊赶出城，是为了防火。威尼斯主岛的房子几乎全木结构，玻璃熔炉的明火风险太大，共和国在1291年下令所有玻璃窑迁到穆拉诺。岛上的工匠被给予贵族身份、女儿可以嫁给贵族，但也被禁止离开共和国——技术是国宝，泄密等同叛国。", "穆拉诺的玻璃技艺影响了欧洲几百年。文艺复兴时期岛上的镜子、酒杯、吊灯卖到全欧洲，镜子制造一度是垄断生意。今天岛上有玻璃博物馆，讲解吹制、拉丝、千花等技法，也能看到十六世纪的展品。作坊里可以看现场演示，通常二十分钟左右、免费或收几欧。", "从新码头（Fondamente Nove）坐4.1、4.2或12号线，约十分钟上岛。岛上比布拉诺安静，主街沿运河铺开，博物馆和作坊集中在中间。玻璃制品易碎又占行李，买之前想清楚怎么带；岛上价格比主岛略低，但纪念品店的货大多不是本岛做的。"], "info": [{"k": "门票", "v": "上岛免费 · 博物馆 €12"}, {"k": "建议时长", "v": "2 小时"}, {"k": "步行强度", "v": "中"}, {"k": "预约", "v": "无需预约"}], "book": "https://museovetro.visitmuve.it"}, {"img": "venice-8", "name": "学院桥", "tagline": "看大运河最好的木桥", "tags": ["免费", "拍照好"], "area": "多尔索杜罗", "intro": "大运河上四座桥之一，最初是铁桥、后来换成木结构，1930年代按原样重建。桥面是拱形的木头，站在顶上向南看，运河的弯道和两岸的宫殿一次收进画面——是威尼斯最常被拍的角度。", "paras": ["它是四座桥里最“临时”的一座。1854年第一次架的是铁桥，因为结构问题被拆；1933年换成木桥，本来只打算临时用几年，结果一直留到今天。木头在潮湿环境里不断腐坏，每隔几十年要整体更换，最近一次维修在2018年。", "桥的位置选得好。它正好架在大运河的一个弯道上，两侧是学院美术馆和圣斯特凡诺教堂，从桥顶能看到运河由宽转窄的那一段，巴洛克和哥特式的立面在两侧排开。日落时水面反光，木头的颜色会变暖。", "桥本身就是拍照点，白天常有人坐着写生。桥下是贡多拉的小码头，从这里坐船往上游走是最经典的路线。它在多尔索杜罗区，旁边就是学院美术馆（威尼斯画派收藏最全的一处），两个可以连着安排。台阶是木头的，雨天很滑。"], "info": [{"k": "门票", "v": "免费"}, {"k": "建议时长", "v": "20 分钟"}, {"k": "步行强度", "v": "中"}, {"k": "预约", "v": "无需预约"}], "book": ""}, {"img": "venice-9", "name": "圣乔治马焦雷教堂", "tagline": "登钟楼看威尼斯全景，比圣马可钟楼人少", "tags": ["需买票", "台阶多"], "area": "圣乔治岛 · 对岸", "intro": "圣马可广场对岸小岛上的教堂，由帕拉第奥设计，是威尼斯文艺复兴建筑的典范。旁边的钟楼可以登顶，从那里看圣马可广场、总督宫和整个潟湖——视角比圣马可钟楼更好，人还少得多。", "paras": ["它是帕拉第奥的代表作。教堂1566年起建，白色立面用一个巨大的柱式把中殿和侧廊统一起来，内部是极干净的古典空间，和威尼斯遍地装饰繁复的巴洛克教堂形成鲜明对比。本笃会修道院的餐厅里挂着丁托列托的《迦拿的婚礼》，一幅占满整面墙的巨画。", "钟楼是威尼斯最好的观景台。它比圣马可钟楼矮，但正对圣马可广场，能把广场、总督宫、钟楼和潟湖一次收进画面；圣马可钟楼上看不到圣马可广场本身。登顶约8欧，要爬一段木楼梯，没有电梯，但排队通常只有几个人。", "从圣马可广场坐2号线水上巴士一站就到（约五分钟），或从 Zattere 坐船。教堂免费进，钟楼和餐厅分别收费。这个岛安静，游客比主岛少得多，适合在圣马可人挤人之后过来歇一口气。傍晚的光线从西边照过来，正对着圣马可，是拍照最好的时候。"], "info": [{"k": "门票", "v": "教堂免费 · 钟楼 €8"}, {"k": "建议时长", "v": "1 小时"}, {"k": "步行强度", "v": "中 · 木楼梯"}, {"k": "预约", "v": "无需预约"}], "book": "https://www.abbaziasangiorgio.it"}], "lisbon": [{"img": "lisbon-1", "name": "阿尔法玛老城", "tagline": "迷宫般的老街区，坡道上下", "tags": ["免费", "坡陡"], "area": "阿尔法玛", "paras": ["它的形状来自摩尔人。八到十二世纪伊斯兰势力统治伊比利亚半岛，阿尔法玛就是当时的城郊（名字本身来自阿拉伯语的“澡堂区”）。街区顺着山坡自然生长，没有规划，巷道窄到两人错身都要侧身。1755年大地震摧毁了里斯本下城，因为建在坚固的岩坡上，阿尔法玛反而大体保存下来。", "法多诞生在这种狭窄里。这种被称为“葡萄牙布鲁斯”的音乐，十九世纪在阿尔法玛的餐馆和妓院区成形，唱的是离别、命运与乡愁，伴奏是十二弦的葡萄牙吉他。街区里至今有几十家小酒馆晚上唱法多，不用扩音，一间屋子十几个人，唱到动情处全场安静。", "逛它要靠脚和电车。28路电车的经典段就穿过阿尔法玛，但车上扒手多，包要抱在前面。往上走到圣乔治城堡能俯瞰全城红屋顶，往下走到河边是商业广场。台阶和陡坡很多，穿抓地好的鞋；中午人最多，傍晚的光线最漂亮。"], "info": [{"k": "门票", "v": "免费"}, {"k": "建议时长", "v": "2小时"}, {"k": "步行强度", "v": "高"}, {"k": "预约", "v": "无需预约"}], "book": "", "intro": "里斯本最老的城区，摩尔人统治时期留下的迷宫式街巷，1755年大地震中侥幸保存下来。这里是法多音乐的发源地，也是28路电车穿过的地方——坡陡、巷窄、晾衣绳横在头顶，是里斯本最有生活气的一面。"}, {"img": "lisbon-2", "name": "热罗尼莫斯修道院", "tagline": "曼努埃尔式建筑巅峰，航海时代纪念", "tags": ["需预约", "步行多"], "area": "贝伦区", "paras": ["它的钱来自海上贸易。修道院由曼努埃尔一世下令修建，纪念达伽马1498年绕过好望角抵达印度。建设资金大量来自东方贸易的收益，所以建筑的装饰主题全是海：柱子像缆绳缠绕，窗框雕着珊瑚和贝壳，拱顶像船帆。这种把航海元素石化的手法，就是“曼努埃尔风格”的定义。", "南门和西翼最值得看。南门上方是圣母与圣徒，门洞两侧的雕像包括曼努埃尔本人；西翼的“雕刻者之窗”是整个葡萄牙最精致的一扇窗，绳结、花环、十字与人物层层堆叠，繁复到近乎失控。修道院的回廊是方形庭院，每个转角都有一段不同的雕饰。", "它在贝伦区，和贝伦塔、发现者纪念碑连成一片，半天可以走完。门票18欧，需提前在网上订时段，现场常常售罄。教堂部分免费，但回廊要票。周一闭馆。里斯本夏天日晒很强，这一带没有树荫，带水。"], "info": [{"k": "门票", "v": "€18 · 官网预约"}, {"k": "建议时长", "v": "2小时"}, {"k": "步行强度", "v": "中"}, {"k": "预约", "v": "官网提前订时段"}], "book": "https://mosteirojeronimos.torrebelem.gov.pt", "intro": "1502年动工、建了近百年，是葡萄牙曼努埃尔式建筑的集大成者。达伽马和诗人卡蒙斯都葬在这里。它用石灰岩雕出缆绳、贝壳、珊瑚和航海仪器——把大航海的意象整个刻进了建筑。"}, {"img": "lisbon-3", "name": "贝伦塔", "tagline": "海边白色堡垒，航海时代起点", "tags": ["需预约", "有台阶"], "area": "贝伦区", "paras": ["它的位置变了，因为河变了。1755年大地震后河道走向改变，原本位于河中央的塔如今紧贴北岸。它最初的功能是军事与海关：下层是炮台，往来的船只要在这里登记缴税；上层是总督的居所，塔身四角有小型的穹顶瞭望亭，装饰性远大于实用性。", "雕刻上全是政治语言。塔身外壁的十字盾徽代表王室，绳结象征航海，塔基的犀牛头浮雕据说启发了丢勒的画作——那是葡萄牙人从印度带回欧洲的第一头犀牛。整体设计像一件放大到建筑尺度的珠宝，装饰密度极高，几乎没有平整的墙面。", "登塔的楼梯很窄，一次限流，队伍移动慢但不算太久。塔上有几层露台，能看特茹河和4月25日大桥。和热罗尼莫斯修道院用同一套网上票务系统，两处一起订更省事。贝伦区风大，河边的体感温度比市区低。"], "info": [{"k": "门票", "v": "€15 · 官网预约"}, {"k": "建议时长", "v": "1.5小时"}, {"k": "步行强度", "v": "中"}, {"k": "预约", "v": "官网提前订时段"}], "book": "https://mosteirojeronimos.torrebelem.gov.pt", "intro": "1519年完工的防御塔，原立在特茹河中，用来封锁进入里斯本港的航道并收税。它和热罗尼莫斯修道院隔河相望，同属曼努埃尔风格——外墙的绳结雕刻和塔顶的盾徽，是葡萄牙海上霸权的象征。"}, {"img": "lisbon-4", "name": "28路电车", "tagline": "木制黄色电车，穿过全城老街", "tags": ["需排队", "坐着看"], "area": "全城", "paras": ["它本身就是一件还在服役的文物。里斯本的电车系统从1901年开始运营，1930年代定型的Remodelado车型保留至今，车体小、转弯半径小，正好能钻进阿尔法玛那种几乎没有直角的街巷。全城保留了几十条电车线路，28路因为穿越老城最有名。", "最有味道的段落在格拉萨和阿尔法玛之间。电车沿着极窄的巷子慢慢爬，两侧墙贴着车身过，晾衣绳在头顶，有时能看见居民从窗户探出身。车速慢到可以看清每一扇门。这条线路同时也是当地人的通勤车，不是观光专列，高峰时段会很挤。", "车上扒手是真实问题，尤其靠近28路起点和圣乔治城堡附近几站。包一定抱在胸前，别把手机放在外侧口袋。想坐得舒服可以避开早晚上下班时段；也可以只在其中一段坐，比如从格拉萨到阿尔法玛，不一定要坐完全程。单程在车上买约3.3欧，用交通卡更便宜。"], "info": [{"k": "门票", "v": "€3 · 单程票"}, {"k": "建议时长", "v": "40分钟"}, {"k": "步行强度", "v": "低"}, {"k": "预约", "v": "无法预约 · 现场排队"}], "book": "https://www.carris.pt", "intro": "1930年代留下的Remodelado老车型，木地板、黄铜扶手，至今仍在跑。28路是最经典的一条，从马丁莫尼斯一路爬坡穿过阿尔法玛和格拉萨，几乎把里斯本值得看的老城区串成一条线。"}, {"img": "lisbon-5", "name": "山间观景台", "tagline": "俯瞰红瓦屋顶与特茹河", "tags": ["免费", "步行少"], "area": "老城多处", "paras": ["这些平台原本是街区的公共空间。里斯本的地形让街道常在山腰断开，形成天然的观景平台，市政在几处加了矮墙、花砖和树荫，就成了居民傍晚聚集的地方。圣卢西亚的墙面铺满蓝白瓷砖，太阳门有露天咖啡座，格拉萨的平台最大、看城堡的角度最好。", "最好的时段是日落前一小时。太阳西斜时，整片下城的红屋顶和河面会一起变成暖色，对面的圣乔治城堡被照亮；再晚一点，全城的灯开始亮起来。这里不需要门票，也不必有消费，站着看就行。周末傍晚常有街头艺人在太阳门弹吉他。", "几处之间可以串起来走：从商业广场往上坐28路到圣卢西亚，步行到太阳门，再往上到格拉萨，全程上坡但有台阶和小巷可逛。晚上单独去也没问题，这一带治安相对好，但和所有旅游区一样看好随身物品。带一件外套，山顶风大。"], "info": [{"k": "门票", "v": "免费"}, {"k": "建议时长", "v": "1小时"}, {"k": "步行强度", "v": "低"}, {"k": "预约", "v": "无需预约"}], "book": "", "intro": "里斯本建在七座山丘上，观景台（miradouro）是这座城市的日常一部分。圣卢西亚、太阳门、格拉萨几处彼此步行可达，看的是同一片红屋顶和特茹河，但角度和氛围各不同。"}, {"img": "lisbon-6", "name": "辛特拉佩纳宫", "tagline": "童话般的彩色宫殿，山顶上的", "tags": ["需预约", "需坐车"], "area": "辛特拉", "paras": ["它是欧洲浪漫主义园林建筑的早期样本。1838年费尔南多二世买下这座十六世纪的修道院废墟，随后几十年里不断加建：哥特式的塔楼、伊斯兰式的洋葱穹顶、文艺复兴的柱廊，全都拼在一栋建筑上。这种“什么风格都想要”的做法在当时是创新，后来成了浪漫主义建筑的典型手法。", "颜色和位置一样重要。外墙的红黄配色不是原始涂装，而是费尔南多按当时的想象复原的中世纪配色，在一片绿色山林里非常醒目。宫殿建在山脊上，天气好时从里斯本就能看见；山下的佩纳公园有湖、有温室、有小径，比宫殿本身更值得慢慢走。", "去辛特拉要留一整天，从里斯本坐火车约40分钟到辛特拉站，再换434路巴士上山。宫殿必须按预约的时段进，门票20欧起，公园票可单独买。山上常年云雾，早上常被雾罩住、中午才散，想看清晰的外观别去太早。辛特拉的摩尔人城堡就在旁边，可以连着走，但台阶很多。"], "info": [{"k": "门票", "v": "€20 · 官网预约"}, {"k": "建议时长", "v": "半天含车程"}, {"k": "步行强度", "v": "中"}, {"k": "预约", "v": "官网提前订时段"}], "book": "https://bilheteira.parquesdesintra.pt", "intro": "辛特拉山上的浪漫主义宫殿，费尔南多二世在十九世纪把一座废弃修道院改造成彩色城堡。外墙涂成红黄两色，塔楼、穹顶、伊斯兰式的拱窗混在一起，是整个葡萄牙最不像“正经宫殿”的宫殿。"}, {"img": "lisbon-7", "name": "圣乔治城堡", "tagline": "俯瞰全城红屋顶", "tags": ["需预约", "台阶多"], "area": "阿尔法玛上方", "intro": "建在阿尔法玛最高处的城堡，最早是摩尔人的要塞，1147年阿方索一世攻下里斯本时被夺取。城墙、塔楼和花园都保存得不错，顶层的观景平台能看到整片下城、特茹河和对岸的山。", "paras": ["它见证了一次改朝换代。1147年，葡萄牙第一位国王阿方索一世在十字军帮助下围攻里斯本，摩尔人坚守四个月后投降。城堡此后成为王宫，直到十六世纪王宫迁走。1755年大地震中损毁严重，二十世纪才大规模修复。", "城堡本身看点不算多，但位置无可替代。沿城墙走一圈能俯看阿尔法玛的红屋顶、商业广场、特茹河入海口，天气好时能看到对岸的基督像。塔楼里有里斯本历史的多媒体展，庭院里有孔雀自由走动。", "它在山坡最高处，从阿尔法玛走上去有一段陡坡和台阶，也可以坐28路电车到附近再走。门票约15欧，建议网上买。台阶和石墙没有护栏的地方多，同行有老人要注意。傍晚光线最好，但风大。"], "info": [{"k": "门票", "v": "€15"}, {"k": "建议时长", "v": "1.5 小时"}, {"k": "步行强度", "v": "高"}, {"k": "预约", "v": "官网订时段"}], "book": "https://castelodesaojorge.pt"}, {"img": "lisbon-8", "name": "商业广场", "tagline": "面向特茹河的凯旋门与码头", "tags": ["免费", "步行低"], "area": "下城 · 河边", "intro": "1755年大地震后重建的下城核心，三面是黄色的政府办公楼，一面朝向特茹河。中央立着约瑟一世骑马像，北侧是一座凯旋门。这里曾是王宫所在地，也是船只装卸货物的码头。", "paras": ["它是灾后重建的产物。1755年11月1日的地震、海啸和大火几乎摧毁了整个下城，首相蓬巴尔侯爵主持重建，采用统一的网格街网、抗震的木笼结构和防火的砖石外墙。商业广场是新下城的门厅，也是权力展示的舞台。", "广场的对称是有意为之。三面围合的黄色拱廊里是政府部门，中央的骑马像是国王约瑟一世，凯旋门上的雕像代表荣耀与勇气。广场南侧原本是王宫码头，船只在这里卸货、缴税，现在改成了渡轮和游船的码头。", "它是下城步行的起点。往北穿过奥古斯塔街就是罗西奥广场和自由大道，往东走十分钟到阿尔法玛。广场上有电车和渡轮码头，去对岸的卡西利亚斯要在这里坐船。傍晚坐在台阶上看河，是里斯本最日常的场景之一。"], "info": [{"k": "门票", "v": "免费"}, {"k": "建议时长", "v": "30 分钟"}, {"k": "步行强度", "v": "低"}, {"k": "预约", "v": "无需预约"}], "book": ""}, {"img": "lisbon-9", "name": "罗卡角", "tagline": "欧亚大陆最西端", "tags": ["免费", "风大"], "area": "辛特拉以西", "intro": "辛特拉山以西的海岬，崖高约140米，是欧洲大陆的最西端。葡萄牙诗人卡蒙斯写“陆止于此，海始于斯”，刻在崖顶的石碑上。风极大，海浪拍在崖下，是里斯本周边的半日行程。", "paras": ["它是大航海时代的起点意象。在哥伦布之前，欧洲人对大西洋的尽头充满想象，罗卡角就是那个“尽头”。葡萄牙的航海家从这里出发向南绕过非洲，达伽马、麦哲伦的航线都从这一带起步。", "崖顶有一座灯塔和一座石碑，碑上刻着卡蒙斯的诗句和经纬度。站在栏杆边能看到崖壁的层理，海浪在下面翻白，天气好时能见度极高。这里没有任何遮挡，风常年很大，帽子围巾要拿住。", "从辛特拉坐403路巴士约40分钟到，也可以自驾。它常和辛特拉（佩纳宫）安排在同一天：上午宫殿、下午罗卡角、傍晚回里斯本。崖边有小摊卖“到此一游”证书，收几欧。海边气温比内陆低，带外套。"], "info": [{"k": "门票", "v": "免费"}, {"k": "建议时长", "v": "40 分钟"}, {"k": "步行强度", "v": "低"}, {"k": "预约", "v": "无需预约"}], "book": ""}, {"img": "lisbon-10", "name": "贝伦蛋挞店", "tagline": "葡式蛋挞的创始店，1837 年至今", "tags": ["需排队", "步行中"], "area": "贝伦区", "intro": "1837年在热罗尼莫斯修道院旁开业的糕点店，配方来自修道院的修女。据说原始配方锁在保险柜里，全世界只有几个人知道。门口永远排队，但队伍移动很快，也可以在店内坐下点。", "paras": ["它的来历和修道院直接相关。热罗尼莫斯修道院的修女用大量蛋白给衣服上浆、给酒澄清，剩下的蛋黄就用来做甜点。1834年葡萄牙解散修道院，配方流出，有人在不远处开了这家店，一直开到现在。", "它的蛋挞和别处不一样。酥皮是手工叠出来的，烤后层层分离，蛋液表面有焦斑，内里近乎流心；吃的时候撒糖粉和肉桂粉，是当地的标准吃法。刚出炉的最好吃，店里出货很快，基本能拿到温的。价格约1.5欧一个，比市区其他店便宜。", "它在贝伦区，和热罗尼莫斯修道院、贝伦塔连成一线，通常一起安排。队伍排在店门口的人行道上，堂食可以从侧门进去找座位，人多时也行。隔壁还有几家老店卖同类点心，队短。从修道院步行三分钟，去贝伦塔十分钟。"], "info": [{"k": "门票", "v": "免费 · 蛋挞约 €1.5"}, {"k": "建议时长", "v": "30 分钟"}, {"k": "步行强度", "v": "低"}, {"k": "预约", "v": "无需预约 · 排队"}], "book": "https://www.pasteisdebelem.pt"}, {"img": "lisbon-11", "name": "希亚多与上城", "tagline": "老书店、剧院和夜里才热闹的巷子", "tags": ["免费", "步行多"], "area": "上城区", "intro": "里斯本的两片老城区叠在一起：下坡的希亚多白天是书店、剧院和咖啡馆，上坡的上城白天安静、晚上酒吧把桌子摆上街。中间靠几段陡坡和一部老电梯连着。", "paras": ["希亚多是十九世纪的知识分子区。1755年大地震后重建，街道按网格铺开，两侧是统一的庞巴尔式建筑。诗人费尔南多·佩索阿常坐在巴西人咖啡馆写作，店至今还在；Bertrand 书店1732年开业，是世界上最老的书店之一，拱形长廊一直延伸到后面。", "上城是夜生活的代名词。白天巷子几乎空着，晚上八点后酒吧陆续开门，桌椅摆到石板路上，人一直坐到凌晨。这里的特色是“小”：很多店只有一张吧台，音乐是法多或爵士，消费比下城低。", "两片区域靠坡道连接。从下城的奥古斯塔街走到希亚多约十分钟上坡，再往上城还要爬一段，可以坐圣胡斯塔升降机（排队较长）或 Elevador da Glória 缆车（三分钟，便宜）。石板路很滑，尤其雨天；晚上上城人多手杂，看好随身物品。"], "info": [{"k": "门票", "v": "免费"}, {"k": "建议时长", "v": "2 小时"}, {"k": "步行强度", "v": "高 · 陡坡"}, {"k": "预约", "v": "无需预约"}], "book": ""}], "barcelona": [{"img": "barcelona-1", "name": "圣家堂", "tagline": "高迪未完成的巨作，2026年封顶", "tags": ["需预约", "必看"], "area": "扩展区", "paras": ["它的设计逻辑来自自然，而不是教堂传统。高迪接手时只有地下室已经动工，他推翻了原来的方案，改用悬链线拱和仿生柱——柱子像树干一样在顶部岔成多枝撑住拱顶，受力路径和森林里的树完全一致。他还用倒挂的绳网加配重的方式计算结构，那些模型今天仍在地下室展出。", "三个立面讲完基督的一生。东侧的诞生立面雕的是耶稣降生，风格繁复到近乎拥挤；西侧受难立面线条硬直、人物瘦削，是高迪为表现痛苦刻意做的反差；尚未完工的荣耀立面讲复活与审判。中殿的彩色玻璃按季节配色：东侧冷色对应清晨，西侧暖色对应黄昏，光会随时间在整个空间里移动。", "一定要订时段票，现场基本买不到。塔楼可以登（诞生立面和受难立面各一座，需另买），楼梯窄、视野好。教堂内禁止戴帽、部分区域要求安静。它每天人极多，早上刚开门或傍晚最后两小时相对松快。从外部拍照，对面的公园水池边是唯一能收进全塔的位置。"], "info": [{"k": "门票", "v": "€26 · 含语音导览"}, {"k": "建议时长", "v": "2小时"}, {"k": "步行强度", "v": "中"}, {"k": "预约", "v": "官网提前2至4周"}], "book": "https://tickets.sagradafamilia.org", "intro": "高迪从1883年接手，到1926年去世时只完成了不到四分之一，此后工程一直没停。它把哥特式、自然形态和几何结构揉在一起，是世界上唯一一座仍在建造中的大型教堂，也是理解高迪全部想法的总纲。"}, {"img": "barcelona-2", "name": "米拉之家", "tagline": "高迪的波浪形公寓，天台像外星", "tags": ["需预约", "有电梯"], "area": "格拉西亚大道", "paras": ["它的结构比外形更激进。高迪用铁梁和石柱取代了承重墙，外墙只负责围合，所以内部可以任意分隔——这在1910年代是极超前的做法。立面没有直线，阳台的铁艺栏杆像海草，整栋楼看上去像是从岩壁上长出来的，而不是盖上去的。", "屋顶是它的另一个看点。那些看起来像戴头盔士兵的，是烟囱和通风口，高迪把纯功能的构件做成了雕塑。阁楼层是他设计的洗衣房，用一排砖拱撑起，现在改成展厅，能看到他的家具和模型——那些家具的曲线是按照人体坐姿倒推出来的。", "参观分白天和夜间两套：白天的日间票约29欧起，看的是屋顶、阁楼和一套按原样布置的公寓；夜间有灯光秀和屋顶音乐会，票价更高。楼在格拉西亚大道上，与巴特罗之家步行五分钟，两处可以连着看。屋顶风大，晚上冷。"], "info": [{"k": "门票", "v": "€29 · 官网预约"}, {"k": "建议时长", "v": "1.5小时"}, {"k": "步行强度", "v": "低"}, {"k": "预约", "v": "官网提前订时段"}], "book": "https://lapedrera.com", "intro": "1906到1912年建成，是高迪为工业家米拉设计的公寓楼。整栋楼没有一道承重墙，立面像被海水冲刷过的岩壁，屋顶的烟囱像戴着头盔的士兵。1984年列入世界遗产。"}, {"img": "barcelona-3", "name": "巴特罗之家", "tagline": "龙鳞屋顶，骨骼阳台", "tags": ["需预约", "有电梯"], "area": "格拉西亚大道", "paras": ["它是一次彻底的翻新，不是新建。原宅建于1877年，高迪受纺织商人巴特罗委托改建，拆掉了大部分旧结构，只保留外墙轮廓。立面用了破碎瓷砖拼贴（trencadís），蓝绿到橙的渐变模拟水下光线；窗柱做成骨头形状，阳台像面具，整栋楼没有一处是直的。", "传说是理解它的钥匙。加泰罗尼亚的圣乔治屠龙故事里，龙血化成玫瑰，屋顶的屋脊曲线是龙背，塔楼的十字是插在龙身上的剑，而凸出的阳台是受害者的头骨。把这层读出来，再看那些细节就都能对上位置。", "内部有两处不能错过：中庭的蓝色瓷砖天井，从下往上看颜色由浅到深，是为了让上下楼层的光线看起来一样强；阁楼的白墙拱廊像鱼的肋骨。门票29欧起，必须网上买、按时间进，现场不卖。日间和夜间体验票分开，夜场有屋顶音乐和饮品。"], "info": [{"k": "门票", "v": "€29起 · 官网预约"}, {"k": "建议时长", "v": "1.5小时"}, {"k": "步行强度", "v": "低"}, {"k": "预约", "v": "官网提前订时段"}], "book": "https://www.casabatllo.es", "intro": "1904到1906年改建的旧宅，高迪把外墙换成了龙鳞般的彩色瓷砖，屋顶起伏如龙脊，塔楼上是圣乔治的十字。它讲的是加泰罗尼亚的守护圣人屠龙传说，整栋楼就是一条被刺中的龙。"}, {"img": "barcelona-4", "name": "桂尔公园", "tagline": "马赛克蜥蜴与波浪长椅", "tags": ["需预约", "坡道多"], "area": "格拉西亚区", "paras": ["它原本是个房地产项目。古埃尔伯爵想在巴塞罗那北边的山坡上建六十栋带花园的别墅，高迪负责整体规划。结果一栋都卖不出去，只有两栋建成，项目在1914年搁置，1926年作为公园开放。所以公园里的许多构筑物其实是未完成的社区配套：柱厅原本是市场，大台阶是入口，长椅是广场。", "马赛克是它的语言。高迪用废弃瓷砖碎片拼贴（trencadís），材料来自工厂废料和破损器皿，成本低却能铺出极浓的颜色。入口那只蜥蜴成了巴塞罗那的吉祥物；波浪形长椅的曲线是按人体坐姿设计的，靠背在坐下的位置自然加高。", "入园分两个概念：公园本身免费，但被围起来的“纪念区”（蜥蜴、柱厅、长椅）要票，18欧左右，必须预约时段、现场不卖。纪念区一次限流，进去后按单向路线走。想看全景要到公园最高处的三座十字架山丘，那段路免费但坡陡、台阶多，穿好走的鞋。"], "info": [{"k": "门票", "v": "€18 · 核心区"}, {"k": "建议时长", "v": "1.5小时"}, {"k": "步行强度", "v": "中"}, {"k": "预约", "v": "官网提前订时段"}], "book": "https://parkguell.barcelona", "intro": "1900到1914年建的公园，原是富商古埃尔计划开发的花园住宅区，商业失败后改为公园。高迪在里面做了马赛克蜥蜴、波浪形长椅和柱厅，把建筑、地形与工艺彻底混在一起。"}, {"img": "barcelona-5", "name": "哥特区", "tagline": "中世纪窄巷，主教街拱桥", "tags": ["免费", "步行多"], "area": "老城", "paras": ["它铺在罗马城之上。公元前一世纪罗马人在此建立Barcino，今天的哥特区仍沿用当年的棋盘街网：主教座堂底下能看到罗马神庙的柱基，市政厅对面有一段四世纪的城墙嵌在现代建筑里，城市历史博物馆的地下可以走入完整的罗马街区和染坊。", "中世纪的痕迹更直观。主教座堂从十三世纪建到十五世纪，立面却是十九世纪补的哥特复兴式；国王广场周围是当年伯爵的宫殿；狭窄的巷道两端常能看到拱门，那是中世纪为加固房屋跨街搭的支撑。巷子极窄，光只在正午照进来。", "不用买票也能逛得很深。主教座堂本身免费（部分时段需捐款入内），登屋顶要票；城市历史博物馆的罗马遗址值得专门留一小时。这一带扒手多，尤其在地铁Liceu站和教堂前的广场，包要放在身前。中午巷子里也偏暗，拍照最好在上午。"], "info": [{"k": "门票", "v": "免费"}, {"k": "建议时长", "v": "1.5小时"}, {"k": "步行强度", "v": "中"}, {"k": "预约", "v": "无需预约"}], "book": "", "intro": "巴塞罗那最老的城区，建在古罗马城墙的范围内。地下还留着罗马时期的城墙基座和街道痕迹，地上是中世纪的窄巷、小广场和巴塞罗那主教座堂。这里不是“景点”，是这座城市两千年的地层。"}, {"img": "barcelona-6", "name": "兰布拉大道", "tagline": "巴塞罗那最著名的步行街", "tags": ["免费", "注意扒手"], "area": "老城", "paras": ["它原来是一条水沟。十八世纪之前，这里是一条从山上流下来的溪流（名字来自阿拉伯语的“沙地”），后来被填平成道路，逐渐成为城墙外的第一条大道。十九世纪围墙拆除、城市向海扩张，兰布拉成了新老城区之间的主轴，剧院、咖啡馆、报社都在两侧开张。", "它的气质是混杂的。中段有博盖利亚市场：火腿、海鲜、果汁摊挤在一起，是巴塞罗那最好的食材橱窗；北端有喷泉和剧院，南端立着哥伦布纪念柱，指向大海。往海边走会经过皇家广场，高迪年轻时参与设计的街灯还立在那里。", "这条街也是巴塞罗那扒手最集中的地方，没有之一。手机不要拿在手上晃，背包背在身前，遇到有人故意撞你或往你身上泼东西要立刻离开。逛市场建议上午十点前，人少、货新鲜；傍晚适合散步但更挤。想喝果汁，摊位上标价清楚，先问价再买。"], "info": [{"k": "门票", "v": "免费"}, {"k": "建议时长", "v": "1小时"}, {"k": "步行强度", "v": "中"}, {"k": "预约", "v": "无需预约"}], "book": "", "intro": "从加泰罗尼亚广场一路通到海边的林荫大道，十八世纪是城墙外的一条溪流，后来填平成路。中段的博盖利亚市场是巴塞罗那最热闹的食材市场，两旁的梧桐与书摊是本地人日常的一部分。"}, {"img": "barcelona-7", "name": "巴塞罗那主教座堂", "tagline": "哥特区的中心，鹅群在回廊里", "tags": ["免费时段", "台阶多"], "area": "哥特区", "intro": "哥特区的中心教堂，从十三世纪建到十五世纪，立面却是十九世纪按原设计补完的新哥特式。内部光线幽暗、柱林高耸，回廊里养着十三只白鹅——据说象征十三岁的圣欧拉利亚。", "paras": ["它的建造跨了六百年。主体在十三到十五世纪完成，正立面一直没建完，直到十九世纪末才由建筑师按十五世纪的图纸补上，所以看起来比实际“新”。这种“旧身体配新脸”的情况在欧洲大教堂里少见。", "内部的幽暗是特色。中殿两侧的礼拜堂一个接一个，光线很弱，彩窗面积不大，整个空间像一片石头的森林。地下墓室安放着圣欧拉利亚的遗骸，她是巴塞罗那的主保圣人，十三岁殉道。", "回廊里的鹅群是活的传统，养了数百年，对应圣欧拉利亚殉道时十三岁的年龄。教堂免费时段通常是上午和傍晚的特定几个小时（需排队），登屋顶要另买票、坐电梯。它就在哥特区正中，周边巷子值得慢慢走。"], "info": [{"k": "门票", "v": "免费时段 / 屋顶 €5"}, {"k": "建议时长", "v": "1 小时"}, {"k": "步行强度", "v": "中"}, {"k": "预约", "v": "免费时段现场排队"}], "book": "https://catedralbcn.org"}, {"img": "barcelona-8", "name": "蒙特惠奇山", "tagline": "看全城与港口的高点", "tags": ["免费", "台阶多"], "area": "西南 · 海边", "intro": "巴塞罗那西南侧的山，1929年世博会和1992年奥运会都在这里办。山上有城堡、米罗基金会、加泰罗尼亚国家艺术博物馆，以及一排俯瞰港口和城市的观景台。", "paras": ["它是巴塞罗那的“舞台山”。1929年世博会的主会场设在山脚，建起了魔幻喷泉和西班牙广场；1992年奥运会把主体育场和体育馆放在山腰。两场大活动把这座山从军事要塞改造成了公共空间。", "山上的看点分散但各有分量。加泰罗尼亚国家艺术博物馆收藏了世界最完整的罗马式壁画群，是从比利牛斯山区的教堂整体迁移过来的；米罗基金会收藏了这位加泰罗尼亚艺术家的大量作品；山顶的城堡是十八世纪的军事工事，视野覆盖整个港口。", "上山可以坐缆车（Telefèric de Montjuïc）或公交，走路的话坡陡、台阶多。魔幻喷泉在西班牙广场脚下，冬春季通常只有周四到周日晚上有表演，去之前查时间。从山上下来可以顺路走到海边。"], "info": [{"k": "门票", "v": "上山免费 · 各馆另计"}, {"k": "建议时长", "v": "3 小时"}, {"k": "步行强度", "v": "高"}, {"k": "预约", "v": "各馆分别预约"}], "book": ""}, {"img": "barcelona-9", "name": "毕加索博物馆", "tagline": "他年轻时最完整的收藏", "tags": ["需预约", "人少"], "area": "博恩区", "intro": "五座相邻的中世纪宫殿打通而成，收藏毕加索早期作品四千多件，重点是少年时期在巴塞罗那的习作和他对《宫娥》的系列重构。想理解他后来为什么能变形，得先看这里。", "paras": ["它的价值在于“早期”。毕加索十五岁前后的学院派素描、他在巴塞罗那与巴黎之间过渡期的画作，这些作品让人看到他先把传统技法练到极熟，之后才有底气拆解。馆里还保存着他少年时在拉科鲁尼亚和巴塞罗那的课本与速写本。", "《宫娥》系列是另一个重点。1957年，七十六岁的毕加索用几个月时间画了五十八幅变体，把委拉斯开兹的原作拆成人物、光、空间，再按自己的方式重组。这批画和原作隔着三百年对话，是理解他晚年思路的入口。", "它在博恩区的小巷里，门口不显眼。门票约15欧，必须网上预约时段，现场经常售罄。馆内动线按年代排列，跟着走就行，全程约两小时。周边是博恩区，圣玛丽亚教堂和市场值得顺路看。"], "info": [{"k": "门票", "v": "€15"}, {"k": "建议时长", "v": "2 小时"}, {"k": "步行强度", "v": "中"}, {"k": "预约", "v": "必须官网预约"}], "book": "https://www.museupicasso.bcn.cat"}, {"img": "barcelona-10", "name": "波盖利亚市场", "tagline": "欧洲最有名的菜市场之一", "tags": ["免费", "人多"], "area": "兰布拉中段", "intro": "兰布拉大道中段的室内市场，铁架穹顶上写着1914年。火腿、海鲜、果汁、干果和现做小吃挤在一条条摊位之间，是巴塞罗那食材的橱窗，也是最容易吃到东西的地方。", "paras": ["它的历史比建筑更久。1217年这里就是城门外的露天菜市，1840年动工建了现在的铁架市场，1914年加顶。市场在1990年代改造后引入餐饮和小吃吧，从纯粹的菜市场变成游客也会来的地方，但清晨仍然以本地人买菜为主。", "看什么值得。火腿摊挂着整条伊比利亚火腿，可以买小份现切；海鲜摊有当天的虾、蛤蜊和章鱼；果汁摊按颜色排开，一杯两欧左右；还有卖鳕鱼、橄榄和干果的老摊。想现吃，市场周边的小吧台有现煎海鲜和 tapas，站着吃。", "它的作息很关键。周一到周六上午七点开到下午，周日休息；上午九到十一点最好，货刚上齐、人不算最多，中午之后游客挤满通道。市场里地面湿滑，注意脚下；扒手多，包抱在身前。从地铁 Liceu 站出来就是入口。"], "info": [{"k": "门票", "v": "免费"}, {"k": "建议时长", "v": "1 小时"}, {"k": "步行强度", "v": "中"}, {"k": "预约", "v": "无需预约"}], "book": "https://www.boqueria.barcelona"}, {"img": "barcelona-11", "name": "巴塞罗那海滩与奥林匹克港", "tagline": "城市里的沙滩，从老城步行可达", "tags": ["免费", "风大"], "area": "东南 · 海边", "intro": "巴塞罗那塔海滩（Barceloneta）离老城只有一站地铁，是城市里的沙滩，1992年奥运会前重新铺沙整治。往北是奥林匹克港，木栈道、餐馆和帆船码头连成一片，傍晚很多人来散步。", "paras": ["这片沙滩是奥运会的产物。1992年巴塞罗那办奥运会前，这一带是工业码头和破败的渔村，城市把海岸线打通、铺沙、修步道，才有了今天从巴塞罗那塔到奥林匹克港的连续海滩。奥运村就建在港口旁边。", "它最适合傍晚。白天太阳强、人多，傍晚六点后本地人来跑步、遛狗、坐在防波堤上看海；往北走到奥林匹克港，木栈道两侧是餐馆和沙滩酒吧，夜里灯亮起来。远处能看见帆船和地中海的落日。", "二月水凉，下水不适合，但在沙滩走走、坐一会儿很舒服。沙滩上有淋浴和更衣室，也有躺椅出租；这一带扒手多，包不要离手，尤其别把手机放沙滩上。从地铁 Barceloneta 站步行十分钟到海边；风大时带件外套。"], "info": [{"k": "门票", "v": "免费"}, {"k": "建议时长", "v": "1.5 小时"}, {"k": "步行强度", "v": "中 · 沙滩"}, {"k": "预约", "v": "无需预约"}], "book": ""}], "tenerife": [{"img": "tenerife-1", "name": "泰德火山", "tagline": "西班牙最高峰，3718米", "tags": ["需预约", "高海拔"], "area": "泰德国家公园", "paras": ["它的高度要从海底算。泰德火山的山体大部分在海面以下，从洋底到峰顶超过七千米，是地球上第三大火山结构。它所在的加纳利群岛由热点火山活动形成，泰德仍是活火山，最近一次喷发在1909年。山顶的火山口直径约80米，周围是一片被风化的火山岩荒原。", "这里的生态很特殊。海拔两千米以上几乎没有植被，熔岩流、火山弹和矿物质把地面染成红、黄、灰；再往下是适应高海拔的松林，特内里费松的树皮极厚，能扛住山火。因为高海拔、低纬度、天空常年少云，泰德山是全球最重要的天文观测点之一，山顶有大型天文台。", "上山的路上有几个观景点值得停：西班牙广场附近的岩石群、火山口观景台。山上温度比海边低十几度，即使在山下穿短袖，上山也要带外套和防风衣服；紫外线强，防晒要做好。自驾到山顶停车场需提前预约，坐缆车是更省事的选择。"], "info": [{"k": "门票", "v": "缆车往返 €43"}, {"k": "建议时长", "v": "半天"}, {"k": "步行强度", "v": "低"}, {"k": "预约", "v": "缆车票务必提前订"}], "book": "https://www.volcanoteide.com", "intro": "西班牙最高峰，海拔3718米，也是世界上第三高的火山结构（从海底算起）。它是一座活火山，山顶的火山口和周围的熔岩荒原属于泰德国家公园，是加纳利群岛游客最多的地方。"}, {"img": "tenerife-2", "name": "泰德缆车", "tagline": "八分钟上升一千二百米", "tags": ["需预约", "有风会停"], "area": "泰德国家公园", "paras": ["它把八小时的登山路压缩成八分钟。缆车全长约2.5公里，从海拔2356米升到3555米，全程八分钟，沿途能看见熔岩流、松林和高山灌木的垂直变化。车厢可坐数十人，运行中风大时会缓慢减速，是正常现象。", "上站不等于山顶。缆车停在上站后，有一条短步道通往观景台，能看到对面的拉帕尔马岛；真正通向火山口的小径编号10号，需要单独向国家公园申请免费许可，名额有限、需提前在网上办。没有许可就在观景台范围活动，也足够看到火山地貌。", "缆车常因大风停运，尤其冬季。出发前一定查官网的实时运营状态，别白跑一趟。往返约43欧，身高以下的儿童有优惠。上山后气温可能接近零度，风大，穿羽绒或厚外套；有心脏病、高血压或孕妇不建议上到这么高的海拔。"], "info": [{"k": "门票", "v": "€43 · 往返"}, {"k": "建议时长", "v": "2小时"}, {"k": "步行强度", "v": "低"}, {"k": "预约", "v": "官网提前订 · 现场常售罄"}], "book": "https://www.volcanoteide.com", "intro": "从山脚站到海拔3555米的上站只需八分钟，是西班牙最高的缆车。上站距峰顶还有约160米高差和一段步行路，但最后通往火山口的小径需要另外申请许可。"}, {"img": "tenerife-3", "name": "马斯卡峡谷", "tagline": "火山切出的深谷，日落最美", "tags": ["需预约", "徒步"], "area": "特诺山区", "paras": ["它的形成是火山与侵蚀的合力。数百万年的火山喷发堆出岩层，随后水流沿着裂隙长期切割，形成了今天的深谷。谷壁裸露的岩层能看出多次喷发的层次，谷底却有一小片绿洲，村庄、棕榈和梯田挤在一起，靠一条盘山路与外界相连。", "限制是为了保护它。马斯卡村只有一百多位居民，过去的车流一度把那条唯一的山路堵死，也带来安全风险。现在自驾不能直接开进村，要在圣地亚哥港的指定停车场换乘接驳巴士，且必须提前在网上预约时段。峡谷里也有徒步路线，但部分路段需要另外申请。", "这里的山路弯极多，晕车的人提前吃药。接驳车按预约时段发车，错过要等。峡谷内的天气变化快，云雾会突然涌进来，视野时有时无。想从高处看峡谷全貌，可以走从圣地亚哥港到马斯卡路上的几个观景台，比在谷底更能看出层次。"], "info": [{"k": "门票", "v": "观景免费 · 步道另计"}, {"k": "建议时长", "v": "半天"}, {"k": "步行强度", "v": "低"}, {"k": "预约", "v": "下谷步道需提前申请"}], "book": "https://www.caminobarrancodemasca.com", "intro": "特内里费西部的深峡谷，由火山岩被侵蚀切割而成，两侧崖壁近乎垂直。村庄藏在谷底，只能通过一条极窄的山路进出。为了保护它，现在进入必须提前预约并换乘接驳车。"}, {"img": "tenerife-4", "name": "阿纳加月桂林", "tagline": "恐龙时代的森林，雾里走", "tags": ["免费", "徒步"], "area": "阿纳加乡村公园", "paras": ["它保存了一种几乎消失的森林。月桂雨林在数百万年前覆盖整个地中海地区，冰期后几乎绝迹，只在加纳利的几处山谷里留存下来。阿纳加的云雾林靠海雾供水，树冠截留水汽，林下终年潮湿，苔藓和蕨类长满树干，走在里面像进入另一个气候带。", "它的地形也很极端。山脊陡峭，很多路段一边是崖壁、一边是深谷，公路是沿着山脊修的，转弯处视野极开。这里曾是岛上的穷困山区，交通不便，反而让村庄和传统农业保存得比较完整，山里的农家菜和手工奶酪有名。", "部分步道需要免费许可。绝大多数路线自由进入，但最热门的两条——El Pijaral 和 La Asomada–Cruz de Afur——限制人数，要在特内里费政府的网站上提前申请免费许可，名额每天只有几十个。山路极窄且多急弯，自驾要小心会车；云雾多，能见度时好时坏。"], "info": [{"k": "门票", "v": "免费"}, {"k": "建议时长", "v": "3小时"}, {"k": "步行强度", "v": "中"}, {"k": "预约", "v": "无需预约"}], "book": "https://www.tenerifeon.es", "intro": "特内里费东北角的古老山脉，形成于约七百万年前，是整个岛上最老的地质体。山里有大片月桂雨林，常年被云雾浸润，被列为联合国教科文组织生物圈保护区。"}, {"img": "tenerife-5", "name": "鹦鹉公园", "tagline": "加那利最大动物园，虎鲸是招牌", "tags": ["需预约", "步行多"], "area": "克鲁斯港", "paras": ["它以鹦鹉起家。1972年开业时是一座鹦鹉公园，后来陆续加入企鹅、海豚、虎鲸等海洋动物，成为加纳利群岛游客最多的景点之一。园内的鹦鹉收藏规模很大，有专门的鹦鹉展区和科普展示，在鸟类饲养与繁育上确实有专业积累。", "争议集中在海洋动物。园区以虎鲸表演为主要卖点，而虎鲸是活动范围极大的社会性动物，圈养环境难以满足其需求，多年来受到动物福利组织和研究者的批评。欧洲多国已立法限制或禁止鲸类表演，加纳利群岛目前仍允许。这是选择是否去时必须知道的背景。", "如果决定去，把它当动物园看而不是海洋馆会更合适：鹦鹉、企鹅、水族区的内容比表演更有信息量。门票约44欧，网上买通常有折扣，全天可多次进出。它在克鲁斯港，从南部度假区开车约40分钟；园区大、台阶多，安排半天到一天。"], "info": [{"k": "门票", "v": "€40起 · 官网预约"}, {"k": "建议时长", "v": "4小时"}, {"k": "步行强度", "v": "高"}, {"k": "预约", "v": "官网提前订更便宜"}], "book": "https://www.loroparque.com", "intro": "克鲁斯港的海洋动物公园，以鹦鹉收藏和虎鲸表演闻名。它自称拥有世界上最大的鹦鹉收藏之一，园内的海洋动物表演规模在欧洲靠前，也是岛上争议最大的一处景点。"}, {"img": "tenerife-6", "name": "洛斯克里斯蒂亚诺斯", "tagline": "南岸度假区，沙滩与码头", "tags": ["免费", "步行少"], "area": "南岸", "paras": ["它的沙滩是黑色的，因为是火山岛。沙粒来自火山岩的碎屑，颜色深、吸热快，正午光脚会烫。两处海湾（Playa de las Vistas 和 Playa de Los Cristianos）都由防波堤挡住外海涌浪，水面平静，坡度缓，是南部最适合游泳的地方。", "它是南部的交通枢纽。镇上的渡轮码头有开往拉戈梅拉岛的快船，约50分钟；沿海步道一直通到美洲海滩，全程约半小时，一路都是餐馆和酒吧。比起北部的古城和山區，这里更接近典型的度假区：方便、热闹、物价偏高。", "海水全年温度在19到24度之间，二月下水会偏凉，但晒着太阳很舒服。海滩上有遮阳伞和躺椅出租，也有淋浴和更衣室；沙滩是黑沙，容易粘在身上，带条大毛巾。傍晚去海边步道散步、看日落是这里最好的时段。"], "info": [{"k": "门票", "v": "免费"}, {"k": "建议时长", "v": "半天"}, {"k": "步行强度", "v": "低"}, {"k": "预约", "v": "无需预约"}], "book": "", "intro": "特内里费南部的度假镇，两个黑沙滩海湾由防波堤围成，水浅浪小，是岛上最适合带孩子和老人下水的地方。镇上有步行街、餐馆和渡轮码头，去拉戈梅拉岛的船从这里出发。"}, {"img": "tenerife-7", "name": "拉奥罗塔瓦", "tagline": "保存最完整的旧城，花砖阳台", "tags": ["免费", "步行多"], "area": "北部 · 奥罗塔瓦谷", "intro": "特内里费北部的老城，十六世纪建起，是岛上保存最好的历史街区。石板路、木雕阳台、教堂和修道院都还在，街上能看到当年贵族住宅的门楣刻着家徽。比南部的度假区安静得多。", "paras": ["它是岛上的旧都。拉奥罗塔瓦在十六到十七世纪是特内里费的行政与宗教中心，直到十九世纪才被圣克鲁斯取代。因为经济重心南移，老城没被大规模改建，反而把殖民地时期的街巷与建筑完整留了下来。", "木雕阳台是这里的标志。当地贵族住宅的阳台用加纳利松雕成，一层层挑出墙面，既是炫耀也是遮阳。维克多利亚街一带最集中，可以沿着走一段，看门廊、天井和铁艺窗栅。", "从南部度假区开车过来约一小时，山路弯多。老城不大，两小时能走完，配合北部的植物园和海滩可以排一天。二月这里比南部凉、常多云，带薄外套。停车在城外的公共停车场，城内街道很窄。"], "info": [{"k": "门票", "v": "免费"}, {"k": "建议时长", "v": "2 小时"}, {"k": "步行强度", "v": "高"}, {"k": "预约", "v": "无需预约"}], "book": ""}, {"img": "tenerife-8", "name": "加拉奇科", "tagline": "熔岩埋过的港镇，天然泳池", "tags": ["免费", "步行中"], "area": "北部 · 海岸", "intro": "1706年一场火山喷发把原来的港口整个埋进熔岩，镇子从此失去了贸易地位。今天能看到的是重建后的彩色小楼、海边的天然熔岩泳池，和一条被火山岩压低的旧海岸线。", "paras": ["它曾经是岛上最重要的港口。十六到十七世纪，加拉奇科的葡萄酒从这里运往欧洲，繁华一时。1706年蒙特特雷德火山喷发，熔岩流入海中，港口被填平，船只无法停靠，贸易转到圣克鲁斯，镇子从此衰落。", "熔岩留下了两个遗产。一是海岸线向海里延伸了几百米，原来的码头位置现在在陆地内侧；二是一批天然泳池，熔岩入海冷却后形成岩池，人们加上台阶和护栏就变成了免费的露天海水泳池（El Caletón）。", "从拉奥罗塔瓦开车过来约四十分钟，两个镇可以连着走一天。泳池免费开放，但要留意浪况，风浪大时会关闭。老城很小，彩色房子集中在教堂周围。镇上有几家做当地海鲜的馆子，价格比南部实在。"], "info": [{"k": "门票", "v": "免费"}, {"k": "建议时长", "v": "1.5 小时"}, {"k": "步行强度", "v": "中"}, {"k": "预约", "v": "无需预约"}], "book": ""}], "lanzarote": [{"img": "lanzarote-1", "name": "蒂曼法亚国家公园", "tagline": "火焰山脉，黑色熔岩荒原", "tags": ["需预约", "坐车看"], "area": "蒂曼法亚", "paras": ["它的地貌是近三百年内形成的。1730年起，兰萨罗特连续喷发了六年，熔岩覆盖了约四分之一岛屿，埋掉村庄和农田。因为降水极少、植被无法生长，火山地貌几乎原封不动地保存下来，风化和植被覆盖都很少，是研究火山活动的天然实验室。", "地热至今活跃。在景区的一处洼地，把干草扔进地面的孔洞，几十秒就会烧起来；餐厅的烤肉炉直接架在火山口上方，靠地热烤熟。这些不是表演装置，而是真实的地温。景区内禁止离开步道，地表温度很高，也有塌陷风险。", "门票只能在网上买，现场不设售票处，且要指定日期和时段，这是兰萨罗特所有火山景点的统一规则。从游客中心坐景区大巴进入，自驾不能开进核心区。全程约一小时，中途有停靠点。岛上风大，戴帽子的注意别被吹走；紫外线强，没有遮阴。"], "info": [{"k": "门票", "v": "€30 · 含环园大巴"}, {"k": "建议时长", "v": "3小时"}, {"k": "步行强度", "v": "低"}, {"k": "预约", "v": "官网提前订时段"}], "book": "https://cactlanzarote.com", "intro": "1730到1736年的一系列火山喷发把岛上四分之一变成了熔岩荒原，蒂曼法亚就是那片火山的核心。地面下几米仍是高温，景区把地热用来烤肉，巴士沿着火山口边缘的公路穿行，像走在另一个星球上。"}, {"img": "lanzarote-2", "name": "哈迈奥斯水上洞", "tagline": "熔岩洞里的白色泻湖与睡莲", "tags": ["需预约", "步行少"], "area": "北部", "paras": ["它原本是一条火山管。熔岩流表面冷却凝固后，内部仍在流动，流空后留下长长的隧道；部分洞顶塌陷，露出直径几十米的圆形天井。海水通过地下裂隙渗入，在洞底积成清澈的咸水湖，湖里有一种白色的小盲蟹，是这里的特有物种。", "曼里克把它变成了可进入的空间。这位兰萨罗特本地的艺术家主张“让自然说话”，在洞里只做了最少的干预：沿岩壁修步道、在湖面加柔和的灯、用植物点缀天井边缘。他还把洞的一侧改造成能坐几百人的地下礼堂，靠天然的声学反射办音乐会。", "它和蒂曼法亚同属一个管理机构，门票分开或买联票更划算。洞内终年凉爽潮湿，台阶多且地面湿滑，穿防滑的鞋。天井下的水池不能下水，扶手外都是护栏范围。从地下出来有餐厅和商店，可以歇脚。"], "info": [{"k": "门票", "v": "€17起 · 官网预约"}, {"k": "建议时长", "v": "1.5小时"}, {"k": "步行强度", "v": "低"}, {"k": "预约", "v": "官网提前订时段"}], "book": "https://cactlanzarote.com", "intro": "火山熔岩流形成的隧道塌陷后露出的“天井”，底部积着海水，形成地下咸水湖。艺术家塞萨尔·曼里克在洞里做了改造，加了步道、灯光和一座地下礼堂，是兰萨罗特“艺术与火山结合”的代表作。"}, {"img": "lanzarote-3", "name": "绿湖", "tagline": "黑色火山环绕的绿色海水", "tags": ["免费", "步行少"], "area": "埃尔戈尔福", "paras": ["绿色来自藻类和矿物质。这个圆形洼地是一个火山口，一侧被海浪冲开，海水进入后形成半封闭的潟湖；水中富含矿物质与藻类，在阳光下呈现出不自然的翠绿色，和周围黑色的火山沙、红色的岩壁形成强烈对比。", "这里的地质很年轻。火山喷发时，高温熔岩遇到海水，炸成细碎的火山砂，堆积成今天看到的地形。因为地处潮间带，湖水颜色会随潮汐和光线变化，正午阳光直射时最亮，阴天会变暗。湖里禁止游泳，水温也不适合。", "它是免费开放的，但停车场到湖边要走一段火山砂路，穿包脚的鞋，别穿凉拖。观景步道沿崖壁修建，有几处风比较大。附近有海鲜餐馆，招牌是当地的烤鱼，价格比景区内合理。傍晚来时，黑色的礁石和绿色湖水的对比最明显。"], "info": [{"k": "门票", "v": "免费"}, {"k": "建议时长", "v": "1小时"}, {"k": "步行强度", "v": "低"}, {"k": "预约", "v": "无需预约"}], "book": "", "intro": "一个被海水灌进来的火山口，湖水的颜色是荧光般的翠绿，四周是黑色的火山沙和红色的岩壁。它不在蒂曼法亚核心区，属于可以自由前往的海岸景观。"}, {"img": "lanzarote-4", "name": "仙人掌花园", "tagline": "五千多株仙人掌，环形梯田", "tags": ["需预约", "步行少"], "area": "瓜蒂萨", "paras": ["它是在一个采石坑里种出来的。这里原本是人们挖火山灰的废弃坑，曼里克把它改造成一座下沉式的圆形花园：沿坑壁修出台阶状的花坛，中心留空，参观者沿步道绕圈下行，视野始终被仙人掌包围。建筑部分做得极轻，几乎只有一圈矮墙和入口的风车。", "仙人掌的选择有讲究。园内收集了上千种来自美洲的仙人掌，按形态分成柱状、球状、垫状分区，黑色火山灰做底，让灰绿、银白、深绿的植物颜色都跳出来。曼里克在说明里写过，他想让这些被人忽视的植物“像雕塑一样被观看”。", "它规模不大，一小时能看完，适合和蒂曼法亚、哈迈奥斯连成一线。同样属于火山景点网络，门票约9欧，与另两处联票更划算。园内没有遮阴，正午很晒，早上或傍晚来更舒服。仙人掌不能触摸，部分品种有刺且有毒。"], "info": [{"k": "门票", "v": "€9 · 官网预约"}, {"k": "建议时长", "v": "1小时"}, {"k": "步行强度", "v": "低"}, {"k": "预约", "v": "官网提前订时段"}], "book": "https://cactlanzarote.com", "intro": "建在一个旧火山灰坑里的仙人掌园，由塞萨尔·曼里克设计。圆形阶梯像剧场一样往下收，种了上千种仙人掌，黑色的火山岩和灰绿的植物形成极强的对比。"}, {"img": "lanzarote-5", "name": "白沙滩", "tagline": "南岸度假小镇，沙滩与海堤", "tags": ["免费", "步行少"], "area": "布兰卡海滩", "paras": ["它是兰萨罗特最“正常”的地方。岛的中部和北部是火山荒原与艺术景点，南端的白沙滩则回归度假：餐馆、超市、沙滩、步道齐全，海水平静，适合不下深水的人。镇名来自白色的房屋，早期是个渔村，后来随旅游发展起来。", "帕帕加约海湾是这里的重点。从镇子往东走一段土路，能到一串被岩壁围住的小沙滩，水色从浅绿到深蓝渐变。过去进入要交少量门票，现在部分区域已免费开放，但路况差、没有遮阴和补给，要自己带水和遮阳。", "黑沙滩和火山岩在镇子西侧，风大浪大，适合看日落不适合游泳。这里物价在岛上偏高，超市比餐馆划算。二月水温偏凉，游泳会有点冷。镇上的渡轮码头有去富埃特文图拉岛的船，约半小时。"], "info": [{"k": "门票", "v": "免费"}, {"k": "建议时长", "v": "半天"}, {"k": "步行强度", "v": "低"}, {"k": "预约", "v": "无需预约"}], "book": "", "intro": "岛南端的度假镇，步行街沿海铺开，几处海湾水浅浪小。附近的帕帕加约海湾是一串几乎未开发的小沙滩，需要走一段土路才能到达，是岛上最安静的海水。"}, {"img": "lanzarote-6", "name": "拉赫里亚葡萄园", "tagline": "火山石围出的酒庄，不见一根葡萄架", "tags": ["免费", "步行少"], "area": "拉赫里亚", "paras": ["这种种法是环境逼出来的。1730年代的喷发把火山灰铺满了整片地区，普通耕作完全失效，但农民发现火山灰能吸收夜间的湿气并在白天缓慢释放，于是在灰层上挖出约两米宽、半米深的漏斗形坑，把葡萄种在坑底，坑壁挡住海风。每个坑里种一株，几万个坑连成一片，从高处看像月球表面的阵列。", "这里的葡萄酒也特别。主要种玛尔维萨（Malvasía）葡萄，产量低但糖分和酸度都高，酿出的白葡萄酒香气浓、带矿物味，是西班牙少见的火山酒。因为坑和坑之间距离大，无法机械化，全部靠人工，这也是它成本高的原因。", "这里是免费开放的乡村景观，不是景区。沿LZ-30公路两侧能看到成片的坑，有几家酒庄可以参观和品酒，比如El Grifo，需预约、收费不高。拍摄最好的时段是清晨或傍晚，坑的阴影会把阵列的形状显出来。不要走进坑里，那是私人的农田。"], "info": [{"k": "门票", "v": "园区免费 · 品酒另计"}, {"k": "建议时长", "v": "1.5小时"}, {"k": "步行强度", "v": "低"}, {"k": "预约", "v": "品酒建议提前订"}], "book": "", "intro": "火山灰覆盖的葡萄种植区，是兰萨罗特最特别的人文景观。因为风大、降水少，农民在火山灰上挖出一个个半圆形的坑，把葡萄种在坑底，靠黑灰吸收夜间的露水活下来。"}, {"img": "lanzarote-7", "name": "里奥观景台", "tagline": "曼里克凿在崖顶的观景台", "tags": ["需预约", "风大"], "area": "北部 · 悬崖", "intro": "塞萨尔·曼里克在四百米高的悬崖上凿出的观景台，面向北边的小岛拉格拉西奥萨。建筑几乎完全嵌进岩壁，只在外面留一道弧形的白墙和两只石雕的手，走进去豁然打开一整面海。", "paras": ["它是曼里克“最小干预”理念的代表。整座观景台向下挖进岩体，从外面几乎看不见建筑，只有一道弧形的白墙标示入口。内部的窗洞开在崖壁上，视线完全留给海面和小岛，建筑本身退到几乎不存在。", "选址本身就是全部。这里位于兰萨罗特北端，正对八公里外的拉格拉西奥萨岛，天气好时能看到小岛的沙丘和海峡。曼里克在入口处放了两只巨大的石手，象征“打开”，是一个刻意的仪式感。", "属于火山景点网络，需网上预约时段，与蒂曼法亚、哈迈奥斯可买联票。崖顶风极大，帽子、围巾要拿稳；光线在上午偏侧、下午正面，都适合拍照。从北部村庄开车过来约二十分钟，山路窄。"], "info": [{"k": "门票", "v": "€9 · 可联票"}, {"k": "建议时长", "v": "45 分钟"}, {"k": "步行强度", "v": "低"}, {"k": "预约", "v": "必须官网预约"}], "book": "https://cactlanzarote.com"}, {"img": "lanzarote-8", "name": "曼里克基金会", "tagline": "艺术家本人住过的房子", "tags": ["需预约", "人少"], "area": "塔伊切 · 火山岩上的家", "intro": "塞萨尔·曼里克在火山岩上建的住宅，1960年代起他在这里住了二十多年。房子部分建在熔岩流的空洞里，客厅、泳池、小花园都嵌在黑色的岩石之间，是理解他“艺术与自然不分”最直接的地方。", "paras": ["它是一座建在熔岩管上的房子。曼里克把住宅盖在一段熔岩流上，利用天然的空洞做底层空间，上层再建起居室，形成两个高度不同的区域。地面是火山岩，墙面刷白，泳池的水面和岩石的黑形成强烈对比。", "它解释了兰萨罗特为什么长成今天这样。曼里克从1960年代起推动岛上“不建高楼、保留白色低层建筑、把火山当资源”的规划思路，岛上后来的景观与景点（蒂曼法亚、哈迈奥斯、里奥观景台、仙人掌园）都出自他的设计或推动。看完这栋房子，再看岛上的其他景点，逻辑就串起来了。", "它在塔伊切村，靠近蒂曼法亚，适合和火山公园安排在同一天。门票约10欧，需预约时段，人比大景点少得多。房子内部空间小、通道窄，不能触碰展品；院子里的泳池区域可以拍照。"], "info": [{"k": "门票", "v": "€10"}, {"k": "建议时长", "v": "1 小时"}, {"k": "步行强度", "v": "中"}, {"k": "预约", "v": "官网订时段"}], "book": "https://fcmanrique.org"}]}};
+const CREDITS = {"paris-1": {"artist": "Benh LIEU SONG (Flickr)", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Louvre_Museum_Wikimedia_Commons.jpg"}, "paris-2": {"artist": "Jorge Royan", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Paris_-_The_Eiffel_Tower_in_spring_-_2307.jpg"}, "paris-3": {"artist": "Pierre Blaché from Paris, France", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Pont_Royal_and_Mus%C3%A9e_d%27Orsay,_Paris_10_July_2020.jpg"}, "paris-4": {"artist": "Giò Terra (Terragio67)", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Paris_-_Basilique_du_Sacr%C3%A9-C%C5%93ur_de_Montmartre_-_2025-09-30_23-31-57_001.jpg"}, "paris-5": {"artist": "Oldmanisold", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Sainte_Chapelle_Interior_Stained_Glass.jpg"}, "paris-6": {"artist": "Wilfredo Rodríguez (Wilfredor)", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_de_l%27%C3%89toile_at_night_vertical_fix.jpg"}, "rome-1": {"artist": "Diliff", "license": "CC BY-SA 2.5", "page": "https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome-April_2007-1-_copie_2B.jpg"}, "rome-2": {"artist": "Wilfredo Rodríguez (Wilfredor)", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome),_Dome_interior.jpg"}, "rome-3": {"artist": "Wilfredo Rodríguez (Wilfredor)", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Fontaine_Trevi_-_Rome.jpg"}, "rome-4": {"artist": "This Photo was taken by Wolfgang Moroder", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Foro_Romano_Musei_Capitolini_Roma.jpg"}, "rome-5": {"artist": "Alvesgaspar", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg"}, "rome-6": {"artist": "Ank Kumar", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Spanish_Steps,_Rome_(Ank_Kumar)_03.jpg"}, "venice-1": {"artist": "This Photo was taken by Wolfgang Moroder", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Panorama_Piazza_San_Marco_and_Venice_on_Easter_2013.jpg"}, "venice-2": {"artist": "Didier Descouens", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:(Venice)_Doge%27s_Palace_facing_the_sea.jpg"}, "venice-3": {"artist": "Martin Falbisoner", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Panorama_of_Canal_Grande_and_Ponte_di_Rialto,_Venice_-_September_2017.jpg"}, "venice-4": {"artist": "kallerna", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Ponte_di_Rialto_Venice_1.jpg"}, "venice-5": {"artist": "Naturpuur", "license": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:Burano,_the_colorful_houses_on_the_Island_of_Venice,_Italy.jpg"}, "venice-6": {"artist": "Frank Kovalchek from Anchorage, Alaska, ", "license": "CC BY 2.0", "page": "https://commons.wikimedia.org/wiki/File:Venice_Carnival_-_Masked_Lovers_(2010).jpg"}, "lisbon-1": {"artist": "Matti Blume", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Alfama,_Lisbon_(DSC03367).jpg"}, "lisbon-2": {"artist": "Jakub Hałun", "license": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:Jer%C3%B3nimos_Monastery_in_Bel%C3%A9m,_Lisbon,_20250604_1340_9252.jpg"}, "lisbon-3": {"artist": "Berthold Werner", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Lisbon_Torre_de_Bel%C3%A9m_BW_2018-10-03_16-33-21.jpg"}, "lisbon-4": {"artist": "Ввласенко", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Tram_28_Lisbon_Portuguese.jpg"}, "lisbon-5": {"artist": "Filipe Rocha,user:sacavem (pt) http://pt", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Miradouro_Nossa_Senhora_do_Monte_II.jpg"}, "lisbon-6": {"artist": "CEphoto, Uwe Aranas", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Sintra_Portugal_Pal%C3%A1cio_da_Pena-01.jpg"}, "barcelona-2": {"artist": "Thomas Ledl", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Casa_Mil%C3%A0,_general_view.jpg"}, "barcelona-3": {"artist": "Simon Burchell", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Casa_Batll%C3%B3,_Barcelona_57.jpg"}, "barcelona-4": {"artist": "ABruszik", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Mosaics_of_Park_G%C3%BCell_Barcelona_06.jpg"}, "barcelona-5": {"artist": "Richard Mortel from Riyadh, Saudi Arabia", "license": "CC BY 2.0", "page": "https://commons.wikimedia.org/wiki/File:Gothic_Quarter,_Barcelona_(15)_(30442722553).jpg"}, "barcelona-6": {"artist": "Silar", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:02006_44570082_La_Rambla_From_The_Cable_Car.jpg"}, "tenerife-1": {"artist": "Ingo Mehling", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Teide_Canadas.jpg"}, "tenerife-2": {"artist": "dronepicr", "license": "CC BY 2.0", "page": "https://commons.wikimedia.org/wiki/File:Teide_cable_car_station_at_the_foot_of_Mount_Teide_on_Tenerife,_Spain_(48225399501).jpg"}, "tenerife-3": {"artist": "Aliasnamesake", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Masca_Gorge_view_towards_north-west,_sunset_(Dec_2014).jpg"}, "tenerife-4": {"artist": "Dietmar Rabich", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:San_Crist%C3%B3bal_de_La_Laguna_(Tenerife,_Spain),_Parque_Rural_de_Anaga_--_2026_--_5586.jpg"}, "tenerife-5": {"artist": "H. Zell", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Orcinus_orca_-_Loro_Parque_01.jpg"}, "tenerife-6": {"artist": "Photograph by Mike Peel (www.mikepeel.ne", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:At_Tenerife_2023_487_-_Volcan_de_Teno_and_Ragnarok_at_the_Port_of_Los_Cristianos_behind_Playa_Honda.jpg"}, "lanzarote-1": {"artist": "Luis Miguel Bugallo Sánchez (Lmbuga)", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Timanfaya-_Lanzarote-_Illas_Canarias-_Spain-T20.jpg"}, "lanzarote-2": {"artist": "Holger Uwe Schmitt", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:%2B_1966_wurde_in_der_Vulkanh%C3%B6hle_Jameos_del_Aqua_er%C3%B6ffnet._03.jpg"}, "lanzarote-3": {"artist": "Luis Miguel Bugallo Sánchez (Lmbuga)", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:2011_-_El_Golfo_-_Charco_de_los_Clicos_-Lanzarote_-_G07.jpg"}, "lanzarote-4": {"artist": "Alchemist-hp (talk) (www.pse-mendelejew.", "license": "FAL", "page": "https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_de_cactus_pano.jpg"}, "lanzarote-5": {"artist": "Luis Miguel Bugallo Sánchez (Lmbuga)", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Beach_in_Playa_Blanca_-_Lanzarote_-B20.jpg"}, "lanzarote-6": {"artist": "Nikodem Nijaki", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Vineyards_La_Geria_IMGP1903.jpg"}, "barcelona-1": {"artist": "Ank Kumar", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Nativity_towers,_Sagrada_Familia,_Barcelona_08.jpg"}, "paris-1-x1": {"artist": "Benh LIEU SONG", "license": "CC BY 2.5", "page": "https://commons.wikimedia.org/wiki/File:Cour_Napol%C3%A9on_at_night_-_Louvre.jpg"}, "paris-1-x2": {"artist": "Benh LIEU SONG (Flickr)", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Louvre_Courtyard,_Looking_West.jpg"}, "paris-2-x1": {"artist": "Getfunky Paris", "license": "CC BY 2.0", "page": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_and_Pont_Alexandre_III_at_night.jpg"}, "paris-2-x2": {"artist": "Maksim Sokolov (maxergon.com)", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_in_2022_02.jpg"}, "paris-3-x1": {"artist": "DXR", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Musee_d%27Orsay_and_Pont_Royal,_North-West_view_140402_1.jpg"}, "paris-3-x2": {"artist": "Benh", "license": "CC BY 2.5", "page": "https://commons.wikimedia.org/wiki/File:MuseeOrsay_20070324.jpg"}, "paris-4-x1": {"artist": "Renée Kools", "license": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:Basilique_du_Sacr%C3%A9-C%C5%93ur_mosaic_of_the_Jesuit_Chapel_2026-01-03-2.jpg"}, "paris-4-x2": {"artist": "Dietmar Rabich", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Paris,_Sacr%C3%A9-C%C5%93ur_de_Montmartre_--_2014_--_1193.jpg"}, "paris-5-x1": {"artist": "DXR", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Interior_of_Sainte_Chapelle,_Vincennes_140308_1.jpg"}, "paris-5-x2": {"artist": "Unknown authorUnknown author", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:The_Holy_Chapel,_interior_of_lower_chapel,_Paris,_France.jpg"}, "paris-6-x1": {"artist": "Tim Adams", "license": "CC BY 3.0", "page": "https://commons.wikimedia.org/wiki/File:Arc_de_triomphe_du_carrousel_in_Paris_France.jpg"}, "paris-6-x2": {"artist": "Willem van de Poll", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Auto_op_de_Place_de_l%27%C3%89toile,_in_de_koplamp_is_de_weerspiegeling_van_de_Arc_de_T,_Bestanddeelnr_191-0354.jpg"}, "rome-1-x1": {"artist": "Diliff", "license": "CC BY-SA 2.5", "page": "https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome,_Italy_-_April_2007.jpg"}, "rome-1-x2": {"artist": "Giovanni Battista Piranesi", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Piranesi,_The_Colosseum.png"}, "rome-2-x1": {"artist": "Rabax63", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Pantheon_Rom_1_cropped.jpg"}, "rome-2-x2": {"artist": "Dietmar Rabich", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Rome_(IT),_Pantheon_--_2013_--_3572.jpg"}, "rome-3-x1": {"artist": "Diego Delso", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Fuente_de_Trevi,_Roma,_Italia,_2022-09-15,_DD_02.jpg"}, "rome-3-x2": {"artist": "Diliff", "license": "CC BY 3.0", "page": "https://commons.wikimedia.org/wiki/File:Trevi_Fountain,_Rome,_Italy_2_-_May_2007.jpg"}, "rome-4-x1": {"artist": "Nhartmannphotos", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Roman_Forum_east_end_panorama.jpg"}, "rome-4-x2": {"artist": "Nicholas Hartmann", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Roman_Forum_Temple_of_Saturn.jpg"}, "rome-5-x1": {"artist": "Jebulon", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Basilica_Sancti_Petri_blue_hour.jpg"}, "rome-5-x2": {"artist": "Jebulon", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Ponte_Vittorio_Emanuele_II_San_Pietro,_Rome,_Italy.jpg"}, "rome-6-x1": {"artist": "Ank Kumar", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Spanish_Steps,_Rome_(Ank_Kumar)_05.jpg"}, "rome-6-x2": {"artist": "Ank Kumar", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Spanish_Steps,_Rome_(Ank_Kumar)_06.jpg"}, "venice-1-x1": {"artist": "Giovanni Antonio Canal", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Canaletto_-_The_Piazza_San_Marco_in_Venice_-_Google_Art_Project.jpg"}, "venice-1-x2": {"artist": "Giovanni Antonio Canal", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Giovanni_Antonio_Canal,_il_Canaletto_-_Piazza_San_Marco_-_WGA03883.jpg"}, "venice-2-x1": {"artist": "Didier Descouens", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:(Venice)_Doge%27s_Palace_and_campanile_of_St._Mark%27s_Basilica_facing_the_sea.jpg"}, "venice-2-x2": {"artist": "Didier Descouens", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Courtyard_of_the_Doge%27s_Palace_(Venice)_-_Wells.jpg"}, "venice-3-x1": {"artist": "This Photo was taken by Wolfgang Moroder", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Canal_Grande_Chiesa_della_Salute_e_Dogana_dal_ponte_dell_Accademia.jpg"}, "venice-3-x2": {"artist": "Claude Monet", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Claude_Monet,_Le_Grand_Canal.jpg"}, "venice-4-x1": {"artist": "Saffron Blaze", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Rialto_Gondoliers.jpg"}, "venice-4-x2": {"artist": "This Photo was taken by Wolfgang Moroder", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Ponte_di_Rialto_facciata_ovest_di_sera.jpg"}, "venice-5-x1": {"artist": "Marco Ober", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Colourful_houses_in_Corte_della_Comare,_Burano_(detail).jpg"}, "venice-5-x2": {"artist": "Kasa Fue", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Burano_Vendig_Aug_2021_4.jpg"}, "venice-6-x1": {"artist": "Onderkokturk", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Carnival_of_venice_2020_onderkokturk_10.jpg"}, "venice-6-x2": {"artist": "EvelinaRibarova", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Carnival_of_Venice_(Carnevale_di_Venezia)_2013_k_01.jpg"}, "lisbon-1-x1": {"artist": "Matti Blume", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Alfama,_Lisbon_(DSC03371).jpg"}, "lisbon-1-x2": {"artist": "Matti Blume", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Alfama,_Lisbon_(DSC03373).jpg"}, "lisbon-2-x1": {"artist": "NorbertNagel", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Jer%C3%B3nimos_Monastery_in_Bel%C3%A9m_-_Lisbon_-_Portugal_-_01.jpg"}, "lisbon-2-x2": {"artist": "Jakub Hałun", "license": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:Jer%C3%B3nimos_Monastery_in_Bel%C3%A9m,_Lisbon,_20250604_1342_9260.jpg"}, "lisbon-3-x1": {"artist": "Rehman Abubakr", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Belem_Tower_-_April_2019_(2).jpg"}, "lisbon-3-x2": {"artist": "Norbert Nagel", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Torre_de_Bel%C3%A9m_and_wooden_bridge_-_landscape_view_-_Lisbon_-_2026-05-14.jpg"}, "lisbon-4-x1": {"artist": "Yvesdebxl", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Le_tram_28.jpg"}, "lisbon-4-x2": {"artist": "Christine Zenino from Chicago, US", "license": "CC BY 2.0", "page": "https://commons.wikimedia.org/wiki/File:Tram_28;_Lisbon_(5282021178).jpg"}, "lisbon-5-x1": {"artist": "Jakub Hałun", "license": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:View_from_Miradouro_de_Santa_Luzia,_Lisbon,_20250603_2016_9045.jpg"}, "lisbon-5-x2": {"artist": "Jakub Hałun", "license": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:View_from_Miradouro_de_Santa_Luzia,_Lisbon,_20250603_2015_9043.jpg"}, "lisbon-6-x1": {"artist": "Norbert Nagel", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Pena_Palace_framed_by_park_vegetation_-_Sintra_-_2026-05-15.jpg"}, "lisbon-6-x2": {"artist": "Norbert Nagel", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Entrance_courtyard_and_yellow_facades_of_Pena_Palace_-_Sintra_-_2026-05-15.jpg"}, "barcelona-1-x1": {"artist": "Alvesgaspar", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Sagrada_Familia_March_2015-10a.jpg"}, "barcelona-1-x2": {"artist": "Jopparn", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Sagrada_Fam%C3%ADlia_2010.JPG"}, "barcelona-2-x1": {"artist": "C messier", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Casa_Mil%C3%A0_2877.jpg"}, "barcelona-2-x2": {"artist": "Mikani", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Chimneys_of_Casa_Mil%C3%A0_by_Mikani_-_IMG_2431.jpg"}, "barcelona-3-x1": {"artist": "ThomasLendt", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Blick_aus_Casa_Batllo,_Barcelona.jpg"}, "barcelona-3-x2": {"artist": "Ecmarlak", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Casa_Batllo_Barcelona.jpg"}, "barcelona-4-x1": {"artist": "Bernard Gagnon", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Park_G%C3%BCell_02.jpg"}, "barcelona-4-x2": {"artist": "Richard Mortel from Riyadh, Saudi Arabia", "license": "CC BY 2.0", "page": "https://commons.wikimedia.org/wiki/File:Park_Guell,_Gaudi,_begun_in_1900_(9)_(30422102283).jpg"}, "barcelona-5-x1": {"artist": "Edje", "license": "CC BY 3.0", "page": "https://commons.wikimedia.org/wiki/File:KathedraalBinnenPlaatsBarcelona.jpg"}, "barcelona-5-x2": {"artist": "Mummelgrummel", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Nacht_-_Placa_Reial_004.jpg"}, "barcelona-6-x1": {"artist": "JopkeB", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:La_Rambla_Barcelona_bird_stall_1991.jpg"}, "barcelona-6-x2": {"artist": "Stefano Vigorelli", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:En_la_Rambla,_Barcelona_SP.jpg"}, "tenerife-1-x1": {"artist": "Flocci Nivis", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:20250708_Teide_03.jpg"}, "tenerife-1-x2": {"artist": "H. Zell", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Pico_del_Teide_-_Tenerife_01.jpg"}, "tenerife-2-x1": {"artist": "Ingo Mehling", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Teide_Cable_Car_Carriage.jpg"}, "tenerife-2-x2": {"artist": "Ingo Mehling", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Teide_Caldera_Rim_-_2.jpg"}, "tenerife-3-x1": {"artist": "Thomas Wolf, www.foto-tw.de", "license": "CC BY-SA 3.0 de", "page": "https://commons.wikimedia.org/wiki/File:Masca_auf_Teneriffa_(Zuschnitt).jpg"}, "tenerife-3-x2": {"artist": "H. Zell", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Jose_Perez_Gonzalez_-_Memorial_plate_-_Masca_-_Macizo_de_Teno.jpg"}, "tenerife-4-x1": {"artist": "Diego Delso", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Parque_rural_de_Anaga,_Tenerife,_Espa%C3%B1a,_2022-01-09,_DD_57-59_HDR.jpg"}, "tenerife-4-x2": {"artist": "Diego Delso", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Parque_rural_de_Anaga,_Tenerife,_Espa%C3%B1a,_2022-01-09,_DD_69-71_HDR.jpg"}, "tenerife-5-x1": {"artist": "H. Zell", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Aratinga_solstitialis_-_Loro_Parque_01.jpg"}, "tenerife-5-x2": {"artist": "Eistreter", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Loro_Parque_Koi3.JPG"}, "tenerife-6-x1": {"artist": "Photograph by Mike Peel (www.mikepeel.ne", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:At_Tenerife_2023_503_-_Playa_Honda,_Los_Cristianos.jpg"}, "tenerife-6-x2": {"artist": "Diego Delso", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Vista_de_Los_Cristianos,_Tenerife,_Espa%C3%B1a,_2012-12-14,_DD_03.jpg"}, "lanzarote-1-x1": {"artist": "Luis Miguel Bugallo Sánchez (Lmbuga)", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Cr%C3%A1ter_de_volc%C3%A1n_-_Timanfaya_-_Lanzarote_-_Illas_Canarias_-_Spain-T21.jpg"}, "lanzarote-1-x2": {"artist": "H. Zell", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Timanfaya_-_Lanzarote_02.jpg"}, "lanzarote-2-x1": {"artist": "H. Zell", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Jameos_del_Agua_-_Lanzarote_-01.jpg"}, "lanzarote-2-x2": {"artist": "H. Zell", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Jameos_del_Agua_-_Lanzarote_-04.jpg"}, "lanzarote-3-x1": {"artist": "H. Zell", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Caldera_El_Golfo_02.jpg"}, "lanzarote-3-x2": {"artist": "Stefan Krause", "license": "FAL", "page": "https://commons.wikimedia.org/wiki/File:El_Golfo_Charco_de_los_Clicos_Panorama.jpg"}, "lanzarote-4-x1": {"artist": "Photograph by Mike Peel (www.mikepeel.ne", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:At_Jardin_de_Cactus_2022_074_-_Euphorbia_caput-medusae.jpg"}, "lanzarote-4-x2": {"artist": "H. Zell", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_de_Cactus_-_Sign.JPG"}, "lanzarote-5-x1": {"artist": "Luis Miguel Bugallo Sánchez (Lmbuga)", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Port_of_Playa_Blanca_-_Lanzarote_-B09.jpg"}, "lanzarote-5-x2": {"artist": "Luis Miguel Bugallo Sánchez(Lmbuga)", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Building_of_the_Brotherhood_of_fishermen_-_Port_of_Playa_Blanca_-_Lanzarote_-B10.jpg"}, "lanzarote-6-x1": {"artist": "Lviatour", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Lanzarote_5_Luc_Viatour.jpg"}, "lanzarote-6-x2": {"artist": "Luis Miguel Bugallo Sánchez", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Bodega_Su%C3%A1rez_-_Diama_-_La_Geria_-_Lanzarote_-_BS05.jpg"}, "hotel-venice": {"artist": "Didier Descouens", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Molino_Stucky_(Venice).jpg"}, "hotel-lisbon": {"artist": "domjisch from Graz, Austria", "license": "CC BY-SA 2.0", "page": "https://commons.wikimedia.org/wiki/File:Swimmingpool_Marriott_(44619643775).jpg"}, "hotel-barcelona": {"artist": "Pere prlpz", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Hotel_SLS_Barcelona,_Sant_Adri%C3%A0_de_Bes%C3%B2s.jpg"}, "hotel-paris": {"artist": "mertxe iturrioz", "license": "CC BY-SA 2.0", "page": "https://commons.wikimedia.org/wiki/File:Paris_Printemps_Haussmann_roof_(4653158735).jpg"}, "hotel-rome": {"artist": "William J Sisti from Morristown, NJ, USA", "license": "CC BY-SA 2.0", "page": "https://commons.wikimedia.org/wiki/File:Bedroom_-_Hotel_Pulitzer_(8698641138).jpg"}, "hotel-bcn-airport": {"artist": "Zarateman", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Hotel_Four_Points_by_Sheraton_Barcelona_Diagonal_3.jpg"}, "paris-7": {"artist": "Dietmar Rabich", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Paris,_Notre_Dame_--_2014_--_1435.jpg"}, "paris-7-x1": {"artist": "Myrabella", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Cathedrale_Notre-Dame_de_Paris_nef_nouvelles_cloches.jpg"}, "paris-7-x2": {"artist": "Uoaei1", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Paris_Notre-Dame_Southeast_View_01.JPG"}, "paris-8": {"artist": "Jebulon", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Orangerie_Tuileries.jpg"}, "paris-8-x1": {"artist": "John Samuel", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_de_l%27Orangerie.jpg"}, "paris-8-x2": {"artist": "Traktorminze", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:2011-12-Musee_de_lorangerie.jpg"}, "paris-9": {"artist": "Jean-Pierre Lavoie (Jplavoie)", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Pantheon_wider_centered.jpg"}, "paris-9-x1": {"artist": "Maksim Sokolov (maxergon.com)", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Panth%C3%A9on_de_Paris_in_July_2022_(2).jpg"}, "paris-9-x2": {"artist": "Moonik", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Pantheon_of_Paris_007.JPG"}, "paris-10": {"artist": "Another one of my pictures: This photogr", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_des_Invalides_-_20150801_16h09_(10630).jpg"}, "paris-10-x1": {"artist": "Thesupermat", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Paris_-_Les_invalides_-_Le_D%C3%B4me_-_138.jpg"}, "paris-10-x2": {"artist": "Julian Lupyan", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Les_Invalides_from_West,_7th_arrondissement,_Paris.jpg"}, "paris-11": {"artist": "Benh LIEU SONG", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Opera_Garnier_Grand_Escalier.jpg"}, "paris-11-x1": {"artist": "Photograph: Eric Pouhier, Modifier: Rain", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Palais_Garnier%27s_grand_salon,_12_February_2008.jpg"}, "paris-11-x2": {"artist": "Charles Garnier", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Palais_Garnier_transverse_section_at_the_auditorium_and_pavilions_-_Beauvert_1996_p106.jpg"}, "paris-12": {"artist": "Gary Todd from Xinzheng, China", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Paris_Seine_River_Cruise_Boat_(9811842213).jpg"}, "paris-12-x1": {"artist": "DiscoA340", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Tour_Boat_on_the_River_Seine.jpg"}, "paris-12-x2": {"artist": "Aliva Sahoo", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Seine_with_excursion_boat_and_Pont_du_Carrousel,_Paris.jpg"}, "rome-7": {"artist": "Myrabella", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Piazza_Navona_1.jpg"}, "rome-7-x1": {"artist": "Dietmar Rabich", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Rome_(Italy),_Piazza_Navona_--_2013_--_4418.jpg"}, "rome-7-x2": {"artist": "Meshari Alawfi", "license": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:PiazzaNavona1.jpg"}, "rome-8": {"artist": "AngMoKio", "license": "CC BY-SA 2.5", "page": "https://commons.wikimedia.org/wiki/File:StAngelo_Bridge_Rome.jpg"}, "rome-8-x1": {"artist": "Jebulon", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Castel_Sant%27Angelo_at_dusk,_Rome,_Italy.jpg"}, "rome-8-x2": {"artist": "Thomas Wolf, www.foto-tw.de", "license": "CC BY-SA 3.0 de", "page": "https://commons.wikimedia.org/wiki/File:Engelsburg_und_Engelsbr%C3%BCcke_abends.jpg"}, "rome-9": {"artist": "Alessio Damato", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Galleria_borghese_facade.jpg"}, "rome-9-x1": {"artist": "Giovanni Lanfranco", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Ceiling_%22Council_of_the_Gods%22_in_Galleria_Borghese_(Rome).jpg"}, "rome-9-x2": {"artist": "Livioandronico2013", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Ceiling_in_Galleria_Borghese_(Rome).jpg"}, "rome-10": {"artist": "Krzysztof Golik", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Santa_Maria_in_Trastevere_church_in_Rome_(13).jpg"}, "rome-10-x1": {"artist": "Livioandronico2013", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Plate_for_garbage_in_Trastevere_(Rome).jpg"}, "rome-10-x2": {"artist": "Acediscovery", "license": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:Basilica-Santa-Maria-in-Trastevere-Rome-May-2009.jpg"}, "venice-7": {"artist": "Didier Descouens", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Canale_San_Giovanni_(Murano).jpg"}, "venice-7-x1": {"artist": "Julian Herzog (Website)", "license": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:Reheating_molten_glass_Wave_Murano_Glass_Murano_01.jpg"}, "venice-7-x2": {"artist": "Julian Herzog (Website)", "license": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:Shaping_molten_glass_Wave_Murano_Glass_Murano_01.jpg"}, "venice-8": {"artist": "This Photo was taken by Wolfgang Moroder", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Ponte_dell%27Accademia_Canal_Grande_Venezia.jpg"}, "venice-8-x1": {"artist": "Julian Herzog (Website)", "license": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:Ponte_dell%27Accademia_Venice_2026_01.jpg"}, "venice-8-x2": {"artist": "kallerna", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Ponte_dell%27Accademia_Venezia.jpg"}, "lisbon-7": {"artist": "NorbertNagel", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Castelo_de_Sao_Jorge_-_Lisbon_-_02.jpg"}, "lisbon-7-x1": {"artist": "Jakub Hałun", "license": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:View_of_Castelo_de_S%C3%A3o_Jorge_from_S%C3%A3o_Pedro_de_Alc%C3%A2ntara,_Lisbon,_20250604_1614_9358.jpg"}, "lisbon-7-x2": {"artist": "Jakub Hałun", "license": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:View_of_Castelo_de_S%C3%A3o_Jorge_from_Elevador_de_Santa_Justa,_Lisbon,_20250604_1532_9306.jpg"}, "lisbon-8": {"artist": "Diego Delso", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Arco_Triunfal_da_Rua_Augusta,_Plaza_del_Comercio,_Lisboa,_Portugal,_2012-05-12,_DD_02.JPG"}, "lisbon-8-x1": {"artist": "NorbertNagel", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Praca_do_Comercio_-_Lisbon_-_Portugal.jpg"}, "lisbon-8-x2": {"artist": "Ingo Mehling", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Lissabon_-_Pra%C3%A7a_do_Com%C3%A9rcio_-_King_Joseph_Statue.jpg"}, "lisbon-9": {"artist": "Ввласенко", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Cabo_da_Roca_-_Cape_Roca.JPG"}, "lisbon-9-x1": {"artist": "Jakub Hałun", "license": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:Monument_of_Cabo_da_Roca,_Portugal,_20250606_1546_0318.jpg"}, "lisbon-9-x2": {"artist": "Jakub Hałun", "license": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:Cliffs_at_Cabo_da_Roca,_Portugal,_20250606_1530_0295.jpg"}, "barcelona-7": {"artist": "Emilio J. Rodríguez Posada", "license": "CC BY-SA 2.0", "page": "https://commons.wikimedia.org/wiki/File:Catedral_de_Barcelona_(9248804702).jpg"}, "barcelona-7-x1": {"artist": "Didier Descouens", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Barcelona_Cathedral_Interior_-_Royal_tombs_in_the_Cathedral_of_Barcelona.jpg"}, "barcelona-7-x2": {"artist": "Didier Descouens", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Barcelona_Cathedral_Interior_-_Royal_tombs_in_the_Cathedral_of_Barcelona_-_The_Kings.jpg"}, "barcelona-8": {"artist": "Felix König", "license": "CC BY 3.0", "page": "https://commons.wikimedia.org/wiki/File:Palau_Nacional_Quatre_Columnes_Barcelona_2013.jpg"}, "barcelona-8-x1": {"artist": "Matti Blume", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Sants-Montjuic,_Barcelona_(P1170720-RR).jpg"}, "barcelona-8-x2": {"artist": "Matti Blume", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Castell_Montjuic,_Barcelona_(P1170657).jpg"}, "barcelona-9": {"artist": "Enric", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:431_Museu_Picasso,_Palau_Finestres,_c._Montcada_23_(Barcelona),_pati.jpg"}, "barcelona-9-x1": {"artist": "Kippelboy", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Museu_Picasso_Barcelona-_queues_(2).jpg"}, "barcelona-9-x2": {"artist": "Kippelboy", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Museu_Picasso_-_pla%C3%A7a_Sabartes.JPG"}, "tenerife-7": {"artist": "Quartl", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Valle_de_La_Orotava_qtl1.jpg"}, "tenerife-7-x1": {"artist": "H. Zell", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:El_Sombrero_-_Tenerife_01.jpg"}, "tenerife-7-x2": {"artist": "Cayambe", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Tenerife,_Valle_de_la_Orotava_from_El_Lance_2023a.jpg"}, "tenerife-8": {"artist": "Diego Delso", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Vista_de_Garachico,_Tenerife,_Espa%C3%B1a,_2012-12-13,_DD_05.jpg"}, "tenerife-8-x1": {"artist": "Photograph by Mike Peel (www.mikepeel.ne", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:At_Garachico,_Tenerife_2019_050_-_Plaza_de_la_Libertad_plaque.jpg"}, "tenerife-8-x2": {"artist": "Diego Delso", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Piscinas_naturales,_Garachico,_Tenerife,_Espa%C3%B1a,_2012-12-13,_DD_01.jpg"}, "lanzarote-7": {"artist": "Edmundo Sáez", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:La_Graciosa_from_Mirador_del_Rio.jpg"}, "lanzarote-7-x1": {"artist": "H. Zell", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Mirador_del_R%C3%ADo_-_Lanzarote_-_02.jpg"}, "lanzarote-7-x2": {"artist": "H. Zell", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Coast_-_Mirador_del_R%C3%ADo_-_Lanzarote_-_01.jpg"}, "lanzarote-8": {"artist": "H. Zell", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Fundaci%C3%B3n_C%C3%A9sar_Manrique_-_White_bubble_01.jpg"}, "lanzarote-8-x1": {"artist": "H. Zell", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Fundaci%C3%B3n_C%C3%A9sar_Manrique_-_Yellow_bubble.jpg"}, "lanzarote-8-x2": {"artist": "H. Zell", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Fundaci%C3%B3n_C%C3%A9sar_Manrique_-_Red_bubble_02.jpg"}, "paris-13": {"artist": "Ank Kumar", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe,_Avenue_des_Champs-%C3%89lys%C3%A9es,_Paris,_France_(_Ank_Kumar_,_Infosys_Limited_)_02.jpg"}, "paris-13-x1": {"artist": "Niklas Bildhauer", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Champs-%C3%89lys%C3%A9es_from_the_Arc_de_Triomphe_at_night_2007.jpg"}, "paris-13-x2": {"artist": "Fred Romero from Paris, France", "license": "CC BY 2.0", "page": "https://commons.wikimedia.org/wiki/File:Paris_-_Galerie_des_Arcades_des_Champs_Elys%C3%A9es_(24435076791).jpg"}, "paris-14": {"artist": "Moonik", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Grand_bassin_octogonal_Jardin_des_Tuileries_003.jpg"}, "paris-14-x1": {"artist": "Ali Sabbagh", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Pavillon_de_Flore_from_the_Tuileries_Garden,_Paris_5_November_2019.jpg"}, "paris-14-x2": {"artist": "Charles Fichot", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Paris_moderne._Les_Tuileries,_le_Louvre,_et_la_rue_de_Rivoli,_vue_prise_du_Jardin_des_Tuileries.jpg"}, "paris-15": {"artist": "xiquinhosilva from Cacau", "license": "CC BY 2.0", "page": "https://commons.wikimedia.org/wiki/File:Paris_75006_Jardin_du_Luxembourg_Bassin_20170527.jpg"}, "paris-15-x1": {"artist": "DXR", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Palais_du_Luxembourg,_South_View_140116_1.jpg"}, "paris-15-x2": {"artist": "JLPC", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Paris_Palais_du_Luxembourg_fa%C3%A7ade_s_printemps_2014.jpg"}, "paris-16": {"artist": "Diego Delso", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Plaza_de_los_Vosgos,_Par%C3%ADs,_Francia,_2022-10-30,_DD_58.jpg"}, "paris-16-x1": {"artist": "Des Racines et des Ailes", "license": "CC BY 3.0", "page": "https://commons.wikimedia.org/wiki/File:Place_des_Vosges_vue_a%C3%A9rienne.png"}, "paris-16-x2": {"artist": "Gerda Arendt", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Place_des_Vosges_at_night,_Paris.jpg"}, "paris-17": {"artist": "Benh LIEU SONG", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Paris_Night.jpg"}, "paris-17-x1": {"artist": "Amaya &amp; Laurent", "license": "CC BY 2.0", "page": "https://commons.wikimedia.org/wiki/File:Paris_as_seen_from_the_Tour_Montparnasse,_11_May_2014.jpg"}, "paris-17-x2": {"artist": "APK", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Paris_sunset_from_Tour_Montparnasse_observation_deck_-_7.jpg"}, "paris-18": {"artist": "Britchi Mirela", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Cafe_de_Flore,_Boulevard_Saint_Germain,_Paris_(2).jpg"}, "paris-18-x1": {"artist": "Diego Delso", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Abad%C3%ADa_de_Saint-Germain-des-Pr%C3%A9s,_Par%C3%ADs,_Francia,_2022-11-01,_DD_12.jpg"}, "paris-18-x2": {"artist": "Diego Delso", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Abad%C3%ADa_de_Saint-Germain-des-Pr%C3%A9s,_Par%C3%ADs,_Francia,_2022-11-01,_DD_23-25_HDR.jpg"}, "rome-11": {"artist": "joanne clifford", "license": "CC BY 2.0", "page": "https://commons.wikimedia.org/wiki/File:Piazza_del_Campidoglio_-_Capitoline_Square_(31576479477).jpg"}, "rome-11-x1": {"artist": "Jakub Hałun", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Campidoglio_Rome_20140808_2768.jpg"}, "rome-11-x2": {"artist": "Jakub Hałun", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Fountain_in_piazza_del_Campdoglio_square_-_Rome_-_20140808_2759.jpg"}, "rome-12": {"artist": "Myrabella", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Campo_dei_Fiori.jpg"}, "rome-12-x1": {"artist": "Daderot", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Market_scene_-_Campo_de%27_Fiori_-_Rome,_Italy_-_DSC01657.jpg"}, "rome-12-x2": {"artist": "Daderot", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Market_scene_-_Campo_de%27_Fiori_-_Rome,_Italy_-_DSC01645.jpg"}, "venice-9": {"artist": "This Photo was taken by Wolfgang Moroder", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Giorgio_Maggiore_a_Venezia.jpg"}, "venice-9-x1": {"artist": "Didier Descouens", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Giorgio_Maggiore_(Venice).jpg"}, "venice-9-x2": {"artist": "Didier Descouens", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:(Venice)_-_Abbey_of_San_Giorgio_Maggiore_.jpg"}, "lisbon-10": {"artist": "Ø11", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Past%C3%A9is_de_Bel%C3%A9m_-_Lisbon.jpg"}, "lisbon-10-x1": {"artist": "Heather Cowper from Bristol, UK", "license": "CC BY 2.0", "page": "https://commons.wikimedia.org/wiki/File:Pasteis_de_Belem_(4128575449).jpg"}, "lisbon-10-x2": {"artist": "Kim Kash", "license": "CC BY-SA 2.0", "page": "https://commons.wikimedia.org/wiki/File:Pasteis_de_nata_from_Belem_(22023386232).jpg"}, "lisbon-11": {"artist": "Bahnfrend", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Largo_do_Chiado_(Lisbon),_2008_(01).jpg"}, "lisbon-11-x1": {"artist": "Ardfern", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Largo_do_Chiado,_Lisbon,_May_2017_(01).JPG"}, "lisbon-11-x2": {"artist": "Daniel from Glasgow, United Kingdom", "license": "CC BY 2.0", "page": "https://commons.wikimedia.org/wiki/File:Baixa-Chiado_(Lisbon_Metro)_(49661167473).jpg"}, "barcelona-10": {"artist": "Matti Blume", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Boqueria,_Barcelona_(P1170747).jpg"}, "barcelona-10-x1": {"artist": "Bernard Gagnon", "license": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:La_Boqueria,_Barcelona.jpg"}, "barcelona-10-x2": {"artist": "Matti Blume", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Boqueria,_Barcelona_(P1170751).jpg"}, "barcelona-11": {"artist": "Matti Blume", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Beach,_Barcelona_(P1170713).jpg"}, "barcelona-11-x1": {"artist": "Matti Blume", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Beach,_Barcelona_(P1170712).jpg"}, "barcelona-11-x2": {"artist": "DimiTalen", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Promenade_and_beach,_Platja_de_la_Barceloneta,_Barcelona,_2015.jpg"}};
+const IMG = "./img/";
+const BRAND = "./brand/";
+
+/* ---------- overview: rounded stays, scroll focus ---------- */
+const DAY_H = 44, GAP = 3;
+const DAYS_N = ["30","31","1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21"];
+const MONTH = i => (i < 2 ? "1月" : "2月");
+const C = {paris:"var(--paris-bg)",rome:"var(--rome-bg)",venice:"var(--venice-bg)",lisbon:"var(--lisbon-bg)",
+  barcelona:"var(--barcelona-bg)",tenerife:"var(--tenerife-bg)",lanzarote:"var(--lanzarote-bg)",
+  home:"var(--home-bg)",milan:"var(--milan-bg)"};
+const INK = {paris:"var(--paris-ink)",rome:"var(--rome-ink)",venice:"var(--venice-ink)",lisbon:"var(--lisbon-ink)",
+  barcelona:"var(--barcelona-ink)",tenerife:"var(--tenerife-ink)",lanzarote:"var(--lanzarote-ink)",
+  home:"var(--home-ink)",milan:"var(--milan-ink)"};
+const LABEL = {paris:"PAR",rome:"ROM",venice:"VCE",lisbon:"LIS",barcelona:"BCN",
+  tenerife:"TFE",lanzarote:"ACE",milan:"MIL",home:"RTN",back:"RTN",tbd:"TBD"};
+const SEGS = {
+  "骁":[[0,3.5,"paris"],[3.5,7.5,"rome"],[7.5,10.5,"venice"],[10.5,12.5,"lisbon"],[12.5,15,"barcelona"],[15,15.75,"paris"],[15.75,16.5,"back"]],
+  "艳":[[0,3.5,"paris"],[3.5,7.5,"rome"],[7.5,10.5,"venice"],[10.5,12.5,"lisbon"],[12.5,14.5,"barcelona"],[14.5,18.5,"tenerife"],[18.5,20.5,"lanzarote"],[20.5,21.5,"milan"],[21.5,22.5,"home"]],
+  "煊":[[0,3.5,"paris"],[3.5,7.5,"rome"],[7.5,10.5,"venice"],[10.5,14.5,"barcelona"],[14.5,18.5,"tenerife"],[18.5,20.5,"lanzarote"],[20.5,21.5,"milan"],[21.5,22.5,"home"]],
+  "齐":[[0,3.5,"paris"],[3.5,7.5,"rome"],[7.5,10.5,"venice"],[10.5,14.5,"barcelona"],[14.5,18.5,"tenerife"],[18.5,20.5,"lanzarote"],[20.5,21.5,"milan"],[21.5,22.5,"home"]],
+  "雪":[[0,3.5,"paris"],[3.5,7.5,"rome"],[7.5,10.5,"venice"],[10.5,14.5,"barcelona"],[14.5,18.5,"tenerife"],[18.5,20.5,"lanzarote"],[20.5,21.5,"milan"],[21.5,22.5,"home"]],
+  "瞩":[[2.0,3.5,"tbd"],[3.5,7.5,"rome"],[7.5,10.5,"venice"],[10.5,14,"barcelona"],[14,14.75,"back"]]
+};
+const PEOPLE = ["骁","艳","煊","齐","雪","瞩"];
+const y = t => t * DAY_H;
+
+function renderLanes(){
+  document.getElementById("names").innerHTML = PEOPLE.map(p=>`<span>${p}</span>`).join("");
+  let dh = "";
+  DAYS_N.forEach((d,i)=>{
+    dh += `<div class="date" data-i="${i}" style="top:${y(i)}px;height:${DAY_H}px">${d}</div>`;
+  });
+  document.getElementById("dates").innerHTML = dh;
+  const H = y(DAYS_N.length);
+  document.getElementById("dates").style.height = H+"px";
+  document.getElementById("lanes").style.height = H+"px";
+
+  let lh = "";
+  PEOPLE.forEach((p,pi)=>{
+    const list = SEGS[p]; let inner = "";
+    list.forEach((s,idx)=>{
+      const [a,b,kind] = s;
+      const isTbd = kind==="tbd";
+      const top = y(a) + (idx===0 ? 0 : GAP/2);
+      const h = (b-a)*DAY_H - (idx===0||idx===list.length-1 ? GAP/2 : GAP);
+      const bg = isTbd ? "var(--muted)" : C[kind]||"var(--home-bg)";
+      const ink = isTbd ? "var(--sub)" : INK[kind]||"var(--home-ink)";
+      const border = isTbd ? "border:1px dashed var(--faint);" : "";
+      // any stay of half a day or more gets its code; the row is 44px tall
+      const txt = (isTbd || b-a >= 0.5) ? (LABEL[kind]||"") : "";
+      // stays under a day get a tighter face so the code still fits
+      const cls = (!isTbd && b-a < 0.9) ? " tiny" : "";
+      inner += `<div class="seg${isTbd?" tbd":""}${cls}" data-d="${Math.round(a*10)}" style="top:${top}px;height:${h}px;background:${bg};color:${ink};${border}">${txt}</div>`;
+    });
+    lh += `<div class="lane-col" data-p="${pi}">${inner}</div>`;
+  });
+  document.getElementById("lanes").innerHTML = `<div class="focus"></div>` + lh;
+
+  const lg = [["paris","巴黎"],["rome","罗马"],["venice","威尼斯"],["lisbon","里斯本"],
+    ["barcelona","巴塞罗那"],["tenerife","特内里费"],["lanzarote","兰萨罗特"],["milan","米兰"],["home","往返"]];
+  document.getElementById("legend").innerHTML =
+    lg.map(([k,n])=>`<span><b style="background:var(--${k})"></b>${n}</span>`).join("") +
+    `<span><b class="tbd"></b>待定</span>`;
+
+  revealSegs();
+}
+
+/* stays cascade in on entry and reset when the lane area leaves the screen,
+   so scrolling back up replays the entrance instead of showing a dead state */
+let segIO = null;
+function revealSegs(){
+  const segs = [...document.querySelectorAll(".seg")];
+  segs.sort((a,b)=>(+a.dataset.d)-(+b.dataset.d));
+  if(segIO) segIO.disconnect();
+  segIO = new IntersectionObserver((ents)=>{
+    ents.forEach(en=>{
+      const t = +en.target.dataset.d;
+      const p = +en.target.parentElement.dataset.p;
+      en.target.style.transitionDelay = en.isIntersecting
+        ? Math.min(t*4 + p*7, 130) + "ms" : "0ms";
+      en.target.classList.toggle("in", en.isIntersecting);
+    });
+  },{rootMargin:"0px 0px -4% 0px",threshold:.05});
+  segs.forEach(el=>segIO.observe(el));
+  setTimeout(syncFocus, 1200);
+}
+
+/* the focus band, the lens zoom and the pinned date readout all follow the scroll position */
+const FOCUS_RATIO = 0.50;
+let focusIdx = 0, snapTimer = null, snapping = false;
+const CITY_KEY = {paris:1,rome:1,venice:1,lisbon:1,barcelona:1,tenerife:1,lanzarote:1};
+
+function overviewActive(){
+  return document.getElementById("p-overview")?.classList.contains("on");
+}
+function laneTop(){
+  const w = document.getElementById("lanes");
+  if(!w || !overviewActive()) return null;
+  return w.getBoundingClientRect().top + window.scrollY;
+}
+function sizeSpacers(){
+  const F = window.innerHeight * FOCUS_RATIO;
+  // Size the top spacer so day 1 already sits on the focus line at scrollY 0.
+  // Otherwise the first snap jumps the page down and the title bar shrinks,
+  // which reads as a flicker every time you return to the top.
+  document.getElementById("sp-top").style.height = Math.max(0, F - DAY_H/2 - headFull) + "px";
+  if(!overviewActive()) return;
+  // Size the bottom spacer so the document ends exactly when the last day reaches
+  // the focus line — scrolling past it would only push the chart up for no reason.
+  const bot = document.getElementById("sp-bot");
+  bot.style.height = "0px";
+  const lt = laneTop();
+  if(lt === null) return;
+  const target = lt + (DAYS_N.length - 0.5) * DAY_H - F + window.innerHeight;
+  bot.style.height = Math.max(0, Math.round(target - document.documentElement.scrollHeight)) + "px";
+}
+function syncFocus(){
+  const body = document.getElementById("lanes");
+  // never compute focus geometry for a hidden page: its rect is all zeros and any
+  // scroll derived from it would drag the visible page around
+  if(!body || !overviewActive()) return;
+  const F = window.innerHeight * FOCUS_RATIO;
+  const rel = F - body.getBoundingClientRect().top;
+  const H = DAYS_N.length * DAY_H;
+  const clamped = Math.max(DAY_H/2, Math.min(H - DAY_H/2, rel));
+  body.style.setProperty("--fy", clamped + "px");
+  const wrap = body.parentElement;
+  focusIdx = Math.max(0, Math.min(DAYS_N.length-1, Math.floor(clamped / DAY_H)));
+  document.querySelectorAll(".date").forEach((el,i)=>el.classList.toggle("cur", i===focusIdx));
+  // every stay touching the focused day row is emphasised, so a transfer day
+  // shows both the city left behind and the one arrived in
+  const rowTop = focusIdx * DAY_H, rowBot = rowTop + DAY_H;
+  document.querySelectorAll(".seg").forEach(el=>{
+    const t = parseFloat(el.style.top), h = parseFloat(el.style.height);
+    el.classList.toggle("hot", t < rowBot - 2 && t + h > rowTop + 2);
+  });
+  const nd = document.getElementById("nowdate");
+  if(nd) nd.textContent = `${MONTH(focusIdx)}${DAYS_N[focusIdx]}`;
+}
+/* settle on a whole day only when the focus line is already close to one;
+   a long throw would feel like the page jumping on its own */
+function easeScroll(to, ms){
+  const from = window.scrollY, t0 = performance.now();
+  snapping = true;
+  const tick = now => {
+    const k = Math.min(1, (now - t0) / ms);
+    const e = 1 - Math.pow(1 - k, 3);
+    window.scrollTo(0, from + (to - from) * e);
+    if(k < 1) requestAnimationFrame(tick);
+    else setTimeout(()=>{ snapping = false; }, 60);
+  };
+  requestAnimationFrame(tick);
+}
+function snapTo(i){
+  const lt = laneTop();
+  if(lt === null) return;
+  const F = window.innerHeight * FOCUS_RATIO;
+  const top = Math.max(0, lt + (i + 0.5) * DAY_H - F);
+  const d = top - window.scrollY;
+  if(Math.abs(d) < 6) return;
+  // beyond half a row the user is deliberately browsing, so leave it alone
+  if(Math.abs(d) > DAY_H * 0.5) return;
+  easeScroll(top, 260);
+}
+function onScrollEnd(){
+  if(snapping || !overviewActive()) return;
+  const F = window.innerHeight * FOCUS_RATIO;
+  const rel = F - document.getElementById("lanes").getBoundingClientRect().top;
+  const i = Math.max(0, Math.min(DAYS_N.length-1, Math.round(rel / DAY_H - 0.5)));
+  snapTo(i);
+}
+
+/* ---------- flights: chronological, filterable ---------- */
+const FL = [
+  {d:"1/30",wd:"六",t:"00:05",brand:"法航",code:"AF381",from:"北京首都",ft:"T2",to:"巴黎戴高乐",tt:"T2E",arr:"06:05",dur:"13小时",who:["骁","齐","煊","艳"],ok:1},
+  {d:"2/2",wd:"二",from:"巴黎",to:"罗马",who:["骁","艳","煊","齐","雪","瞩"]},
+  {d:"2/6",wd:"六",from:"罗马",to:"威尼斯",who:["骁","艳","煊","齐","雪","瞩"]},
+  {d:"2/9",wd:"二",from:"威尼斯",to:"里斯本",who:["骁","艳"]},
+  {d:"2/9",wd:"二",from:"威尼斯",to:"巴塞罗那",who:["煊","齐","雪","瞩"]},
+  {d:"2/11",wd:"四",from:"里斯本",to:"巴塞罗那",who:["骁","艳"]},
+  {d:"2/13",wd:"六",t:"11:30",brand:"国航",code:"",from:"巴塞罗那",ft:"T1",to:"成都双流",tt:"T2",arr:"2/14 11:25",dur:"16小时55分",note:"中转北京 · 行李直达",who:["瞩"],ok:1},
+  {d:"2/13",wd:"六",from:"巴塞罗那",to:"特内里费",who:["艳","齐","煊","雪"]},
+  {d:"2/14",wd:"日",t:"06:00",brand:"法航",code:"AF1449",from:"巴塞罗那",ft:"T1",to:"巴黎戴高乐",tt:"T2F",arr:"08:00",dur:"2小时",who:["骁"],ok:1},
+  {d:"2/14",wd:"日",t:"22:40",brand:"法航",code:"AF382",from:"巴黎戴高乐",ft:"T2E",to:"北京首都",tt:"T2",arr:"2/15 16:55",dur:"11小时15分",who:["骁"],ok:1},
+  {d:"2/17",wd:"三",from:"特内里费",to:"兰萨罗特",who:["艳","齐","煊","雪"]},
+  {d:"2/19",wd:"五",from:"兰萨罗特",to:"米兰",who:["艳","齐","煊","雪"]},
+  {d:"2/20",wd:"六",t:"12:00",brand:"国航",code:"CA446",from:"米兰马尔彭萨",ft:"T1",to:"成都天府",tt:"T1",arr:"2/21 05:40",dur:"10小时40分",who:["艳","齐","煊","雪"],ok:1}
+];
+const WHO = ["全部","骁","艳","煊","齐","雪","瞩"];
+const LOGO = {"法航":`${BRAND}air-france.png`,"国航":`${BRAND}air-china.svg`};
+let flWho = "全部", flStat = "all";
+function renderFlights(){
+  document.getElementById("fl-who").innerHTML = WHO.map(w=>
+    `<button class="chip rip${w===flWho?" on":""}" data-w="${w}">${w}</button>`).join("");
+  document.getElementById("fl-stat").innerHTML = [["all","全部"],["ok","已出票"],["todo","未订"]].map(([k,n])=>
+    `<button class="segb rip${k===flStat?" on":""}" data-s="${k}">${n}</button>`).join("");
+  const list = FL.filter(f=>{
+    if(flWho!=="全部" && !f.who.includes(flWho)) return false;
+    if(flStat==="ok" && !f.ok) return false;
+    if(flStat==="todo" && f.ok) return false;
+    return true;
+  });
+  const booked = list.filter(f=>f.ok).length;
+  document.getElementById("fl-count").textContent =
+    list.length ? `${list.length} 段 · 已出票 ${booked} · 未订 ${list.length-booked}` : "无匹配";
+  document.getElementById("flights").innerHTML = list.length ? list.map(f=>f.ok ? `
+    <div class="fl">
+      <div class="fl-date"><b>${f.d}</b><i>${f.wd}</i></div>
+      <div class="fl-main">
+        <div class="fl-top">
+          <span class="fl-brand"><img src="${LOGO[f.brand]}" alt="${f.brand}"><em>${f.code||"航班号待确认"}</em></span>
+          <span class="pill ok">已出票</span>
+        </div>
+        <p class="fl-route">${f.from} <em>${f.ft}</em> → ${f.to} <em>${f.tt}</em></p>
+        <div class="fl-times"><b>${f.t}</b><span class="fl-dur">${f.dur}</span><b>${f.arr}</b></div>
+        ${f.note?`<div class="fl-note">${f.note}</div>`:""}
+        <div class="fl-who">${f.who.map(w=>`<span>${w}</span>`).join("")}</div>
+      </div>
+    </div>` : `
+    <div class="fl fl-todo">
+      <div class="fl-date"><b>${f.d}</b><i>${f.wd}</i></div>
+      <div class="fl-main">
+        <div class="fl-top"><span class="brand">待订</span></div>
+        <p class="fl-route">${f.from} → ${f.to}</p>
+        <div class="fl-who">${f.who.map(w=>`<span>${w}</span>`).join("")}</div>
+      </div>
+    </div>`).join("") : `<div class="empty">没有符合筛选的航班</div>`;
+}
+const HOTELS = [
+  ["hotel-paris","巴黎","Paris","Hotel Faubourg Galant Paris","巴黎福布加朗酒店（Handwritten 系列）","Handwritten Collection","1/30–2/3","3晚",
+   {"地址":"19 Rue Buffault, 75009 Paris, France","电话":"+33 1 42 80 27 27","确认号":"7402BAT0500","预订号":"1128152591923145",
+    "入住":"1/30 14:00 后","退房":"2/3 12:00 前","房型":"豪华大床房（1 King）","取消":"1/29 23:59 前免费"},
+   "城市街景","窗外即蒙马特一带，距老佛爷步行约 10 分钟"],
+  ["hotel-rome","罗马","Rome","Hilton Rome Eur La Lama","罗马 EUR 区拉玛希尔顿酒店","希尔顿","2/3–2/6","3晚",
+   {"地址":"Viale Europa 287, 00144 Roma, Italy","电话":"+39 06 452409","确认号":"3129678231","预订号":"1128152674699222",
+    "入住":"2/3 15:00 后","退房":"2/6 12:00 前","房型":"无障碍双床房（2 单人床）","取消":"2/2 23:59 前免费"},
+   "示意","在 EUR 新区，进城坐地铁 B 线约 25 分钟"],
+  ["hotel-venice","威尼斯","Venice","Hilton Molino Stucky Venice","威尼斯莫利诺斯塔基希尔顿酒店","希尔顿","2/6–2/9","3晚",
+   {"地址":"Giudecca 810, 30133 Venezia, Italy","电话":"+39 041 2723311","确认号":"3132524176","预订号":"1128152674712022",
+    "入住":"2/6 15:00 后","退房":"2/9 11:00 前","房型":"双床高级房（Twin Molino）","取消":"2/1 23:59 前免费"},
+   "","在朱代卡岛，坐 2 号线到 Palanca 步行约 500 米"],
+  ["hotel-lisbon","里斯本","Lisbon","Lisbon Marriott Hotel","里斯本万豪酒店","万豪","2/9–2/11","2晚",
+   {"地址":"Av. dos Combatentes 45, 1600-042 Lisboa, Portugal","电话":"+351 21 723 5400","确认号":"—","预订号":"1128152674730204",
+    "入住":"2/9 16:00 后","退房":"2/11 12:00 前","房型":"舒适双床房（带阳台）","取消":"2/7 23:59 前免费"},
+   "","没有酒店确认号，入住报预订号"],
+  ["hotel-barcelona","巴塞罗那","Barcelona","SLS Barcelona","巴塞罗那 SLS 酒店","SLS","2/11–2/13","2晚",
+   {"地址":"Carrer de la Pau 2, 08930 Sant Adrià de Besòs, Spain","电话":"+34 93 253 7474","确认号":"2702110508","预订号":"1128152674741402",
+    "入住":"2/11 15:00 后","退房":"2/13 12:00 前","房型":"Delight 双床房","取消":"2/10 12:00 前免费"},
+   "","在海边 Sant Adrià，不在老城，进城坐电车约 20 分钟"],
+  ["hotel-bcn-airport","巴塞罗那机场","Barcelona Airport","Four Points by Sheraton Barcelona Airport","巴塞罗那机场福朋喜来登酒店","Four Points","2/13–2/14","1晚",
+   {"地址":"Carrer de Catalunya s/n, 08840 Viladecans, Spain","电话":"+34 930 368 899","确认号":"1804192391","预订号":"1128152674753855",
+    "入住":"2/13 15:00 后","退房":"2/14 12:00 前","房型":"双床房","取消":"2/12 23:59 前免费"},
+   "","在 Viladecans，离机场近，适合 2/14 早班机"],
+];
+/* every night of the real trip is still unbooked — the six reservations above
+   exist only for the visa application */
+const STAYS = [
+  ["巴黎", "1/30–2/2", "3 晚", "6 人"],
+  ["罗马", "2/2–2/6", "4 晚", "6 人"],
+  ["威尼斯", "2/6–2/9", "3 晚", "6 人"],
+  ["里斯本", "2/9–2/11", "2 晚", "骁、艳"],
+  ["巴塞罗那", "2/9–2/13", "4 晚 · 骁、艳 2 晚", "煊、齐、雪、瞩"],
+  ["巴塞罗那机场", "2/13–2/14", "1 晚", "骁"],
+  ["特内里费", "2/13–2/17", "4 晚", "艳、齐、煊、雪"],
+  ["兰萨罗特", "2/17–2/19", "2 晚", "艳、齐、煊、雪"],
+  ["米兰", "2/19–2/20", "1 晚", "艳、齐、煊、雪"],
+];
+function renderHotels(){
+  document.getElementById("hotels").innerHTML =
+    HOTELS.map(([img,city,cityEn,name,zh,brand,dates,nights,info,tag,note],i)=>`
+    <button class="hcard rip" data-h="${i}">
+      <div class="hcard-img"><img src="${IMG}${img}.jpg" alt="${name}" loading="lazy">
+        </div>
+      <div class="hcard-b">
+        <div class="hcard-city">${city}</div>
+        <div class="hcard-name">${name}</div>
+        <div class="hcard-zh">${zh}</div>
+        <div class="hcard-dates">${dates} · ${nights}</div>
+      </div>
+    </button>`).join("");
+  document.getElementById("hotels-stay").innerHTML = STAYS.map(([city,dates,nights,who],i)=>`
+    <div class="stay">
+      <span class="stay-i">${i+1}</span>
+      <div class="stay-main">
+        <div class="stay-city">${city}</div>
+        <div class="stay-meta">${dates} · ${nights}</div>
+      </div>
+      <span class="stay-who">${who}</span>
+    </div>`).join("");
+}
+const TODO = [
+  ["全部住宿未实际预订","23 晚都要重订。现有 6 份只是签证用的预定单，不能当住宿凭据"],
+  ["6 人住几间房","现有预定单只登记 1 人 1 间双床房，实际需要 3 间，加纳利与米兰段也一样"],
+  ["雪如何抵达欧洲","不在 AF381 名单内，1/30 赴欧航班未定"],
+  ["瞩的 1/31 能否走","决定先到巴黎还是直飞罗马"],
+  ["欧洲内陆段机票","9 段全部未订"],
+  ["瞩回程航班号","截图只显示航司标识"],
+  ["齐、煊的 AF381 预订号","截图被遮挡"],
+  ["国航 CA875／CA876","签证材料口径，PNR MLMPK7，是否作废待确认"],
+];
+function renderTodo(){
+  document.getElementById("todo").innerHTML = TODO.map(([t,d])=>`
+    <div class="card"><p class="hotel-name">${t}</p><div class="meta" style="margin-top:5px">${d}</div></div>`).join("");
+}
+
+/* ---------- spots: tilted cover-flow ---------- */
+let curCity = DATA.cities[0].key, curIdx = 0;
+function renderCitybar(){
+  document.getElementById("citybar").innerHTML = DATA.cities.map(c=>
+    `<button class="chip rip${c.key===curCity?" on":""}" data-c="${c.key}">${c.name}</button>`).join("");
+}
+function renderDeck(){
+  const list = DATA.spots[curCity]||[];
+  document.getElementById("deck").innerHTML = list.map((s,i)=>`
+    <button class="scard rip" data-i="${i}">
+      <div class="scard-img"><img src="${IMG}${s.img}.jpg" alt="${s.name}" loading="lazy"></div>
+      <div class="scard-body">
+        <p class="scard-name">${s.name}</p>
+        <p class="scard-tag">${s.tagline}</p>
+      </div>
+    </button>`).join("");
+  document.getElementById("dots").innerHTML = list.map((_,i)=>`<i class="${i===curIdx?"on":""}"></i>`).join("");
+  document.getElementById("spotcount").textContent =
+    `${DATA.cities.find(c=>c.key===curCity).name} · ${list.length}处`;
+  layoutDeck();
+}
+/* bring the selected chip toward the middle; edge chips can only move as far as the bar allows */
+function centerChip(key){
+  const bar = document.getElementById("citybar");
+  const chip = bar.querySelector(`.chip[data-c="${key}"]`);
+  if(!chip) return;
+  const want = chip.offsetLeft + chip.offsetWidth/2 - bar.clientWidth/2;
+  const max = Math.max(0, bar.scrollWidth - bar.clientWidth);
+  bar.scrollTo({ left: Math.max(0, Math.min(max, want)), behavior: "smooth" });
+}
+function layoutSpotsBands(){
+  const page = document.getElementById("p-spots");
+  if(!page) return;
+  const nav = document.querySelector(".nav");
+  const bar = document.getElementById("citybar");
+  if(!nav || !bar) return;
+  const barBottom = bar.getBoundingClientRect().bottom;
+  const navTop = nav.getBoundingClientRect().top;
+  page.style.setProperty("--avail", Math.round(navTop - barBottom) + "px");
+  page.style.setProperty("--nav-gap", Math.round(window.innerHeight - navTop + 8) + "px");
+}
+function layoutDeck(){
+  // the intro copy must be current before its height is measured
+  renderIntro();
+  layoutSpotsBands();
+  const stage = document.getElementById("stage");
+  const cards = [...document.querySelectorAll(".scard")];
+  // the deck must fit inside its band: shrink the photo before letting the card
+  // overflow, keeping the text block intact
+  const root = document.documentElement;
+  // pin the photo low, force a reflow, then read how tall the rest of the card is
+  // — this stays right however the tagline wraps or when fonts land
+  root.style.setProperty("--img-h", "120px");
+  const other = cards.length ? (cards[0].offsetHeight - 120) : 120;
+  const intro = document.getElementById("sintro");
+  const introH = intro ? intro.offsetHeight : 200;
+  const avail = parseFloat(document.getElementById("p-spots")?.style.getPropertyValue("--avail")) || 600;
+  // budget: card photo + card text + dots block + intro block + two small gaps
+  const dotsBlock = 18 + 22;
+  const GAP = 12;
+  const room = avail - other - introH - dotsBlock - GAP * 2;
+  let imgH = Math.round(Math.max(100, Math.min(236, room)));
+  root.style.setProperty("--img-h", imgH + "px");
+  // correct against the real layout: whatever the intro block overshoots the nav
+  // by, take back out of the photo
+  if(intro && nav){
+    const delta = intro.getBoundingClientRect().bottom + 10 - nav.getBoundingClientRect().top;
+    if(delta > 0 && imgH - delta >= 100){
+      imgH = Math.round(imgH - delta);
+      root.style.setProperty("--img-h", imgH + "px");
+    }
+  }
+  // match stage to card height so the perspective origin sits on the card centre,
+  // otherwise far cards drift downwards as they scale; the extra 60px leaves room
+  // for the shadow, which overflow:hidden would otherwise cut into a hard line
+  if(cards.length) stage.style.height = cards[0].offsetHeight + "px";
+  cards.forEach((el,i)=>{
+    // shortest distance around the ring, so the deck loops: the last spot sits to the
+    // left of the first one instead of leaving a hole that reads as a dead end
+    const n = cards.length;
+    const raw = ((i - curIdx) % n + n) % n;
+    const d = raw > n / 2 ? raw - n : raw;
+    const ad = Math.abs(d);
+    // every card gets a fully specified transform on every pass; leaving a stale
+    // one behind lets hidden cards pile up outside the stage
+    el.style.zIndex = String(10 - ad);
+    el.style.pointerEvents = ad > 2 ? "none" : "auto";
+    if(ad > 2){
+      el.style.opacity = "0";
+      el.style.transform = `translateX(${d*134}px) scale(.76)`;
+      el.style.filter = "none";
+      return;
+    }
+    el.style.opacity = ad===0 ? "1" : (ad===1 ? ".66" : ".34");
+    // side cards tuck behind the centre card and rotate away so it occludes them;
+    // no translateZ, so every card keeps the same top edge
+    // rotateZ first (in the card's own plane) then rotateY: the side cards lean like
+    // photos dropped on a table, right hand ones clockwise, left hand ones anticlockwise
+    const tilt = d === 0 ? 0 : (d > 0 ? 20 : -20);
+    el.style.transform =
+      `translateX(${d*134}px) rotateY(${-d*30}deg) rotateZ(${tilt}deg) scale(${1-ad*0.12})`;
+    el.style.filter = ad===0 ? "none" : `saturate(${1-ad*0.28}) brightness(${1-ad*0.05})`;
+  });
+  document.querySelectorAll("#dots i").forEach((el,i)=>el.classList.toggle("on", i===curIdx));
+}
+function renderIntro(){
+  const s = (DATA.spots[curCity]||[])[curIdx];
+  const box = document.getElementById("sintro");
+  if(!s || !box) return;
+  box.dataset.i = String(curIdx);
+  box.innerHTML = `
+    <div class="sintro-top"><p class="sintro-name">简介</p><span class="sintro-area">${s.area}</span></div>
+    <p class="sintro-text">${s.intro}</p>
+    <div class="sintro-foot">
+      <div class="sintro-tags">${s.tags.map(t=>`<span>${t}</span>`).join("")}</div>
+      <span class="sintro-more">详细 ›</span>
+    </div>`;
+}
+function step(n){
+  const len = (DATA.spots[curCity]||[]).length;
+  if(!len) return;
+  curIdx = ((curIdx + n) % len + len) % len;
+  layoutDeck();
+}
+function openDetail(i){
+  const list = DATA.spots[curCity]||[]; const s = list[i]; if(!s) return;
+  document.getElementById("dimg").src = `${IMG}${s.img}.jpg`;
+  document.getElementById("dimg").alt = s.name;
+  document.getElementById("dname").textContent = s.name;
+  document.getElementById("darea").textContent = s.area;
+  document.getElementById("dparas").innerHTML = s.paras.map(p=>`<p>${p}</p>`).join("");
+  document.getElementById("drows").innerHTML = s.info.map(r=>
+    `<div class="drow"><span>${r.k}</span><b>${r.v}</b></div>`).join("");
+  const bk = document.getElementById("dbook-a");
+  if(s.book){
+    bk.setAttribute("href", s.book);
+    document.getElementById("dbook-t").textContent = "官网预约";
+    document.getElementById("dbook-u").textContent = s.book.replace(/^https?:\/\//,"").replace(/\/$/,"");
+  } else {
+    bk.removeAttribute("href");
+    document.getElementById("dbook-t").textContent = "免预约";
+    document.getElementById("dbook-u").textContent = "现场直接入场";
+  }
+  // the hero already shows the cover, so the gallery carries the extra shots only
+  // one extra shot per spot: the page platform caps a package at 200 files, and a
+  // second gallery image per spot would push 237 photos past it
+  const extra = [`${s.img}-x1`].filter(k=>CREDITS[k]);
+  document.getElementById("dcount").textContent = `${extra.length + 1} 张`;
+  const gal = document.getElementById("dgal");
+  gal.style.display = extra.length ? "" : "none";
+  gal.innerHTML = extra.map(k=>{
+    const c = CREDITS[k];
+    return `<figure><img src="${IMG}${k}.jpg" alt="${s.name}" loading="lazy">
+      <figcaption>${c.artist} · ${c.license} · <a href="${c.page}" target="_blank" rel="noopener">原图</a></figcaption></figure>`;
+  }).join("");
+  const d = document.getElementById("detail");
+  d.classList.add("on"); d.scrollTop = 0;
+  document.body.style.overflow = "hidden";
+}
+function openHotel(i){
+  const x = HOTELS[i]; if(!x) return;
+  const [img,city,cityEn,name,zh,brand,dates,nights,info,tag,note] = x;
+  document.getElementById("himg").src = `${IMG}${img}.jpg`;
+  document.getElementById("himg").alt = name;
+  // the hotel name is the title; the city becomes part of the sub-line
+  document.getElementById("hcity").textContent = name;
+  document.getElementById("hnights").textContent = `${city} · ${dates} · ${nights}`;
+  document.getElementById("hname-zh").textContent = zh;
+  document.getElementById("hrows").innerHTML = Object.entries(info).map(([k,v])=>{
+    if(k === "地址"){
+      return `<div class="drow drow-stack"><span>${k}</span><b class="copyable"><span class="cv">${v}</span><button class="copy-btn rip" data-copy="${v}">复制</button></b></div>`;
+    }
+    if(k === "电话"){
+      return `<div class="drow"><span>${k}</span><b><a href="tel:${v.replace(/[^+\d]/g,"")}" style="color:inherit;text-decoration:none">${v}</a></b></div>`;
+    }
+    return `<div class="drow"><span>${k}</span><b>${v}</b></div>`;
+  }).join("");
+  document.getElementById("hnote").textContent = note || "";
+  const d = document.getElementById("hdetail");
+  d.classList.add("on"); d.scrollTop = 0;
+  document.body.style.overflow = "hidden";
+}
+document.getElementById("hback").addEventListener("click",()=>{
+  document.getElementById("hdetail").classList.remove("on");
+  document.body.style.overflow = "";
+});
+document.getElementById("hotels").addEventListener("click",e=>{
+  if(e.target.closest(".copy-btn")) return;
+  const b = e.target.closest(".hcard"); if(!b || b.dataset.h === undefined) return;
+  openHotel(+b.dataset.h);
+});
+document.addEventListener("click",async e=>{
+  const btn = e.target.closest(".copy-btn"); if(!btn) return;
+  e.preventDefault(); e.stopPropagation();
+  const txt = btn.dataset.copy;
+  let ok = false;
+  try{ await navigator.clipboard.writeText(txt); ok = true; }catch(_){
+    const ta=document.createElement("textarea"); ta.value=txt;
+    ta.style.cssText="position:fixed;top:0;left:0;opacity:0";
+    document.body.appendChild(ta); ta.select();
+    try{ ok = document.execCommand("copy"); }catch(__){}
+    ta.remove();
+  }
+  btn.textContent = ok ? "已复制" : "长按选择";
+  btn.classList.toggle("done", ok);
+  setTimeout(()=>{ btn.textContent = "复制"; btn.classList.remove("done"); }, 1600);
+});
+function closeDetail(){
+  document.getElementById("detail").classList.remove("on");
+  document.body.style.overflow = "";
+}
+
+/* ---------- wiring ---------- */
+document.getElementById("nav").addEventListener("click",e=>{
+  const b = e.target.closest(".nb"); if(!b) return;
+  const p = b.dataset.p;
+  document.querySelectorAll(".nb").forEach(t=>t.classList.toggle("on",t===b));
+  document.querySelectorAll(".page").forEach(s=>s.classList.toggle("on",s.id==="p-"+p));
+  syncNavInd(true);
+  resetScroll();
+  if(p==="overview"){ revealSegs(); }
+  if(p==="spots"){
+    document.body.classList.add("onspots");
+    layoutDeck();
+    requestAnimationFrame(()=>requestAnimationFrame(layoutDeck));
+    setTimeout(layoutDeck,120);
+  } else {
+    document.body.classList.remove("onspots");
+  }
+  measureNav(); measureHead(); syncHead();
+  armReveal(document.getElementById("p-"+p));
+});
+document.getElementById("fl-who").addEventListener("click",e=>{
+  const b = e.target.closest(".chip"); if(!b) return;
+  flWho = b.dataset.w; renderFlights();
+});
+document.getElementById("fl-stat").addEventListener("click",e=>{
+  const b = e.target.closest(".segb"); if(!b) return;
+  flStat = b.dataset.s; renderFlights();
+});
+document.getElementById("citybar").addEventListener("click",e=>{
+  const b = e.target.closest(".chip"); if(!b) return;
+  curCity = b.dataset.c; curIdx = 0; renderCitybar(); renderDeck();
+  centerChip(curCity);
+});
+document.getElementById("deck").addEventListener("click",e=>{
+  const b = e.target.closest(".scard"); if(!b) return;
+  const i = +b.dataset.i;
+  if(i === curIdx) openDetail(i); else { curIdx = i; layoutDeck(); }
+});
+document.getElementById("sintro").addEventListener("click",e=>{
+  const b = e.target.closest(".sintro"); if(!b) return;
+  openDetail(+b.dataset.i);
+});
+document.getElementById("dots").addEventListener("click",e=>{
+  const i = [...document.querySelectorAll("#dots i")].indexOf(e.target);
+  if(i>=0){ curIdx = i; layoutDeck(); }
+});
+/* Swipe the deck horizontally. Pointer events alone are unreliable here: on iOS the
+   browser claims the gesture and sends pointercancel before the thumb lifts, so the
+   drag is read from touch events and a horizontal one is claimed outright. The deck
+   follows the thumb a third of the way so the gesture has weight before it snaps. */
+let sx=0, sy=0, sw=false, axis=null, swallow=false;
+const stage = document.getElementById("stage");
+const deckEl = document.getElementById("deck");
+
+stage.addEventListener("touchstart", e=>{
+  if(e.touches.length !== 1) return;
+  sx = e.touches[0].clientX; sy = e.touches[0].clientY;
+  // a new touch always clears the pending guard: if the swipe produced no click,
+  // leaving the flag set would eat the next genuine tap
+  sw = true; axis = null; swallow = false; deckEl.style.transition = "none";
+}, {passive:true});
+
+stage.addEventListener("touchmove", e=>{
+  if(!sw || e.touches.length !== 1) return;
+  const dx = e.touches[0].clientX - sx, dy = e.touches[0].clientY - sy;
+  if(!axis && (Math.abs(dx) > 9 || Math.abs(dy) > 9))
+    axis = Math.abs(dx) > Math.abs(dy) ? "x" : "y";
+  if(axis !== "x") return;
+  if(e.cancelable) e.preventDefault();   // claim the gesture: no page scroll, no tap
+  deckEl.style.transform = `translateX(${(dx * 0.34).toFixed(1)}px)`;
+}, {passive:false});
+
+stage.addEventListener("touchend", e=>{
+  if(!sw) return; sw = false;
+  const t = e.changedTouches[0];
+  const dx = t.clientX - sx, dy = t.clientY - sy;
+  deckEl.style.transition = "";
+  deckEl.style.transform = "";
+  if(axis === "x" && Math.abs(dx) > 36 && Math.abs(dx) > Math.abs(dy)){
+    swallow = true;                      // this was a swipe, not a tap on a card
+    step(dx < 0 ? 1 : -1);
+  }
+  axis = null;
+}, {passive:true});
+
+stage.addEventListener("touchcancel", ()=>{
+  sw = false; axis = null;
+  deckEl.style.transition = ""; deckEl.style.transform = "";
+}, {passive:true});
+
+/* the click that follows a finished swipe would otherwise open the card underneath */
+stage.addEventListener("click", e=>{
+  if(!swallow) return;
+  swallow = false; e.stopPropagation(); e.preventDefault();
+}, true);
+
+/* mouse drag still works in a desktop preview */
+stage.addEventListener("pointerdown", e=>{
+  if(e.pointerType === "touch") return;
+  sx = e.clientX; sy = e.clientY; sw = true;
+});
+stage.addEventListener("pointerup", e=>{
+  if(e.pointerType === "touch" || !sw) return; sw = false;
+  const dx = e.clientX - sx, dy = e.clientY - sy;
+  if(Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) step(dx < 0 ? 1 : -1);
+});
+stage.addEventListener("pointercancel", e=>{ if(e.pointerType !== "touch") sw = false; });
+/* ---------- scroll reveal + pinned title ---------- */
+const io = new IntersectionObserver((ents)=>{
+  ents.forEach(en=>{
+    const sibs = [...en.target.parentElement.children].filter(c=>c.classList.contains("rv"));
+    // entering staggers; leaving resets immediately so the next entry animates again
+    en.target.style.transitionDelay = en.isIntersecting
+      ? Math.min(sibs.indexOf(en.target)*45, 270) + "ms" : "0ms";
+    en.target.classList.toggle("in", en.isIntersecting);
+  });
+},{rootMargin:"0px 0px -4% 0px",threshold:.06});
+
+function armReveal(root){
+  root.querySelectorAll(".fl,.hcard,.card").forEach(el=>{
+    if(el.dataset.rv) return;
+    el.dataset.rv = "1";
+    el.classList.add("rv");
+    io.observe(el);
+  });
+}
+
+/* the title bar is fixed, so it can shrink for real; measure both of its heights
+   once so the page can start below the full one and the names row can pin under the small one */
+let headFull = 142, headMin = 82;
+/* the floating nav's height varies with the device safe area, so the legend's
+   sticky offset has to be measured rather than guessed */
+function measureNav(){
+  const nav = document.querySelector(".nav");
+  if(!nav) return;
+  const clear = Math.round(window.innerHeight - nav.getBoundingClientRect().top + 14);
+  document.documentElement.style.setProperty("--nav-clear", clear + "px");
+}
+/* Each tab is a different width and only the live one shows its label, so the bar
+   re-flows on every switch. Measure how much each label adds once, with the
+   transitions frozen: max-width has to land exactly on the text width, otherwise the
+   opening label hits full size in 80ms while the closing one takes 380ms and the bar
+   looks like it is being yanked sideways. */
+function measureNavLabels(){
+  const nav = document.getElementById("nav");
+  const tabs = [...nav.querySelectorAll(".nb")];
+  const was = tabs.findIndex(t=>t.classList.contains("on"));
+  nav.classList.add("noanim");
+  tabs.forEach(t=>t.classList.remove("on"));
+  const w0 = tabs.map(t=>t.getBoundingClientRect().width);
+  // the label is capped by --lw, so measuring while the old cap is still in place just
+  // reproduces it: open every cap first, otherwise the width never grows on resize
+  tabs.forEach(t=>t.style.setProperty("--lw", "999px"));
+  tabs.forEach((t,i)=>{
+    t.classList.add("on");
+    const d = t.getBoundingClientRect().width - w0[i];
+    t.classList.remove("on");
+    t.style.setProperty("--lw", (Math.round(d*100)/100) + "px");
+  });
+  if(was >= 0) tabs[was].classList.add("on");
+  // still frozen here on purpose: re-enabling the transition before reading the width
+  // starts a 0 → label animation, and the very first frame would be the collapsed one
+  syncNavInd(false);
+  nav.classList.remove("noanim");
+}
+
+/* Switching tabs must land at the top of the new page. One scrollTo is not enough on
+   iOS: the height of the page only settles a frame later, and the momentum from the
+   previous page can drag the offset back, so it is reapplied after layout. */
+function resetScroll(){
+  const zero = ()=>{
+    window.scrollTo(0,0);
+    document.documentElement.scrollTop = 0;
+    document.body.scrollTop = 0;
+    document.querySelectorAll(".page").forEach(pg=>{ pg.scrollTop = 0; });
+  };
+  zero();
+  requestAnimationFrame(zero);
+  setTimeout(zero, 80);
+  setTimeout(zero, 260);
+}
+
+/* the pill is eased toward the live tab's rect every frame instead of being pasted
+   onto it: a single measurement can only see where the tab is this instant, and the
+   tab itself is still sliding while the labels re-flow */
+const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
+let indRAF = 0, indX = 0, indW = 0;
+function syncNavInd(animate){
+  const nav = document.getElementById("nav");
+  const ind = nav && nav.querySelector(".nav-ind");
+  const on = nav && nav.querySelector(".nb.on");
+  if(!ind || !on) return;
+  const spot = ()=>{
+    const n = nav.getBoundingClientRect(), r = on.getBoundingClientRect();
+    return { x: r.left - n.left - nav.clientLeft, w: r.width };
+  };
+  const put = ()=>{
+    ind.style.transform = "translateX(" + indX + "px)";
+    ind.style.width = indW + "px";
+  };
+  cancelAnimationFrame(indRAF);
+  if(!animate || reduceMotion.matches){
+    const s = spot(); indX = s.x; indW = s.w; put();
+    return;
+  }
+  const fx = indX, fw = indW, t0 = performance.now(), dur = 400;
+  const step = (t)=>{
+    const s = spot();
+    const u = Math.min(1, (t - t0) / dur);
+    // position: ease-in-out, so it leaves from rest instead of snapping a quarter of
+    // the way across on frame one. width: a much shorter curve, so the pill thins out to
+    // an icon-sized capsule while it travels and only swells back once the new label is
+    // growing — otherwise it drags a 76px black slab over the two icons it flies past
+    const eX = u < .5 ? 4*u*u*u : 1 - Math.pow(-2*u+2, 3)/2;
+    const eW = 1 - Math.pow(1 - Math.min(1, u*1.9), 3);
+    indX = fx + (s.x - fx) * eX;
+    indW = fw + (s.w - fw) * eW;
+    put();
+    if(u < 1) indRAF = requestAnimationFrame(step);
+    else { indX = s.x; indW = s.w; put(); }
+  };
+  indRAF = requestAnimationFrame(step);
+}
+
+function measureHead(){
+  const h = document.querySelector(".page.on .phead");
+  if(!h) return;
+  const was = h.classList.contains("shrunk");
+  // CSS transitions would report the starting height, so measure with them off
+  h.classList.add("noanim");
+  h.classList.remove("shrunk");
+  headFull = h.offsetHeight;
+  h.classList.add("shrunk");
+  headMin = h.offsetHeight;
+  if(!was) h.classList.remove("shrunk");
+  h.classList.remove("noanim");
+  const r = document.documentElement.style;
+  r.setProperty("--head-full", headFull + "px");
+  r.setProperty("--head-min", headMin + "px");
+}
+
+function syncHead(){
+  const on = document.querySelector(".page.on .phead");
+  document.querySelectorAll(".phead").forEach(h=>h.classList.toggle("shrunk", h===on && window.scrollY > 24));
+}
+
+document.getElementById("dback").addEventListener("click",closeDetail);
+window.addEventListener("scroll",()=>{
+  syncFocus(); syncHead();
+  clearTimeout(snapTimer);
+  snapTimer = setTimeout(onScrollEnd, 170);
+},{passive:true});
+window.addEventListener("resize",()=>{ measureNav(); measureNavLabels(); measureHead(); sizeSpacers(); syncFocus(); syncHead(); layoutDeck(); });
+
+/* tapping a city stay jumps to that city's attractions */
+document.getElementById("lanes").addEventListener("click",e=>{
+  const s = e.target.closest(".seg"); if(!s || s.classList.contains("tbd")) return;
+  const m = /--([a-z]+)-bg/.exec(s.style.background);
+  const key = m && m[1];
+  if(!key || !CITY_KEY[key]) return;
+  curCity = key; curIdx = 0;
+  // switch the page first — the deck measures card height on render, and a hidden
+  // page reports 0, which used to collapse the whole stage
+  document.querySelectorAll(".nb").forEach(t=>t.classList.toggle("on", t.dataset.p==="spots"));
+  document.querySelectorAll(".page").forEach(p=>p.classList.toggle("on", p.id==="p-spots"));
+  syncNavInd(true);
+  resetScroll();
+  renderCitybar(); renderDeck();
+  requestAnimationFrame(layoutDeck);
+  const chip = document.querySelector(`.chip[data-c="${key}"]`);
+  if(chip) chip.scrollIntoView({block:"nearest",inline:"center",behavior:"instant"});
+  syncHead();
+});
+
+document.addEventListener("pointerdown",e=>{
+  const t = e.target.closest(".rip"); if(!t) return;
+  const r = t.getBoundingClientRect();
+  const d = Math.max(r.width,r.height)*2.2;
+  const el = document.createElement("span");
+  el.className = "ripple";
+  el.style.cssText = `width:${d}px;height:${d}px;left:${e.clientX-r.left-d/2}px;top:${e.clientY-r.top-d/2}px`;
+  t.appendChild(el);
+  el.addEventListener("animationend",()=>el.remove());
+});
+
+renderLanes(); renderFlights(); renderHotels(); renderTodo(); renderCitybar(); renderDeck();
+armReveal(document.getElementById("p-overview"));
+measureNav(); measureNavLabels(); measureHead(); sizeSpacers(); syncFocus(); syncHead();
+</script>
+</body>
+</html>
