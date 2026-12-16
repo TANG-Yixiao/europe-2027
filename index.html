@@ -222,6 +222,11 @@ img{display:block;width:100%;height:100%;object-fit:cover}
 .fl-dur::before,.fl-dur::after{content:"";position:absolute;top:50%;width:calc(50% - 26px);height:.5px;background:var(--edge)}
 .fl-dur::before{left:0}.fl-dur::after{right:0}
 .fl-note{font-size:calc(11.5*var(--u));color:var(--sub);margin-top:6px}
+.fl-link{display:flex;align-items:stretch;height:28px;margin:-10px 0;position:relative;z-index:2}
+.fl-link svg{width:22px;height:28px;flex:none;margin-left:69px}
+.fl-link svg line{stroke:var(--sub);stroke-width:1.5}
+.fl-link svg circle{fill:var(--bg);stroke:var(--sub);stroke-width:1.5}
+.fl-link span{align-self:center;margin-left:5px;font-size:calc(11*var(--u));color:var(--sub)}
 .fl-who{display:flex;flex-wrap:wrap;gap:4px;margin-top:9px}
 .fl-who span{font-size:calc(11*var(--u));padding:2px 8px;border-radius:7px;background:var(--muted);color:var(--sub)}
 .fl-todo{background:transparent;border:.5px dashed var(--faint);box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
@@ -746,7 +751,7 @@ const FL = [
   {d:"2/9",wd:"二",t:"11:55",brand:"瑞安航空",code:"FR4306",from:"威尼斯特雷维索",ft:"",to:"布达佩斯",tt:"T2B",arr:"13:15",dur:"1小时20分",who:["骁","艳"],ok:1},
   {d:"2/9",wd:"二",from:"佛罗伦萨",to:"巴塞罗那",who:["煊","齐","雪","瞩"]},
   {d:"2/11",wd:"四",t:"17:25",brand:"维兹航空",code:"W62377",from:"布达佩斯",ft:"T2B",to:"巴塞罗那",tt:"T2",arr:"20:05",dur:"2小时40分",who:["骁","艳"],ok:1},
-  {d:"2/13",wd:"六",t:"11:30",brand:"国航",code:"CA846",from:"巴塞罗那",ft:"T1",to:"北京首都",tt:"T3",arr:"05:30",arrN:1,dur:"11小时",note:"中转北京 2小时55分 · 行李直达",who:["瞩"],ok:1},
+  {d:"2/13",wd:"六",t:"11:30",brand:"国航",code:"CA846",from:"巴塞罗那",ft:"T1",to:"北京首都",tt:"T3",arr:"05:30",arrN:1,dur:"11小时",link:"CA1421",who:["瞩"],ok:1},
   {d:"2/14",wd:"日",t:"08:25",brand:"国航",code:"CA1421",from:"北京首都",ft:"T3",to:"成都双流",tt:"T2",arr:"11:25",dur:"3小时",who:["瞩"],ok:1},
   {d:"2/13",wd:"六",from:"巴塞罗那",to:"特内里费",who:["艳","齐","煊","雪"]},
   {d:"2/14",wd:"日",t:"06:00",brand:"法航",code:"AF1449",from:"巴塞罗那",ft:"T1",to:"巴黎戴高乐",tt:"T2F",arr:"08:00",dur:"2小时",who:["骁"],ok:1},
@@ -769,7 +774,9 @@ function renderFlights(){
   const pending = list.length - booked;
   document.getElementById("fl-count").textContent =
     list.length ? `${list.length} 段${pending ? ` · 未订 ${pending}` : ""}` : "无匹配";
-  document.getElementById("flights").innerHTML = list.length ? list.map(f=>f.ok ? `
+  const parts = [];
+  list.forEach((f,i)=>{
+    parts.push(f.ok ? `
     <div class="fl">
       <div class="fl-date"><b>${f.d}</b><i>${f.wd}</i></div>
       <div class="fl-main">
@@ -789,7 +796,13 @@ function renderFlights(){
         <p class="fl-route">${f.from} → ${f.to}</p>
         <div class="fl-who">${f.who.map(w=>`<span>${w}</span>`).join("")}</div>
       </div>
-    </div>`).join("") : `<div class="empty">没有符合筛选的航班</div>`;
+    </div>`);
+    const nxt = list[i+1];
+    if(f.link && nxt && nxt.ok && nxt.code === f.link){
+      parts.push(`<div class="fl-link" aria-hidden="true"><svg viewBox="0 0 22 28"><line x1="11" y1="0" x2="11" y2="28"/><circle cx="11" cy="14" r="4"/></svg><span>中转</span></div>`);
+    }
+  });
+  document.getElementById("flights").innerHTML = list.length ? parts.join("") : `<div class="empty">没有符合筛选的航班</div>`;
 }
 /* the stays that are actually booked (2026-12-16): Paris (骁、艳、煊、齐), Venice & Budapest (骁、艳), Barcelona (all six in one big suite) */
 const BOOKED = [
